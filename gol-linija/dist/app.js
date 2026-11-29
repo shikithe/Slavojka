@@ -15,6 +15,9 @@ const leagues = [
 const euro = new Intl.NumberFormat('bs-BA', { style:'currency', currency:'EUR' });
 const zone = 'Europe/Sarajevo';
 const displayDate = new Intl.DateTimeFormat('bs-BA',{timeZone:zone,weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const formatDate = value => displayDate.formatToParts(value).map(part =>
+  part.type === 'weekday' ? part.value[0].toLocaleUpperCase('bs-BA') + part.value.slice(1) : part.value
+).join('');
 const storageKey = 'gol-linija-v1';
 const read = () => JSON.parse(localStorage.getItem(storageKey)) || {balance:100000,tickets:[],scores:{}};
 let state = read();
@@ -37,7 +40,7 @@ function syncOffer(now = Date.now()) {
   matches = now < fairOffer.end ? fairOffer.matches.map(match => ({
     ...match, home:escaped(match.home), away:escaped(match.away)
   })) : [];
-  $('next').textContent = displayDate.format(fairOffer.end);
+  $('next').textContent = formatDate(fairOffer.end);
   return true;
 }
 function legStatus(market, score) {
@@ -86,7 +89,7 @@ function renderOffer() {
         return btn('<small>'+market+'</small>'+value,'class="quote '+(selected===market?'selected':'')+
           '" aria-label="'+match.home+' – '+match.away+', '+market+', '+value+(isXg?', kvota '+price:'')+'" aria-pressed="'+(selected===market)+'" data-match="'+match.id+'" data-market="'+j+'" '+(closed || match.prices[j] == null?'disabled':''));
       });
-      return '<div class="match'+(isXg?' probabilities':'')+'"><div class="teams">'+match.home+' – '+match.away+'<small>'+displayDate.format(match.start)+(closed?' · Zatvoreno':'')+source+'</small></div>'+cells.join('')+'</div>';
+      return '<div class="match'+(isXg?' probabilities':'')+'"><div class="teams">'+match.home+' – '+match.away+'<small>'+formatDate(match.start)+(closed?' · Zatvoreno':'')+source+'</small></div>'+cells.join('')+'</div>';
     }).join('');
     return '<section class="group"><div class="grouphead"><span>'+flag+'</span><h2>'+name+'</h2><small>'+fixtures.length+' utakm.</small></div>'+rows+'</section>';
   }).join('');
@@ -98,7 +101,7 @@ function renderOffer() {
 const scoreboards = new Map(fairOffer.matches.filter(match=>match.scoreboard).map(match=>[match.id,match.scoreboard]));
 function scoreText(pick, score) {
   if (!score) {
-    if (pick.start>Date.now()) return 'Početak '+displayDate.format(pick.start);
+    if (pick.start>Date.now()) return 'Početak '+formatDate(pick.start);
     return scoreboards.has(pick.id) ? 'Čeka se rezultat' : 'Rezultat se unosi ručno';
   }
   const phase = score.final ? 'Kraj' : score.minute || 'U toku';
@@ -108,11 +111,11 @@ function renderTickets(preserveEditor = false) {
   const activeMatches = [...new Map(state.tickets.flatMap(ticket=>ticket.picks).filter(p=>!state.scores[p.id]?.final).map(p=>[p.id,p])).values()];
   const tester = activeMatches.length ? '<details class="test"><summary>Unesi rezultat</summary><p>Unesi potvrđene golove. „Kraj“ zaključava rezultat.</p><form id="scoreForm"><select aria-label="Utakmica" name="match">'+activeMatches.map(p=>'<option value="'+p.id+'">'+p.home+' – '+p.away+'</option>').join('')+'</select><input name="home" type="number" min="0" max="99" required aria-label="Golovi domaćina"><input name="away" type="number" min="0" max="99" required aria-label="Golovi gosta"><button type="submit">U toku</button><button type="submit" value="final">Kraj</button></form><p id="scoreMessage" role="status"></p></details>' : '';
   const history = state.tickets.length ? state.tickets.map(ticket=>
-    '<article class="ticket '+ticket.status+'"><div class="tickethead"><b>Tiket · '+displayDate.format(ticket.created)+'</b><span class="pill status">'+statusText[ticket.status]+'</span></div>'+
+    '<article class="ticket '+ticket.status+'"><div class="tickethead"><div class="ticket-heading"><b>Tiket</b><span> · '+formatDate(ticket.created)+'</span></div><span class="pill status">'+statusText[ticket.status]+'</span></div>'+
     ticket.picks.map(pick=>{
       const score=state.scores[pick.id];
       const grade=legStatus(pick.market,score);
-      return '<div class="pick '+grade+'"><div><b>'+pick.home+' – '+pick.away+'</b><small>'+pick.market+' · '+marketOdds(pick.price)+'</small><small>'+scoreText(pick,score)+'</small></div><span class="status">'+statusText[grade]+'</span></div>';
+      return '<div class="pick '+grade+'"><div><b>'+pick.home+' – '+pick.away+'</b><span class="ticket-market"><span>'+pick.market+'</span><span class="ticket-market-separator" aria-hidden="true">·</span><span>'+marketOdds(pick.price)+'</span></span><small class="ticket-match-time">'+scoreText(pick,score)+'</small></div><span class="status">'+statusText[grade]+'</span></div>';
     }).join('')+'<div class="total"><span>Ulog '+money(ticket.stake)+' · Kvota '+marketOdds(ticketOdds(ticket.picks))+'</span><b>'+money(ticket.status==='lost'?0:ticket.payout)+'</b></div></article>'
   ).join('') : '<div class="empty">Još nema potvrđenih tiketa.</div>';
   if (preserveEditor && $('ticketHistory')) { $('ticketHistory').innerHTML=history; return; }

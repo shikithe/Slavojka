@@ -3,3 +3,34 @@
 @media(max-width:1120px){.layout{grid-template-columns:minmax(0,1fr) 250px}.leagues{grid-column:1/-1;display:flex;overflow:auto;align-items:center;gap:4px;padding:6px}.leagues button{width:auto;white-space:nowrap}.leagues .label{display:none}}@media(max-width:720px){.top,main{padding:0 12px}.top{gap:10px;flex-wrap:wrap;justify-content:space-between;padding-top:7px}nav{order:3;width:100%;gap:20px}.bank{margin:0}.layout{grid-template-columns:minmax(0,1fr)}.slip{position:static}.hero{padding:18px;flex-wrap:wrap}.match{grid-template-columns:repeat(6,minmax(0,1fr))}.teams{grid-column:1/-1}.grouphead{padding:10px}.test form{grid-template-columns:1fr 45px 45px}.test form button{grid-column:1/-1}}
 footer a{color:var(--lime);text-underline-offset:3px}
 .xg-guide{padding:11px 14px;margin-bottom:12px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:14px}.source{color:var(--lime);text-underline-offset:2px}.probabilities .quote:disabled{opacity:.72}
+.tickethead {
+  padding-bottom: 11px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid var(--line);
+}
+.ticket-heading span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.ticket .pick {
+  padding-block: 13px;
+}
+.ticket-market {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin-top: 4px;
+  color: #ffdf76;
+  font-size: 18px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+.ticket-market-separator {
+  font-weight: 400;
+  opacity: .7;
+}
+.ticket-match-time {
+  margin-top: 6px;
+  font-weight: 400;
+}
