@@ -34,3 +34,43 @@ footer a{color:var(--lime);text-underline-offset:3px}
   margin-top: 6px;
   font-weight: 400;
 }
+.ticket-live {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 10px;
+  margin-top: 7px;
+  font-variant-numeric: tabular-nums;
+}
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border: 1px solid #49745d;
+  border-radius: 999px;
+  background: #203b32;
+  color: #b0f5cd;
+  font-size: 12px;
+  font-weight: 700;
+}
+.live-ball {
+  font-size: 12px;
+  line-height: 1;
+  filter: drop-shadow(0 0 3px #7debb1);
+  animation: live-ball-glow 2s ease-in-out infinite alternate;
+}
+.live-minute {
+  color: var(--muted);
+  font-size: 13px;
+}
+.live-score {
+  font-size: 17px;
+  font-weight: 700;
+}
+@keyframes live-ball-glow {
+  to { filter: drop-shadow(0 0 6px #7debb1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .live-ball { animation: none; }
+}
