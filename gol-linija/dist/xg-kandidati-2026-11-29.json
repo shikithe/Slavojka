@@ -1,0 +1,509 @@
+{
+  "source": "FairXG",
+  "timezone": "Europe/Sarajevo",
+  "offer_start": "2026-11-29T18:00:00+01:00",
+  "offer_end_exclusive": "2026-12-01T09:00:00+01:00",
+  "candidate_count": 14,
+  "probability_type": "FairXG procjena prije meča",
+  "odds_type": "FairXG modelirana kvota korištena u demo ponudi",
+  "market_definitions": {
+    "1": "Pobjeda domaćina",
+    "X": "Neriješeno",
+    "2": "Pobjeda gosta",
+    "GG": "Oba tima daju gol",
+    "3+": "Najmanje 3 gola",
+    "2+": "Najmanje 2 gola"
+  },
+  "candidates": [
+    {
+      "fixture_id": "fairxg:2026-11-29T17:00:00+00:00:/sport/football/match/roma-vs-monza",
+      "league": "Serie A",
+      "home": "Roma",
+      "away": "Monza",
+      "kickoff_local": "2026-11-29T18:00:00+01:00",
+      "kickoff_utc": "2026-11-29T17:00:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/roma-vs-monza",
+      "markets": {
+        "1": {
+          "probability_pct": 83,
+          "decimal_odds": 1.21
+        },
+        "X": {
+          "probability_pct": 11,
+          "decimal_odds": 8.98
+        },
+        "2": {
+          "probability_pct": 6,
+          "decimal_odds": 16.13
+        },
+        "GG": {
+          "probability_pct": 55,
+          "decimal_odds": 1.82
+        },
+        "3+": {
+          "probability_pct": 72,
+          "decimal_odds": 1.4
+        },
+        "2+": {
+          "probability_pct": 89,
+          "decimal_odds": 1.13
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T17:30:00+00:00:/sport/football/match/standard-vs-club-brugge",
+      "league": "Pro League",
+      "home": "Standard",
+      "away": "Club Brugge",
+      "kickoff_local": "2026-11-29T18:30:00+01:00",
+      "kickoff_utc": "2026-11-29T17:30:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/standard-vs-club-brugge",
+      "markets": {
+        "1": {
+          "probability_pct": 17,
+          "decimal_odds": 5.78
+        },
+        "X": {
+          "probability_pct": 19,
+          "decimal_odds": 5.24
+        },
+        "2": {
+          "probability_pct": 64,
+          "decimal_odds": 1.57
+        },
+        "GG": {
+          "probability_pct": 60,
+          "decimal_odds": 1.67
+        },
+        "3+": {
+          "probability_pct": 60,
+          "decimal_odds": 1.66
+        },
+        "2+": {
+          "probability_pct": 82,
+          "decimal_odds": 1.22
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T17:30:00+00:00:/sport/football/match/celta-vs-villarreal",
+      "league": "La Liga",
+      "home": "Celta",
+      "away": "Villarreal",
+      "kickoff_local": "2026-11-29T18:30:00+01:00",
+      "kickoff_utc": "2026-11-29T17:30:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/celta-vs-villarreal",
+      "markets": {
+        "1": {
+          "probability_pct": 35,
+          "decimal_odds": 2.87
+        },
+        "X": {
+          "probability_pct": 26,
+          "decimal_odds": 3.78
+        },
+        "2": {
+          "probability_pct": 39,
+          "decimal_odds": 2.59
+        },
+        "GG": {
+          "probability_pct": 57,
+          "decimal_odds": 1.77
+        },
+        "3+": {
+          "probability_pct": 52,
+          "decimal_odds": 1.91
+        },
+        "2+": {
+          "probability_pct": 77,
+          "decimal_odds": 1.3
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T18:15:00+00:00:/sport/football/match/st-gilloise-vs-gent",
+      "league": "Pro League",
+      "home": "St. Gilloise",
+      "away": "Gent",
+      "kickoff_local": "2026-11-29T19:15:00+01:00",
+      "kickoff_utc": "2026-11-29T18:15:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/st-gilloise-vs-gent",
+      "markets": {
+        "1": {
+          "probability_pct": 67,
+          "decimal_odds": 1.49
+        },
+        "X": {
+          "probability_pct": 20,
+          "decimal_odds": 5.03
+        },
+        "2": {
+          "probability_pct": 13,
+          "decimal_odds": 7.66
+        },
+        "GG": {
+          "probability_pct": 45,
+          "decimal_odds": 2.24
+        },
+        "3+": {
+          "probability_pct": 54,
+          "decimal_odds": 1.86
+        },
+        "2+": {
+          "probability_pct": 78,
+          "decimal_odds": 1.28
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T18:30:00+00:00:/sport/football/match/dortmund-vs-leverkusen",
+      "league": "Bundesliga",
+      "home": "Dortmund",
+      "away": "Leverkusen",
+      "kickoff_local": "2026-11-29T19:30:00+01:00",
+      "kickoff_utc": "2026-11-29T18:30:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/dortmund-vs-leverkusen",
+      "markets": {
+        "1": {
+          "probability_pct": 46,
+          "decimal_odds": 2.17
+        },
+        "X": {
+          "probability_pct": 23,
+          "decimal_odds": 4.32
+        },
+        "2": {
+          "probability_pct": 31,
+          "decimal_odds": 3.25
+        },
+        "GG": {
+          "probability_pct": 59,
+          "decimal_odds": 1.71
+        },
+        "3+": {
+          "probability_pct": 55,
+          "decimal_odds": 1.81
+        },
+        "2+": {
+          "probability_pct": 79,
+          "decimal_odds": 1.27
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T19:00:00+00:00:/sport/football/match/nijmegen-vs-twente",
+      "league": "Eredivisie",
+      "home": "Nijmegen",
+      "away": "Twente",
+      "kickoff_local": "2026-11-29T20:00:00+01:00",
+      "kickoff_utc": "2026-11-29T19:00:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/nijmegen-vs-twente",
+      "markets": {
+        "1": {
+          "probability_pct": 24,
+          "decimal_odds": 4.12
+        },
+        "X": {
+          "probability_pct": 22,
+          "decimal_odds": 4.5
+        },
+        "2": {
+          "probability_pct": 53,
+          "decimal_odds": 1.87
+        },
+        "GG": {
+          "probability_pct": 66,
+          "decimal_odds": 1.53
+        },
+        "3+": {
+          "probability_pct": 65,
+          "decimal_odds": 1.54
+        },
+        "2+": {
+          "probability_pct": 85,
+          "decimal_odds": 1.18
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T19:15:00+00:00:/sport/football/match/jagiellonia-vs-radomiak-radom",
+      "league": "Ekstraklasa",
+      "home": "Jagiellonia",
+      "away": "Radomiak Radom",
+      "kickoff_local": "2026-11-29T20:15:00+01:00",
+      "kickoff_utc": "2026-11-29T19:15:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/jagiellonia-vs-radomiak-radom",
+      "markets": {
+        "1": {
+          "probability_pct": 60,
+          "decimal_odds": 1.66
+        },
+        "X": {
+          "probability_pct": 21,
+          "decimal_odds": 4.88
+        },
+        "2": {
+          "probability_pct": 19,
+          "decimal_odds": 5.19
+        },
+        "GG": {
+          "probability_pct": 58,
+          "decimal_odds": 1.73
+        },
+        "3+": {
+          "probability_pct": 59,
+          "decimal_odds": 1.69
+        },
+        "2+": {
+          "probability_pct": 82,
+          "decimal_odds": 1.22
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T19:45:00+00:00:/sport/football/match/como-vs-juventus",
+      "league": "Serie A",
+      "home": "Como",
+      "away": "Juventus",
+      "kickoff_local": "2026-11-29T20:45:00+01:00",
+      "kickoff_utc": "2026-11-29T19:45:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/como-vs-juventus",
+      "markets": {
+        "1": {
+          "probability_pct": 50,
+          "decimal_odds": 2.0
+        },
+        "X": {
+          "probability_pct": 26,
+          "decimal_odds": 3.9
+        },
+        "2": {
+          "probability_pct": 24,
+          "decimal_odds": 4.09
+        },
+        "GG": {
+          "probability_pct": 57,
+          "decimal_odds": 1.76
+        },
+        "3+": {
+          "probability_pct": 56,
+          "decimal_odds": 1.79
+        },
+        "2+": {
+          "probability_pct": 79,
+          "decimal_odds": 1.26
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T19:45:00+00:00:/sport/football/match/lyon-vs-monaco",
+      "league": "Ligue 1",
+      "home": "Lyon",
+      "away": "Monaco",
+      "kickoff_local": "2026-11-29T20:45:00+01:00",
+      "kickoff_utc": "2026-11-29T19:45:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/lyon-vs-monaco",
+      "markets": {
+        "1": {
+          "probability_pct": 41,
+          "decimal_odds": 2.46
+        },
+        "X": {
+          "probability_pct": 28,
+          "decimal_odds": 3.61
+        },
+        "2": {
+          "probability_pct": 32,
+          "decimal_odds": 3.15
+        },
+        "GG": {
+          "probability_pct": 58,
+          "decimal_odds": 1.73
+        },
+        "3+": {
+          "probability_pct": 54,
+          "decimal_odds": 1.86
+        },
+        "2+": {
+          "probability_pct": 78,
+          "decimal_odds": 1.28
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-29T20:00:00+00:00:/sport/football/match/sociedad-vs-sevilla",
+      "league": "La Liga",
+      "home": "Sociedad",
+      "away": "Sevilla",
+      "kickoff_local": "2026-11-29T21:00:00+01:00",
+      "kickoff_utc": "2026-11-29T20:00:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/sociedad-vs-sevilla",
+      "markets": {
+        "1": {
+          "probability_pct": 45,
+          "decimal_odds": 2.2
+        },
+        "X": {
+          "probability_pct": 26,
+          "decimal_odds": 3.85
+        },
+        "2": {
+          "probability_pct": 29,
+          "decimal_odds": 3.49
+        },
+        "GG": {
+          "probability_pct": 58,
+          "decimal_odds": 1.73
+        },
+        "3+": {
+          "probability_pct": 55,
+          "decimal_odds": 1.8
+        },
+        "2+": {
+          "probability_pct": 79,
+          "decimal_odds": 1.26
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-30T17:30:00+00:00:/sport/football/match/lecce-vs-atalanta",
+      "league": "Serie A",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "kickoff_local": "2026-11-30T18:30:00+01:00",
+      "kickoff_utc": "2026-11-30T17:30:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/lecce-vs-atalanta",
+      "markets": {
+        "1": {
+          "probability_pct": 23,
+          "decimal_odds": 4.3
+        },
+        "X": {
+          "probability_pct": 24,
+          "decimal_odds": 4.23
+        },
+        "2": {
+          "probability_pct": 53,
+          "decimal_odds": 1.88
+        },
+        "GG": {
+          "probability_pct": 57,
+          "decimal_odds": 1.74
+        },
+        "3+": {
+          "probability_pct": 54,
+          "decimal_odds": 1.86
+        },
+        "2+": {
+          "probability_pct": 78,
+          "decimal_odds": 1.28
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-30T18:00:00+00:00:/sport/football/match/korona-kielce-vs-cracovia",
+      "league": "Ekstraklasa",
+      "home": "Korona Kielce",
+      "away": "Cracovia",
+      "kickoff_local": "2026-11-30T19:00:00+01:00",
+      "kickoff_utc": "2026-11-30T18:00:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/korona-kielce-vs-cracovia",
+      "markets": {
+        "1": {
+          "probability_pct": 47,
+          "decimal_odds": 2.15
+        },
+        "X": {
+          "probability_pct": 26,
+          "decimal_odds": 3.85
+        },
+        "2": {
+          "probability_pct": 28,
+          "decimal_odds": 3.64
+        },
+        "GG": {
+          "probability_pct": 51,
+          "decimal_odds": 1.96
+        },
+        "3+": {
+          "probability_pct": 45,
+          "decimal_odds": 2.22
+        },
+        "2+": {
+          "probability_pct": 71,
+          "decimal_odds": 1.4
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-30T19:45:00+00:00:/sport/football/match/cagliari-vs-milan",
+      "league": "Serie A",
+      "home": "Cagliari",
+      "away": "Milan",
+      "kickoff_local": "2026-11-30T20:45:00+01:00",
+      "kickoff_utc": "2026-11-30T19:45:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/cagliari-vs-milan",
+      "markets": {
+        "1": {
+          "probability_pct": 18,
+          "decimal_odds": 5.45
+        },
+        "X": {
+          "probability_pct": 24,
+          "decimal_odds": 4.2
+        },
+        "2": {
+          "probability_pct": 58,
+          "decimal_odds": 1.73
+        },
+        "GG": {
+          "probability_pct": 55,
+          "decimal_odds": 1.81
+        },
+        "3+": {
+          "probability_pct": 51,
+          "decimal_odds": 1.94
+        },
+        "2+": {
+          "probability_pct": 76,
+          "decimal_odds": 1.31
+        }
+      }
+    },
+    {
+      "fixture_id": "fairxg:2026-11-30T20:00:00+00:00:/sport/football/match/espanol-vs-getafe",
+      "league": "La Liga",
+      "home": "Espanol",
+      "away": "Getafe",
+      "kickoff_local": "2026-11-30T21:00:00+01:00",
+      "kickoff_utc": "2026-11-30T20:00:00+00:00",
+      "source_url": "https://fairxg.com/sport/football/match/espanol-vs-getafe",
+      "markets": {
+        "1": {
+          "probability_pct": 47,
+          "decimal_odds": 2.13
+        },
+        "X": {
+          "probability_pct": 29,
+          "decimal_odds": 3.4
+        },
+        "2": {
+          "probability_pct": 24,
+          "decimal_odds": 4.25
+        },
+        "GG": {
+          "probability_pct": 44,
+          "decimal_odds": 2.29
+        },
+        "3+": {
+          "probability_pct": 41,
+          "decimal_odds": 2.46
+        },
+        "2+": {
+          "probability_pct": 68,
+          "decimal_odds": 1.48
+        }
+      }
+    }
+  ]
+}
