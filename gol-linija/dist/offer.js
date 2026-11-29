@@ -21,7 +21,15 @@ const fairOffer = {
         "league": "ita.1",
         "date": "20261129",
         "event": "401874769"
-      }
+      },
+      "probabilities": [
+        83,
+        11,
+        6,
+        55,
+        72,
+        89
+      ]
     },
     {
       "id": "fairxg:2026-11-29T17:30:00+00:00:/sport/football/match/standard-vs-club-brugge",
@@ -42,7 +50,15 @@ const fairOffer = {
         "league": "bel.1",
         "date": "20261129",
         "event": "401878927"
-      }
+      },
+      "probabilities": [
+        17,
+        19,
+        64,
+        60,
+        60,
+        82
+      ]
     },
     {
       "id": "fairxg:2026-11-29T17:30:00+00:00:/sport/football/match/celta-vs-villarreal",
@@ -63,7 +79,15 @@ const fairOffer = {
         "league": "esp.1",
         "date": "20261129",
         "event": "401882795"
-      }
+      },
+      "probabilities": [
+        35,
+        26,
+        39,
+        57,
+        52,
+        77
+      ]
     },
     {
       "id": "fairxg:2026-11-29T18:15:00+00:00:/sport/football/match/st-gilloise-vs-gent",
@@ -84,7 +108,15 @@ const fairOffer = {
         "league": "bel.1",
         "date": "20261129",
         "event": "401878925"
-      }
+      },
+      "probabilities": [
+        67,
+        20,
+        13,
+        45,
+        54,
+        78
+      ]
     },
     {
       "id": "fairxg:2026-11-29T18:30:00+00:00:/sport/football/match/dortmund-vs-leverkusen",
@@ -105,7 +137,15 @@ const fairOffer = {
         "league": "ger.1",
         "date": "20261129",
         "event": "401884727"
-      }
+      },
+      "probabilities": [
+        46,
+        23,
+        31,
+        59,
+        55,
+        79
+      ]
     },
     {
       "id": "fairxg:2026-11-29T19:00:00+00:00:/sport/football/match/nijmegen-vs-twente",
@@ -126,7 +166,15 @@ const fairOffer = {
         "league": "ned.1",
         "date": "20261129",
         "event": "401875533"
-      }
+      },
+      "probabilities": [
+        24,
+        22,
+        53,
+        66,
+        65,
+        85
+      ]
     },
     {
       "id": "fairxg:2026-11-29T19:15:00+00:00:/sport/football/match/jagiellonia-vs-radomiak-radom",
@@ -142,7 +190,15 @@ const fairOffer = {
         1.69,
         1.22
       ],
-      "source": "https://fairxg.com/sport/football/match/jagiellonia-vs-radomiak-radom"
+      "source": "https://fairxg.com/sport/football/match/jagiellonia-vs-radomiak-radom",
+      "probabilities": [
+        60,
+        21,
+        19,
+        58,
+        59,
+        82
+      ]
     },
     {
       "id": "fairxg:2026-11-29T19:45:00+00:00:/sport/football/match/como-vs-juventus",
@@ -163,7 +219,15 @@ const fairOffer = {
         "league": "ita.1",
         "date": "20261129",
         "event": "401874994"
-      }
+      },
+      "probabilities": [
+        50,
+        26,
+        24,
+        57,
+        56,
+        79
+      ]
     },
     {
       "id": "fairxg:2026-11-29T19:45:00+00:00:/sport/football/match/lyon-vs-monaco",
@@ -184,7 +248,15 @@ const fairOffer = {
         "league": "fra.1",
         "date": "20261129",
         "event": "401876389"
-      }
+      },
+      "probabilities": [
+        41,
+        28,
+        32,
+        58,
+        54,
+        78
+      ]
     },
     {
       "id": "fairxg:2026-11-29T20:00:00+00:00:/sport/football/match/sociedad-vs-sevilla",
@@ -205,7 +277,15 @@ const fairOffer = {
         "league": "esp.1",
         "date": "20261129",
         "event": "401882788"
-      }
+      },
+      "probabilities": [
+        45,
+        26,
+        29,
+        58,
+        55,
+        79
+      ]
     },
     {
       "id": "fairxg:2026-11-30T17:30:00+00:00:/sport/football/match/lecce-vs-atalanta",
@@ -226,7 +306,15 @@ const fairOffer = {
         "league": "ita.1",
         "date": "20261130",
         "event": "401875095"
-      }
+      },
+      "probabilities": [
+        23,
+        24,
+        53,
+        57,
+        54,
+        78
+      ]
     },
     {
       "id": "fairxg:2026-11-30T18:00:00+00:00:/sport/football/match/korona-kielce-vs-cracovia",
@@ -242,7 +330,15 @@ const fairOffer = {
         2.22,
         1.4
       ],
-      "source": "https://fairxg.com/sport/football/match/korona-kielce-vs-cracovia"
+      "source": "https://fairxg.com/sport/football/match/korona-kielce-vs-cracovia",
+      "probabilities": [
+        47,
+        26,
+        28,
+        51,
+        45,
+        71
+      ]
     },
     {
       "id": "fairxg:2026-11-30T19:45:00+00:00:/sport/football/match/cagliari-vs-milan",
@@ -263,7 +359,15 @@ const fairOffer = {
         "league": "ita.1",
         "date": "20261130",
         "event": "401875019"
-      }
+      },
+      "probabilities": [
+        18,
+        24,
+        58,
+        55,
+        51,
+        76
+      ]
     },
     {
       "id": "fairxg:2026-11-30T20:00:00+00:00:/sport/football/match/espanol-vs-getafe",
@@ -284,7 +388,15 @@ const fairOffer = {
         "league": "esp.1",
         "date": "20261130",
         "event": "401882792"
-      }
+      },
+      "probabilities": [
+        47,
+        29,
+        24,
+        44,
+        41,
+        68
+      ]
     }
   ]
 };

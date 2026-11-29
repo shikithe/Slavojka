@@ -18,7 +18,8 @@ const displayDate = new Intl.DateTimeFormat('bs-BA',{timeZone:zone,weekday:'shor
 const storageKey = 'gol-linija-v1';
 const read = () => JSON.parse(localStorage.getItem(storageKey)) || {balance:100000,tickets:[],scores:{}};
 let state = read();
-let selection = new Map(), filter = -1, page = 'offer', windowId, matches = [];
+const pageFromHash = () => ({'#xg':'xg','#tiketi':'tickets'}[location.hash] || 'offer');
+let selection = new Map(), filter = -1, page = pageFromHash(), windowId, matches = [];
 const money = cents => euro.format(cents/100);
 const marketOdds = value => value.toFixed(2);
 const save = () => localStorage.setItem(storageKey, JSON.stringify(state));
@@ -69,6 +70,7 @@ function settle() {
 function renderOffer() {
   $('leagues').innerHTML = '<div class="label">LIGE</div>'+[['⚽','Sve lige'],...leagues].map(([flag,name],i)=>
     btn('<span>'+flag+'</span>'+name,'data-league="'+(i-1)+'" class="'+(filter===i-1?'current':'')+'" aria-pressed="'+(filter===i-1)+'"')).join('');
+  const isXg = page === 'xg';
   const groups = leagues.map(([flag,name],i)=>{
     if (filter!==-1 && filter!==i) return '';
     const fixtures=matches.filter(match=>match.league===i);
@@ -76,15 +78,22 @@ function renderOffer() {
     const rows=fixtures.map(match=>{
       const selected=selection.get(match.id)?.market;
       const closed=match.start<=Date.now() || Boolean(state.scores[match.id]);
-      return '<div class="match"><div class="teams">'+match.home+' – '+match.away+'<small>'+displayDate.format(match.start)+(closed?' · Zatvoreno':'')+'</small></div>'+
-        labels.map((market,j)=>btn('<small>'+market+'</small>'+(match.prices[j] == null ? '—' : marketOdds(match.prices[j])),'class="quote '+(selected===market?'selected':'')+
-        '" aria-label="'+match.home+' – '+match.away+', '+market+', '+(match.prices[j] == null ? '—' : marketOdds(match.prices[j]))+'" aria-pressed="'+(selected===market)+'" data-match="'+match.id+'" data-market="'+j+'" '+(closed || match.prices[j] == null?'disabled':''))).join('')+'</div>';
+      const source = isXg ? ' · <a class="source" href="'+escaped(match.source)+'" target="_blank" rel="noopener">FairXG ↗</a>' : '';
+      const cells = labels.map((market,j)=>{
+        const price = match.prices[j] == null ? '—' : marketOdds(match.prices[j]);
+        const probability = match.probabilities?.[j] == null ? '—' : match.probabilities[j]+'%';
+        const value = isXg ? probability : price;
+        return btn('<small>'+market+'</small>'+value,'class="quote '+(selected===market?'selected':'')+
+          '" aria-label="'+match.home+' – '+match.away+', '+market+', '+value+(isXg?', kvota '+price:'')+'" aria-pressed="'+(selected===market)+'" data-match="'+match.id+'" data-market="'+j+'" '+(closed || match.prices[j] == null?'disabled':''));
+      });
+      return '<div class="match'+(isXg?' probabilities':'')+'"><div class="teams">'+match.home+' – '+match.away+'<small>'+displayDate.format(match.start)+(closed?' · Zatvoreno':'')+source+'</small></div>'+cells.join('')+'</div>';
     }).join('');
     return '<section class="group"><div class="grouphead"><span>'+flag+'</span><h2>'+name+'</h2><small>'+fixtures.length+' utakm.</small></div>'+rows+'</section>';
   }).join('');
-  $('content').innerHTML = groups || '<div class="empty">'+(
+  const guide = isXg && groups ? '<p class="xg-guide">FairXG procjene prije meča. GG = oba tima daju gol, 3+ = najmanje tri gola, 2+ = najmanje dva gola. Klik na procenat dodaje tip po kvoti iz Ponude.</p>' : '';
+  $('content').innerHTML = guide + (groups || '<div class="empty">'+(
     windowId===fairOffer.end ? 'Ova ponuda je istekla.' : 'Nema FairXG utakmica u ovoj ligi za odabrani termin.'
-  )+'</div>';
+  )+'</div>');
 }
 const scoreboards = new Map(fairOffer.matches.filter(match=>match.scoreboard).map(match=>[match.id,match.scoreboard]));
 function scoreText(pick, score) {
@@ -131,12 +140,18 @@ function updateTotals() {
   $('return').textContent=money(picks.length?payout(stake,picks):0);
   $('confirm').disabled=!picks.length || stake<1 || stake>state.balance || !Number.isSafeInteger(stake);
 }
+function navigate(destination) {
+  if (page === destination) return;
+  page = destination;
+  history.pushState(null,'',{offer:'#ponuda',xg:'#xg',tickets:'#tiketi'}[destination]);
+}
+window.addEventListener('hashchange',()=>{page=pageFromHash(); render();});
 function render() {
   $('bank').textContent=money(state.balance);
   const active=state.tickets.filter(t=>t.status==='active').length;
   $('activeCount').textContent=active?'('+active+')':'';
-  $('title').textContent=page==='offer'?'Fudbalska ponuda':'Moji tiketi';
-  $('subtitle').textContent=page==='offer'?'Izaberi kvote, složi tiket i prati svaki tip.':'Prati rezultate, statuse tipova i stanje tiketa.';
+  $('title').textContent={offer:'Fudbalska ponuda',xg:'xG · FairXG procjene',tickets:'Moji tiketi'}[page];
+  $('subtitle').textContent={offer:'Izaberi kvote, složi tiket i prati svaki tip.',xg:'Procenti prolaza za svako tržište iz ponude.',tickets:'Prati rezultate, statuse tipova i stanje tiketa.'}[page];
   document.querySelectorAll('[data-page]').forEach(button=>button.classList.toggle('current',button.dataset.page===page));
   renderOffer();
   if(page==='tickets') renderTickets();
@@ -146,8 +161,8 @@ $('quick').innerHTML=[5,10,25,50].map(n=>btn(n+' €','data-stake="'+n+'"')).joi
 document.addEventListener('click',event=>{
   const target=event.target.closest('button');
   if (!target) return;
-  if (target.dataset.page) { page=target.dataset.page; render(); }
-  if ('league' in target.dataset) { filter=Number(target.dataset.league); page='offer'; render(); }
+  if (target.dataset.page) { navigate(target.dataset.page); render(); }
+  if ('league' in target.dataset) { filter=Number(target.dataset.league); if (page==='tickets') navigate('offer'); render(); }
   if (target.dataset.match) {
     if (syncOffer()) { render(); return; }
     const match=matches.find(m=>m.id===target.dataset.match);
@@ -182,7 +197,7 @@ $('form').addEventListener('submit',event=>{
     save();
     selection.clear();
     $('stake').value='';
-    page='tickets'; render();
+    navigate('tickets'); render();
     $('message').textContent='Tiket je potvrđen.';
   }).catch(()=>{render(); $('message').textContent='Tiket nije sačuvan. Provjeri pohranu preglednika.';});
 });
@@ -209,7 +224,7 @@ window.addEventListener('storage',event=>{if(event.key===storageKey){state=read(
 setInterval(()=>{
   const changed=syncOffer();
   if (changed) render();
-  else if (page==='offer') renderOffer();
+  else if (page!=='tickets') renderOffer();
 },30000);
 syncOffer(); render();
 
