@@ -1,104 +1,136 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "feedback": "ALIASES_RESEARCH_REQUIRED",
-  "source_fingerprint": "07b2619dc82a19bd6004f04e4bedb275940ab0b4fac43529a0efdf86cff40389",
-  "count": 12,
+  "source_fingerprint": "dee5694359d8ac3c2a6b9c1cc158f65b40580619c0cc74be97440b44846998c9",
+  "count": 16,
   "unmatched": [
     {
-      "fixture_id": "espn:football:esp.1:401882796",
-      "match": "Real Betis - Rayo Vallecano",
-      "league": "esp.1",
+      "fixture_id": "espn:football:ned.1:401875538",
+      "match": "ADO Den Haag - FC Utrecht",
+      "league": "ned.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:ger.1:401884721",
-      "match": "FC Cologne - SV Elversberg",
-      "league": "ger.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:bel.1:401878929",
-      "match": "KVC Westerlo - RAAL La Louvière",
+      "fixture_id": "espn:football:bel.1:401878926",
+      "match": "Sint-Truidense - Racing Genk",
       "league": "bel.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:tur.1:401888368",
-      "match": "Gaziantep FK - Amed SFK",
+      "fixture_id": "espn:football:tur.1:401888242",
+      "match": "Eyupspor - Istanbul Basaksehir",
       "league": "tur.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:bel.1:401878932",
-      "match": "Cercle Brugge KSV - KV Mechelen",
+      "fixture_id": "espn:football:ned.1:401875535",
+      "match": "Feyenoord Rotterdam - Ajax Amsterdam",
+      "league": "ned.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875534",
+      "match": "Fortuna Sittard - Heerenveen",
+      "league": "ned.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876393",
+      "match": "AJ Auxerre - Marseille",
+      "league": "fra.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882794",
+      "match": "Deportivo - Barcelona",
+      "league": "esp.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875532",
+      "match": "PEC Zwolle - AZ Alkmaar",
+      "league": "ned.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:tur.1:401888238",
+      "match": "Fenerbahce - Erzurum BB",
+      "league": "tur.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878927",
+      "match": "Standard Liege - Club Brugge",
       "league": "bel.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:bel.1:401878931",
-      "match": "Lommel SK - Zulte-Waregem",
-      "league": "bel.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:bel.1:401878933",
-      "match": "Royal Charleroi SC - Waasland-Beveren",
-      "league": "bel.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:por.1:401885385",
-      "match": "Vitória de Guimaraes - Estrela",
-      "league": "por.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:arg.1:401936353",
-      "match": "Vélez Sarsfield - Independiente",
-      "league": "arg.1",
-      "status": "unavailable",
-      "reason": "competition_not_mapped",
-      "matching_pass": "competition_unavailable"
-    },
-    {
-      "fixture_id": "espn:football:bra.1:401841336",
-      "match": "Botafogo - Bahia",
+      "fixture_id": "espn:football:bra.1:401841333",
+      "match": "Coritiba - Flamengo",
       "league": "bra.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:arg.1:401936413",
-      "match": "Instituto (Córdoba) - River Plate",
+      "fixture_id": "espn:football:arg.1:401936373",
+      "match": "Rosario Central - Barracas Central",
       "league": "arg.1",
       "status": "unavailable",
       "reason": "competition_not_mapped",
       "matching_pass": "competition_unavailable"
     },
     {
-      "fixture_id": "espn:football:usa.1:401933726",
-      "match": "LAFC - St. Louis CITY SC",
-      "league": "usa.1",
+      "fixture_id": "espn:football:por.1:401885387",
+      "match": "FC Porto - Sporting CP",
+      "league": "por.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:bra.1:401841331",
+      "match": "Internacional - Red Bull Bragantino",
+      "league": "bra.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:bra.1:401841328",
+      "match": "Atlético-MG - Vasco da Gama",
+      "league": "bra.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:arg.1:401936657",
+      "match": "Boca Juniors - Gimnasia La Plata",
+      "league": "arg.1",
+      "status": "unavailable",
+      "reason": "competition_not_mapped",
+      "matching_pass": "competition_unavailable"
     }
   ],
   "instructions": "Research provider presence and team aliases independently; require source URLs and ordered home/away, same league and date. Never invent probabilities."
