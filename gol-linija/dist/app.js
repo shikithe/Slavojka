@@ -40,7 +40,7 @@ function syncOffer(now = Date.now()) {
   return true;
 }
 function legStatus(market, score) {
-  if (!score) return 'active';
+  if (!score || (score.provider === 'ESPN' && !score.final)) return 'active';
   const {home,away,final} = score;
   let passed;
   switch (market) {
@@ -86,17 +86,28 @@ function renderOffer() {
     windowId===fairOffer.end ? 'Ova ponuda je istekla.' : 'Nema FairXG utakmica u ovoj ligi za odabrani termin.'
   )+'</div>';
 }
-function renderTickets() {
+const scoreboards = new Map(fairOffer.matches.filter(match=>match.scoreboard).map(match=>[match.id,match.scoreboard]));
+function scoreText(pick, score) {
+  if (!score) {
+    if (pick.start>Date.now()) return 'Početak '+displayDate.format(pick.start);
+    return scoreboards.has(pick.id) ? 'Čeka se rezultat' : 'Rezultat se unosi ručno';
+  }
+  const phase = score.final ? 'Kraj' : score.minute || 'U toku';
+  return phase+' · '+score.home+' : '+score.away;
+}
+function renderTickets(preserveEditor = false) {
   const activeMatches = [...new Map(state.tickets.flatMap(ticket=>ticket.picks).filter(p=>!state.scores[p.id]?.final).map(p=>[p.id,p])).values()];
   const tester = activeMatches.length ? '<details class="test"><summary>Unesi rezultat</summary><p>Unesi potvrđene golove. „Kraj“ zaključava rezultat.</p><form id="scoreForm"><select aria-label="Utakmica" name="match">'+activeMatches.map(p=>'<option value="'+p.id+'">'+p.home+' – '+p.away+'</option>').join('')+'</select><input name="home" type="number" min="0" max="99" required aria-label="Golovi domaćina"><input name="away" type="number" min="0" max="99" required aria-label="Golovi gosta"><button type="submit">U toku</button><button type="submit" value="final">Kraj</button></form><p id="scoreMessage" role="status"></p></details>' : '';
-  $('content').innerHTML = tester + (state.tickets.length ? state.tickets.map(ticket=>
+  const history = state.tickets.length ? state.tickets.map(ticket=>
     '<article class="ticket '+ticket.status+'"><div class="tickethead"><b>Tiket · '+displayDate.format(ticket.created)+'</b><span class="pill status">'+statusText[ticket.status]+'</span></div>'+
     ticket.picks.map(pick=>{
       const score=state.scores[pick.id];
       const grade=legStatus(pick.market,score);
-      return '<div class="pick '+grade+'"><div><b>'+pick.home+' – '+pick.away+'</b><small>'+pick.market+' · '+marketOdds(pick.price)+(score?' · '+score.home+' : '+score.away+(score.final?' (kraj)':' (u toku)'):'')+'</small></div><span class="status">'+statusText[grade]+'</span></div>';
+      return '<div class="pick '+grade+'"><div><b>'+pick.home+' – '+pick.away+'</b><small>'+pick.market+' · '+marketOdds(pick.price)+'</small><small>'+scoreText(pick,score)+'</small></div><span class="status">'+statusText[grade]+'</span></div>';
     }).join('')+'<div class="total"><span>Ulog '+money(ticket.stake)+' · Kvota '+marketOdds(ticketOdds(ticket.picks))+'</span><b>'+money(ticket.status==='lost'?0:ticket.payout)+'</b></div></article>'
-  ).join('') : '<div class="empty">Još nema potvrđenih tiketa.</div>');
+  ).join('') : '<div class="empty">Još nema potvrđenih tiketa.</div>';
+  if (preserveEditor && $('ticketHistory')) { $('ticketHistory').innerHTML=history; return; }
+  $('content').innerHTML=tester+'<div id="ticketHistory">'+history+'</div>';
   fillScore();
 }
 function fillScore() {
@@ -185,7 +196,7 @@ $('content').addEventListener('submit',event=>{
   const home=Number(form.elements.home.value), away=Number(form.elements.away.value), final=event.submitter?.value==='final';
   transact(()=>{
     const old=state.scores[id];
-    if (old?.final || home<(old?.home??0) || away<(old?.away??0)) {
+    if (old?.final || (old?.provider !== 'ESPN' && (home<(old?.home??0) || away<(old?.away??0)))) {
       if ($('scoreMessage')) $('scoreMessage').textContent='Potvrđeni golovi se ne mogu smanjiti, a rezultat na kraju je zaključan.';
       return;
     }
@@ -201,3 +212,75 @@ setInterval(()=>{
   else if (page==='offer') renderOffer();
 },30000);
 syncOffer(); render();
+
+function parseScore(event) {
+  const competition = event.competitions?.[0];
+  const status = competition?.status || event.status;
+  const type = status?.type;
+  const final = type?.completed === true && type.name === 'STATUS_FULL_TIME';
+  if (!final && type?.state !== 'in') return null;
+  const values = ['home','away'].map(side=>competition?.competitors?.find(team=>team.homeAway===side)?.score);
+  if (values.some(value=>!/^\d+$/.test(String(value)))) return null;
+  const clock = String(status.displayClock || '');
+  const minute = type.name === 'STATUS_HALFTIME' ? 'Poluvrijeme'
+    : /^\d{1,3}['′]?(?:\+\d{1,2}['′]?)?$/.test(clock) ? clock.replaceAll(/[′']/g,'')+'′'
+    : 'U toku';
+  return {home:Number(values[0]),away:Number(values[1]),final,minute:final?'':minute,provider:'ESPN'};
+}
+
+let refreshingScores = false;
+async function refreshScores() {
+  if (refreshingScores || document.hidden) return;
+  const groups = new Map();
+  for (const ticket of state.tickets) {
+    for (const pick of ticket.picks) {
+      const ref = scoreboards.get(pick.id);
+      if (!ref || pick.start>Date.now() || state.scores[pick.id]?.final) continue;
+      const key = ref.league+'/scoreboard?dates='+ref.date;
+      if (!groups.has(key)) groups.set(key,new Map());
+      groups.get(key).set(ref.event,pick.id);
+    }
+  }
+  if (!groups.size) return;
+  refreshingScores = true;
+  try {
+    const feeds = await Promise.allSettled([...groups].map(async ([query, refs])=>{
+      const response = await fetch('https://site.api.espn.com/apis/site/v2/sports/soccer/'+query,{
+        cache:'no-store', signal:AbortSignal.timeout(10000)
+      });
+      if (!response.ok) throw new Error('Rezultat nedostupan');
+      const {events} = await response.json();
+      return events.filter(event=>refs.has(String(event.id))).map(event=>[refs.get(String(event.id)),parseScore(event)]);
+    }));
+    await transact(()=>{
+      let changed = false;
+      for (const result of feeds) {
+        if (result.status !== 'fulfilled') continue;
+        for (const [id,score] of result.value) {
+          const old = state.scores[id];
+          if (!score || old?.final || (old && old.provider !== 'ESPN' && !score.final)) continue;
+          if (JSON.stringify(old) === JSON.stringify(score)) continue;
+          state.scores[id] = score;
+          changed = true;
+        }
+      }
+      if (changed) {
+        settle(); save();
+        if (!$('scoreForm')?.closest('details').open) render();
+        else {
+          renderTickets(true);
+          $('bank').textContent=money(state.balance);
+          const active=state.tickets.filter(ticket=>ticket.status==='active').length;
+          $('activeCount').textContent=active?'('+active+')':'';
+        }
+      }
+    });
+  } catch (error) {
+    console.warn('Osvježavanje rezultata nije uspjelo.',error);
+  } finally {
+    refreshingScores = false;
+  }
+}
+document.addEventListener('visibilitychange',refreshScores);
+setInterval(refreshScores,20000);
+refreshScores();

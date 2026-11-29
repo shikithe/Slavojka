@@ -16,7 +16,12 @@ const fairOffer = {
         1.4,
         1.13
       ],
-      "source": "https://fairxg.com/sport/football/match/roma-vs-monza"
+      "source": "https://fairxg.com/sport/football/match/roma-vs-monza",
+      "scoreboard": {
+        "league": "ita.1",
+        "date": "20261129",
+        "event": "401874769"
+      }
     },
     {
       "id": "fairxg:2026-11-29T17:30:00+00:00:/sport/football/match/standard-vs-club-brugge",
@@ -32,7 +37,12 @@ const fairOffer = {
         1.66,
         1.22
       ],
-      "source": "https://fairxg.com/sport/football/match/standard-vs-club-brugge"
+      "source": "https://fairxg.com/sport/football/match/standard-vs-club-brugge",
+      "scoreboard": {
+        "league": "bel.1",
+        "date": "20261129",
+        "event": "401878927"
+      }
     },
     {
       "id": "fairxg:2026-11-29T17:30:00+00:00:/sport/football/match/celta-vs-villarreal",
@@ -48,7 +58,12 @@ const fairOffer = {
         1.91,
         1.3
       ],
-      "source": "https://fairxg.com/sport/football/match/celta-vs-villarreal"
+      "source": "https://fairxg.com/sport/football/match/celta-vs-villarreal",
+      "scoreboard": {
+        "league": "esp.1",
+        "date": "20261129",
+        "event": "401882795"
+      }
     },
     {
       "id": "fairxg:2026-11-29T18:15:00+00:00:/sport/football/match/st-gilloise-vs-gent",
@@ -64,7 +79,12 @@ const fairOffer = {
         1.86,
         1.28
       ],
-      "source": "https://fairxg.com/sport/football/match/st-gilloise-vs-gent"
+      "source": "https://fairxg.com/sport/football/match/st-gilloise-vs-gent",
+      "scoreboard": {
+        "league": "bel.1",
+        "date": "20261129",
+        "event": "401878925"
+      }
     },
     {
       "id": "fairxg:2026-11-29T18:30:00+00:00:/sport/football/match/dortmund-vs-leverkusen",
@@ -80,7 +100,12 @@ const fairOffer = {
         1.81,
         1.27
       ],
-      "source": "https://fairxg.com/sport/football/match/dortmund-vs-leverkusen"
+      "source": "https://fairxg.com/sport/football/match/dortmund-vs-leverkusen",
+      "scoreboard": {
+        "league": "ger.1",
+        "date": "20261129",
+        "event": "401884727"
+      }
     },
     {
       "id": "fairxg:2026-11-29T19:00:00+00:00:/sport/football/match/nijmegen-vs-twente",
@@ -96,7 +121,12 @@ const fairOffer = {
         1.54,
         1.18
       ],
-      "source": "https://fairxg.com/sport/football/match/nijmegen-vs-twente"
+      "source": "https://fairxg.com/sport/football/match/nijmegen-vs-twente",
+      "scoreboard": {
+        "league": "ned.1",
+        "date": "20261129",
+        "event": "401875533"
+      }
     },
     {
       "id": "fairxg:2026-11-29T19:15:00+00:00:/sport/football/match/jagiellonia-vs-radomiak-radom",
@@ -128,7 +158,12 @@ const fairOffer = {
         1.79,
         1.26
       ],
-      "source": "https://fairxg.com/sport/football/match/como-vs-juventus"
+      "source": "https://fairxg.com/sport/football/match/como-vs-juventus",
+      "scoreboard": {
+        "league": "ita.1",
+        "date": "20261129",
+        "event": "401874994"
+      }
     },
     {
       "id": "fairxg:2026-11-29T19:45:00+00:00:/sport/football/match/lyon-vs-monaco",
@@ -144,7 +179,12 @@ const fairOffer = {
         1.86,
         1.28
       ],
-      "source": "https://fairxg.com/sport/football/match/lyon-vs-monaco"
+      "source": "https://fairxg.com/sport/football/match/lyon-vs-monaco",
+      "scoreboard": {
+        "league": "fra.1",
+        "date": "20261129",
+        "event": "401876389"
+      }
     },
     {
       "id": "fairxg:2026-11-29T20:00:00+00:00:/sport/football/match/sociedad-vs-sevilla",
@@ -160,7 +200,12 @@ const fairOffer = {
         1.8,
         1.26
       ],
-      "source": "https://fairxg.com/sport/football/match/sociedad-vs-sevilla"
+      "source": "https://fairxg.com/sport/football/match/sociedad-vs-sevilla",
+      "scoreboard": {
+        "league": "esp.1",
+        "date": "20261129",
+        "event": "401882788"
+      }
     },
     {
       "id": "fairxg:2026-11-30T17:30:00+00:00:/sport/football/match/lecce-vs-atalanta",
@@ -176,7 +221,12 @@ const fairOffer = {
         1.86,
         1.28
       ],
-      "source": "https://fairxg.com/sport/football/match/lecce-vs-atalanta"
+      "source": "https://fairxg.com/sport/football/match/lecce-vs-atalanta",
+      "scoreboard": {
+        "league": "ita.1",
+        "date": "20261130",
+        "event": "401875095"
+      }
     },
     {
       "id": "fairxg:2026-11-30T18:00:00+00:00:/sport/football/match/korona-kielce-vs-cracovia",
@@ -208,7 +258,12 @@ const fairOffer = {
         1.94,
         1.31
       ],
-      "source": "https://fairxg.com/sport/football/match/cagliari-vs-milan"
+      "source": "https://fairxg.com/sport/football/match/cagliari-vs-milan",
+      "scoreboard": {
+        "league": "ita.1",
+        "date": "20261130",
+        "event": "401875019"
+      }
     },
     {
       "id": "fairxg:2026-11-30T20:00:00+00:00:/sport/football/match/espanol-vs-getafe",
@@ -224,7 +279,12 @@ const fairOffer = {
         2.46,
         1.48
       ],
-      "source": "https://fairxg.com/sport/football/match/espanol-vs-getafe"
+      "source": "https://fairxg.com/sport/football/match/espanol-vs-getafe",
+      "scoreboard": {
+        "league": "esp.1",
+        "date": "20261130",
+        "event": "401882792"
+      }
     }
   ]
 };
