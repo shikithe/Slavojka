@@ -25,6 +25,50 @@ ALIASES = {'roma':'as roma', 'standard':'standard liege', 'celta':'celta vigo',
            'ath madrid':'atletico madrid', 'tottenham':'tottenham hotspur'}
 
 
+RESULTS_LEAGUES = ('engleska/premier-league','spanjolska/laliga','njemacka/bundesliga',
+                   'italija/serie-a','francuska/ligue-1','nizozemska/eredivisie',
+                   'belgija/jupiler-pro-league','skotska/premiership','poljska/ekstraklasa',
+                   'europa/liga-prvaka','europa/europska-liga','europa/konferencijska-liga')
+RESULTS_ALIASES = {'korona kielce':'korona','bayern munich':'bayern','ath madrid':'atletico madrid',
+                   'man united':'manchester utd','manchester united':'manchester utd',
+                   'nott m forest':'nottingham forest','ath bilbao':'athletic bilbao',
+                   'st gilloise':'royale union sg','standard':'st liege','espanol':'espanyol',
+                   'sociedad':'real sociedad','man city':'manchester city','dundee':'dundee fc',
+                   'dundee united':'dundee utd','celta':'celta vigo','leverkusen':'bayer leverkusen',
+                   'dortmund':'borussia dortmund','nijmegen':'nec nijmegen','twente':'fc twente'}
+
+
+def results_name(name):
+    name = unicodedata.normalize('NFKD', unescape(name).lower())
+    name = ' '.join(re.findall(r'[a-z0-9]+', ''.join(c for c in name if not unicodedata.combining(c))))
+    return RESULTS_ALIASES.get(name,name)
+
+
+def link_rezultati(fixtures):
+    for index in sorted({match['league'] for match in fixtures}):
+        league = RESULTS_LEAGUES[index]
+        try:
+            html = fetch(f'https://www.rezultati.com/nogomet/{league}/raspored/')
+        except OSError as error:
+            print(f'Rezultati.com {league}: {error}')
+            continue
+        records = {}
+        for record in re.finditer(r'AA÷([a-zA-Z0-9]{8})¬([^~]{1,2500})',html):
+            fields = dict(re.findall(r'(?:^|¬)([A-Z]+)÷([^¬]+)',record[2]))
+            if not all(key in fields for key in ('AD','AE','AF','PX','PY')):
+                continue
+            if not re.fullmatch(r'\d{10}',fields['AD']) or not all(re.fullmatch(r'[a-zA-Z0-9]{8}',fields[k]) for k in ('PX','PY')):
+                continue
+            key = int(fields['AD'])*1000,results_name(fields['AE']),results_name(fields['AF'])
+            records.setdefault(key,{})[record[1]]=dict(event=record[1],home=fields['PX'],away=fields['PY'])
+        for match in fixtures:
+            if match['league'] != index:
+                continue
+            candidates=records.get((match['start'],results_name(match['home']),results_name(match['away'])),{})
+            if len(candidates)==1:
+                match['rezultati']=next(iter(candidates.values()))
+
+
 def offer_window(now, next_window=False):
     boundaries = [datetime.combine(now.date() + timedelta(days=day), time(9), ZONE)
                   for day in range(-7, 8)
@@ -126,6 +170,7 @@ def main():
     for match in fixtures:
         add_markets(match, fetch(match['source']))
         clock.sleep(0.5)
+    link_rezultati(fixtures)
     link_scores(fixtures)
     fixtures.sort(key=lambda fixture:(fixture['start'],fixture['league'],fixture['id']))
     snapshot = dict(start=milliseconds(start), end=milliseconds(end), matches=fixtures,
@@ -134,7 +179,7 @@ def main():
     temp = args.output.with_suffix('.tmp')
     temp.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     temp.replace(args.output)
-    print(f'{start.isoformat()} → {end.isoformat()}: {len(fixtures)} matches; {sum("scoreboard" in m for m in fixtures)} with ESPN mapping')
+    print(f'{start.isoformat()} → {end.isoformat()}: {len(fixtures)} matches; {sum("rezultati" in m for m in fixtures)} Rezultati.com, {sum("scoreboard" in m for m in fixtures)} ESPN')
 
 
 if __name__ == '__main__':
