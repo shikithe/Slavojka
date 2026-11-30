@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
   "model": "FairXG",
-  "source_fingerprint": "91b14c40f41820dc8f02dc753407a9dff5485828f8de8c71f7ce219c2c186f2f",
-  "generated_at_utc": "2026-11-30T08:46:41.924968+00:00",
+  "source_fingerprint": "47becf79c2e999da9994a566546ee9988cd0fc76a10fb33a3a60b7400fe81143",
+  "generated_at_utc": "2026-11-30T20:03:22.065252+00:00",
   "coverage": {
     "espn_total": 7,
     "matched": 7,
