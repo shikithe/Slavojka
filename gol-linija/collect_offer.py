@@ -19,7 +19,10 @@ ALIASES = {'roma':'as roma', 'standard':'standard liege', 'celta':'celta vigo',
            'st gilloise':'union st gilloise', 'gent':'kaa gent',
            'dortmund':'borussia dortmund', 'leverkusen':'bayer leverkusen',
            'nijmegen':'nec nijmegen', 'twente':'fc twente', 'sociedad':'real sociedad',
-           'monaco':'as monaco', 'milan':'ac milan', 'espanol':'espanyol'}
+           'monaco':'as monaco', 'milan':'ac milan', 'espanol':'espanyol',
+           'hull':'hull city', 'nott m forest':'nottingham forest',
+           'newcastle':'newcastle united', 'man united':'manchester united',
+           'ath madrid':'atletico madrid', 'tottenham':'tottenham hotspur'}
 
 
 def offer_window(now, next_window=False):
