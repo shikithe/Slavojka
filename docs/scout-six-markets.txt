@@ -1,30 +1,10 @@
-FAIRXG DAILY LIST | 2026-11-29
-Covered ESPN matches: 27/43
+FAIRXG DAILY LIST | 2026-11-30
+Covered ESPN matches: 7/7
 FIXTURE | 1 | X | 2 | 3+ | GG | NG | RANKED MARKET | EV %
-AS Roma - Monza | 83.0 | 11.0 | 6.0 | 72.0 | 55.0 | 45.0 | 1 | 0.43
-Union St.-Gilloise - KAA Gent | 67.0 | 20.0 | 13.0 | 54.0 | 45.0 | 55.0 | 1 | -0.17
-Arsenal - Manchester City | 50.0 | 25.0 | 26.0 | 46.0 | 50.0 | 50.0 | NG | 15.0
-Brighton & Hove Albion - Newcastle United | 63.0 | 20.0 | 17.0 | 63.0 | 52.0 | 48.0 | 1 | 0.17
-Lyon - AS Monaco | 41.0 | 28.0 | 32.0 | 54.0 | 58.0 | 42.0 | 3+ | 8.54
-Sassuolo - Napoli | 19.0 | 21.0 | 60.0 | 60.0 | 59.0 | 41.0 | 2 | 2.6
-Como - Juventus | 50.0 | 26.0 | 24.0 | 56.0 | 57.0 | 43.0 | 3+ | 5.28
-TSG Hoffenheim - FC Augsburg | 58.0 | 20.0 | 23.0 | 65.0 | 65.0 | 35.0 | 1 | 2.08
-Udinese - Fiorentina | 31.0 | 26.0 | 44.0 | 57.0 | 60.0 | 40.0 | 3+ | 2.03
-Real Sociedad - Sevilla | 45.0 | 26.0 | 29.0 | 55.0 | 58.0 | 42.0 | 3+ | 2.3
-NEC Nijmegen - FC Twente | 24.0 | 22.0 | 53.0 | 65.0 | 66.0 | 34.0 | GG | -10.24
-Crystal Palace - Hull City | 52.0 | 24.0 | 23.0 | 54.0 | 54.0 | 46.0 | 3+ | 0.98
-Heart of Midlothian - Celtic | 26.0 | 23.0 | 51.0 | 62.0 | 64.0 | 36.0 | GG | -9.12
-Everton - Liverpool | 20.0 | 24.0 | 56.0 | 55.0 | 56.0 | 44.0 | 2 | -1.44
-Borussia Dortmund - Bayer Leverkusen | 46.0 | 23.0 | 31.0 | 55.0 | 59.0 | 41.0 | NG | 11.93
-Toulouse - Stade Rennais | 38.0 | 26.0 | 37.0 | 56.0 | 58.0 | 42.0 | 2 | 15.81
-Çorum FK - Kocaelispor | 51.0 | 26.0 | 23.0 | 47.0 | 52.0 | 48.0 | 1 | 2.0
-Antwerp - Anderlecht | 26.0 | 24.0 | 50.0 | 58.0 | 60.0 | 40.0 | 3+ | -4.88
-SC Freiburg - RB Leipzig | 35.0 | 24.0 | 41.0 | 62.0 | 64.0 | 36.0 | 3+ | -8.86
-Fulham - AFC Bournemouth | 34.0 | 27.0 | 39.0 | 49.0 | 53.0 | 47.0 | NG | 3.4
-Sunderland - Tottenham Hotspur | 25.0 | 27.0 | 48.0 | 43.0 | 49.0 | 51.0 | NG | -2.08
-Celta Vigo - Villarreal | 35.0 | 26.0 | 39.0 | 52.0 | 57.0 | 43.0 | 3+ | -4.32
-Mirassol - Athletico-PR | 47.0 | 26.0 | 26.0 | 48.0 | 53.0 | 47.0 | NG | -0.83
-Valencia - Osasuna | 45.0 | 29.0 | 26.0 | 43.0 | 49.0 | 51.0 | 1 | -0.1
-Vitória - Santos | 30.0 | 27.0 | 43.0 | 49.0 | 54.0 | 46.0 | None | None
-Corinthians - Grêmio | 61.0 | 23.0 | 16.0 | 43.0 | 48.0 | 52.0 | None | None
-Gil Vicente - Estoril | 54.0 | 25.0 | 21.0 | 48.0 | 50.0 | 50.0 | None | None
+Benfica - FC Famalicao | 83.0 | 11.0 | 6.0 | 54.0 | 52.0 | 48.0 | 1 | -3.72
+Casa Pia - Braga | 12.0 | 21.0 | 67.0 | 45.0 | 47.0 | 53.0 | 2 | 1.17
+Besiktas - Galatasaray | 48.0 | 24.0 | 29.0 | 66.0 | 67.0 | 33.0 | 3+ | -1.0
+Cagliari - AC Milan | 18.0 | 24.0 | 58.0 | 51.0 | 55.0 | 45.0 | 2 | 2.66
+Goztepe - Trabzonspor | 28.0 | 24.0 | 47.0 | 58.0 | 61.0 | 39.0 | 3+ | -3.72
+Lecce - Atalanta | 23.0 | 24.0 | 53.0 | 54.0 | 57.0 | 43.0 | 2 | 0.17
+Espanyol - Getafe | 47.0 | 29.0 | 24.0 | 41.0 | 44.0 | 56.0 | NG | -4.24
