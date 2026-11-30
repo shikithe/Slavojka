@@ -1,0 +1,510 @@
+{
+  "start": 1796112000000,
+  "end": 1796371200000,
+  "matches": [
+    {
+      "id": "fairxg:2026-12-01T20:00:00+00:00:/sport/football/match/coventry-vs-ipswich",
+      "league": 0,
+      "home": "Coventry",
+      "away": "Ipswich",
+      "start": 1796155200000,
+      "prices": [
+        2.45,
+        3.74,
+        3.09,
+        1.73,
+        1.85,
+        1.28
+      ],
+      "probabilities": [
+        41,
+        27,
+        32,
+        58,
+        54,
+        78
+      ],
+      "source": "https://fairxg.com/sport/football/match/coventry-vs-ipswich",
+      "scoreboard": {
+        "league": "eng.1",
+        "date": "20261201",
+        "event": "401879221"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T18:00:00+00:00:/sport/football/match/sociedad-vs-real-madrid",
+      "league": 1,
+      "home": "Sociedad",
+      "away": "Real Madrid",
+      "start": 1796234400000,
+      "prices": [
+        6.76,
+        5.78,
+        1.47,
+        1.54,
+        1.42,
+        1.13
+      ],
+      "probabilities": [
+        15,
+        17,
+        68,
+        65,
+        70,
+        88
+      ],
+      "source": "https://fairxg.com/sport/football/match/sociedad-vs-real-madrid",
+      "scoreboard": {
+        "league": "esp.1",
+        "date": "20261202",
+        "event": "401882698"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:30:00+00:00:/sport/football/match/chelsea-vs-crystal-palace",
+      "league": 0,
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "start": 1796239800000,
+      "prices": [
+        1.57,
+        5.05,
+        6.01,
+        1.64,
+        1.65,
+        1.21
+      ],
+      "probabilities": [
+        64,
+        20,
+        17,
+        61,
+        60,
+        82
+      ],
+      "source": "https://fairxg.com/sport/football/match/chelsea-vs-crystal-palace",
+      "scoreboard": {
+        "league": "eng.1",
+        "date": "20261202",
+        "event": "401879222"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:30:00+00:00:/sport/football/match/hull-vs-nott-m-forest",
+      "league": 0,
+      "home": "Hull",
+      "away": "Nott'm Forest",
+      "start": 1796239800000,
+      "prices": [
+        4.12,
+        3.87,
+        2.01,
+        1.95,
+        2.14,
+        1.37
+      ],
+      "probabilities": [
+        24,
+        26,
+        50,
+        51,
+        47,
+        73
+      ],
+      "source": "https://fairxg.com/sport/football/match/hull-vs-nott-m-forest"
+    },
+    {
+      "id": "fairxg:2026-12-02T19:30:00+00:00:/sport/football/match/liverpool-vs-sunderland",
+      "league": 0,
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "start": 1796239800000,
+      "prices": [
+        1.33,
+        6.51,
+        10.59,
+        2.17,
+        1.66,
+        1.22
+      ],
+      "probabilities": [
+        75,
+        15,
+        9,
+        46,
+        60,
+        82
+      ],
+      "source": "https://fairxg.com/sport/football/match/liverpool-vs-sunderland",
+      "scoreboard": {
+        "league": "eng.1",
+        "date": "20261202",
+        "event": "401879219"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:30:00+00:00:/sport/football/match/man-city-vs-leeds",
+      "league": 0,
+      "home": "Man City",
+      "away": "Leeds",
+      "start": 1796239800000,
+      "prices": [
+        1.67,
+        4.7,
+        5.33,
+        1.77,
+        1.8,
+        1.26
+      ],
+      "probabilities": [
+        60,
+        21,
+        19,
+        56,
+        56,
+        79
+      ],
+      "source": "https://fairxg.com/sport/football/match/man-city-vs-leeds",
+      "scoreboard": {
+        "league": "eng.1",
+        "date": "20261202",
+        "event": "401879218"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:45:00+00:00:/sport/football/match/dundee-vs-celtic",
+      "league": 7,
+      "home": "Dundee",
+      "away": "Celtic",
+      "start": 1796240700000,
+      "prices": [
+        9.4,
+        6.64,
+        1.35,
+        1.62,
+        1.48,
+        1.15
+      ],
+      "probabilities": [
+        11,
+        15,
+        74,
+        62,
+        68,
+        87
+      ],
+      "source": "https://fairxg.com/sport/football/match/dundee-vs-celtic",
+      "scoreboard": {
+        "league": "sco.1",
+        "date": "20261202",
+        "event": "401878326"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:45:00+00:00:/sport/football/match/falkirk-vs-motherwell",
+      "league": 7,
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "start": 1796240700000,
+      "prices": [
+        2.41,
+        4.05,
+        2.95,
+        1.74,
+        1.87,
+        1.29
+      ],
+      "probabilities": [
+        41,
+        25,
+        34,
+        57,
+        53,
+        78
+      ],
+      "source": "https://fairxg.com/sport/football/match/falkirk-vs-motherwell",
+      "scoreboard": {
+        "league": "sco.1",
+        "date": "20261202",
+        "event": "401878325"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:45:00+00:00:/sport/football/match/hearts-vs-aberdeen",
+      "league": 7,
+      "home": "Hearts",
+      "away": "Aberdeen",
+      "start": 1796240700000,
+      "prices": [
+        1.6,
+        5.08,
+        5.6,
+        1.85,
+        1.76,
+        1.25
+      ],
+      "probabilities": [
+        62,
+        20,
+        18,
+        54,
+        57,
+        80
+      ],
+      "source": "https://fairxg.com/sport/football/match/hearts-vs-aberdeen",
+      "scoreboard": {
+        "league": "sco.1",
+        "date": "20261202",
+        "event": "401878324"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:45:00+00:00:/sport/football/match/kilmarnock-vs-hibernian",
+      "league": 7,
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "start": 1796240700000,
+      "prices": [
+        3.54,
+        4.09,
+        2.11,
+        1.7,
+        1.81,
+        1.26
+      ],
+      "probabilities": [
+        28,
+        24,
+        47,
+        59,
+        55,
+        79
+      ],
+      "source": "https://fairxg.com/sport/football/match/kilmarnock-vs-hibernian",
+      "scoreboard": {
+        "league": "sco.1",
+        "date": "20261202",
+        "event": "401878323"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:45:00+00:00:/sport/football/match/rangers-vs-dundee-united",
+      "league": 7,
+      "home": "Rangers",
+      "away": "Dundee United",
+      "start": 1796240700000,
+      "prices": [
+        1.26,
+        8.08,
+        12.36,
+        1.65,
+        1.45,
+        1.14
+      ],
+      "probabilities": [
+        80,
+        12,
+        8,
+        60,
+        69,
+        87
+      ],
+      "source": "https://fairxg.com/sport/football/match/rangers-vs-dundee-united",
+      "scoreboard": {
+        "league": "sco.1",
+        "date": "20261202",
+        "event": "401878322"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T19:45:00+00:00:/sport/football/match/st-johnstone-vs-st-mirren",
+      "league": 7,
+      "home": "St Johnstone",
+      "away": "St Mirren",
+      "start": 1796240700000,
+      "prices": [
+        2.12,
+        3.98,
+        3.61,
+        1.91,
+        1.99,
+        1.33
+      ],
+      "probabilities": [
+        47,
+        25,
+        28,
+        52,
+        50,
+        75
+      ],
+      "source": "https://fairxg.com/sport/football/match/st-johnstone-vs-st-mirren",
+      "scoreboard": {
+        "league": "sco.1",
+        "date": "20261202",
+        "event": "401878321"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T20:15:00+00:00:/sport/football/match/aston-villa-vs-everton",
+      "league": 0,
+      "home": "Aston Villa",
+      "away": "Everton",
+      "start": 1796242500000,
+      "prices": [
+        1.98,
+        4.05,
+        4.05,
+        1.9,
+        1.93,
+        1.31
+      ],
+      "probabilities": [
+        51,
+        25,
+        25,
+        53,
+        52,
+        77
+      ],
+      "source": "https://fairxg.com/sport/football/match/aston-villa-vs-everton",
+      "scoreboard": {
+        "league": "eng.1",
+        "date": "20261202",
+        "event": "401878751"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T20:15:00+00:00:/sport/football/match/bournemouth-vs-brighton",
+      "league": 0,
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "start": 1796242500000,
+      "prices": [
+        2.23,
+        3.88,
+        3.4,
+        1.79,
+        1.94,
+        1.31
+      ],
+      "probabilities": [
+        45,
+        26,
+        29,
+        56,
+        52,
+        76
+      ],
+      "source": "https://fairxg.com/sport/football/match/bournemouth-vs-brighton",
+      "scoreboard": {
+        "league": "eng.1",
+        "date": "20261202",
+        "event": "401879223"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T20:15:00+00:00:/sport/football/match/brentford-vs-arsenal",
+      "league": 0,
+      "home": "Brentford",
+      "away": "Arsenal",
+      "start": 1796242500000,
+      "prices": [
+        4.12,
+        4.06,
+        1.96,
+        2.09,
+        2.41,
+        1.46
+      ],
+      "probabilities": [
+        24,
+        25,
+        51,
+        48,
+        41,
+        68
+      ],
+      "source": "https://fairxg.com/sport/football/match/brentford-vs-arsenal",
+      "scoreboard": {
+        "league": "eng.1",
+        "date": "20261202",
+        "event": "401878750"
+      }
+    },
+    {
+      "id": "fairxg:2026-12-02T20:15:00+00:00:/sport/football/match/newcastle-vs-man-united",
+      "league": 0,
+      "home": "Newcastle",
+      "away": "Man United",
+      "start": 1796242500000,
+      "prices": [
+        2.25,
+        4.34,
+        3.07,
+        1.55,
+        1.59,
+        1.19
+      ],
+      "probabilities": [
+        44,
+        23,
+        33,
+        65,
+        63,
+        84
+      ],
+      "source": "https://fairxg.com/sport/football/match/newcastle-vs-man-united"
+    },
+    {
+      "id": "fairxg:2026-12-02T20:30:00+00:00:/sport/football/match/barcelona-vs-ath-madrid",
+      "league": 1,
+      "home": "Barcelona",
+      "away": "Ath Madrid",
+      "start": 1796243400000,
+      "prices": [
+        1.38,
+        6.77,
+        7.76,
+        1.6,
+        1.43,
+        1.14
+      ],
+      "probabilities": [
+        72,
+        15,
+        13,
+        62,
+        70,
+        88
+      ],
+      "source": "https://fairxg.com/sport/football/match/barcelona-vs-ath-madrid"
+    },
+    {
+      "id": "fairxg:2026-12-03T20:00:00+00:00:/sport/football/match/tottenham-vs-fulham",
+      "league": 0,
+      "home": "Tottenham",
+      "away": "Fulham",
+      "start": 1796328000000,
+      "prices": [
+        1.73,
+        4.34,
+        5.22,
+        1.96,
+        2.11,
+        1.36
+      ],
+      "probabilities": [
+        58,
+        23,
+        19,
+        51,
+        47,
+        73
+      ],
+      "source": "https://fairxg.com/sport/football/match/tottenham-vs-fulham"
+    }
+  ],
+  "source": "FairXG",
+  "generated_at": "2026-11-30T18:05:35.605756+00:00"
+}
