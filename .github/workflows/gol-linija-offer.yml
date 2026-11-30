@@ -1,0 +1,48 @@
+name: Gol Linija FairXG offer
+
+on:
+  schedule:
+    - cron: '0 9 * * 2,5'
+      timezone: Europe/Sarajevo
+  workflow_dispatch:
+    inputs:
+      next_window:
+        description: 'Prepare the next window before 09:00'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gol-linija-fairxg-offer
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect offer
+        env:
+          NEXT_WINDOW: ${{ inputs.next_window }}
+        run: |
+          args=()
+          if [ "$NEXT_WINDOW" = true ]; then args+=(--next-window); fi
+          python3 gol-linija/collect_offer.py "${args[@]}" --output "$RUNNER_TEMP/offer.json"
+      - name: Publish offer on data branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin gol-linija-offer >/dev/null; then
+            git fetch --depth=1 origin gol-linija-offer
+            git switch -c gol-linija-offer FETCH_HEAD
+          else
+            git switch --orphan gol-linija-offer
+          fi
+          cp "$RUNNER_TEMP/offer.json" offer.json
+          git add -- offer.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh Gol Linija FairXG offer'
+          git push origin HEAD:refs/heads/gol-linija-offer
