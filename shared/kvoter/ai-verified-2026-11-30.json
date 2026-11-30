@@ -1,0 +1,406 @@
+{
+  "date": "2026-11-30",
+  "feed_generated_at_utc": "2026-11-30T08:45:38.421917+00:00",
+  "source": "AI or TipsterArea verified public prices",
+  "fixtures": [
+    {
+      "fixture_id": "espn:football:tur.1:401888239",
+      "league": "tur.1",
+      "home": "Goztepe",
+      "away": "Trabzonspor",
+      "start_utc": "2026-11-30T16:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 3.61,
+          "draw": 3.92,
+          "away": 2.0
+        },
+        "3+": {
+          "over": 1.66
+        },
+        "BTTS": {
+          "yes": 1.53,
+          "no": 2.35
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/goztepe-trabzonspor-super-lig-turkiye-957931"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/goztepe-trabzonspor-super-lig-turkiye-957931",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/goztepe-trabzonspor-super-lig-turkiye-957931",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/goztepe-trabzonspor-super-lig-turkiye-957931",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/goztepe-trabzonspor-super-lig-turkiye-957931",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/goztepe-trabzonspor-super-lig-turkiye-957931",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/goztepe-trabzonspor-super-lig-turkiye-957931",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875095",
+      "league": "ita.1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "start_utc": "2026-11-30T17:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 4.12,
+          "draw": 4.12,
+          "away": 1.89
+        },
+        "3+": {
+          "over": 1.67
+        },
+        "BTTS": {
+          "yes": 1.56,
+          "no": 2.3
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/lecce-atalanta-serie-a-italy-957929"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/lecce-atalanta-serie-a-italy-957929",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/lecce-atalanta-serie-a-italy-957929",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/lecce-atalanta-serie-a-italy-957929",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/lecce-atalanta-serie-a-italy-957929",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/lecce-atalanta-serie-a-italy-957929",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/lecce-atalanta-serie-a-italy-957929",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:tur.1:401888237",
+      "league": "tur.1",
+      "home": "Besiktas",
+      "away": "Galatasaray",
+      "start_utc": "2026-11-30T18:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.16,
+          "draw": 3.84,
+          "away": 3.26
+        },
+        "3+": {
+          "over": 1.5
+        },
+        "BTTS": {
+          "yes": 1.42,
+          "no": 2.66
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/besiktas-galatasaray-super-lig-turkiye-957932"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/besiktas-galatasaray-super-lig-turkiye-957932",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/besiktas-galatasaray-super-lig-turkiye-957932",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/besiktas-galatasaray-super-lig-turkiye-957932",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/besiktas-galatasaray-super-lig-turkiye-957932",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/besiktas-galatasaray-super-lig-turkiye-957932",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/besiktas-galatasaray-super-lig-turkiye-957932",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875019",
+      "league": "ita.1",
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "start_utc": "2026-11-30T19:45:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 4.93,
+          "draw": 4.05,
+          "away": 1.77
+        },
+        "3+": {
+          "over": 1.91
+        },
+        "BTTS": {
+          "yes": 1.78,
+          "no": 1.95
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/cagliari-milan-serie-a-italy-957930"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/cagliari-milan-serie-a-italy-957930",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/cagliari-milan-serie-a-italy-957930",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/cagliari-milan-serie-a-italy-957930",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/cagliari-milan-serie-a-italy-957930",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/cagliari-milan-serie-a-italy-957930",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/cagliari-milan-serie-a-italy-957930",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882792",
+      "league": "esp.1",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "start_utc": "2026-11-30T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.02,
+          "draw": 3.41,
+          "away": 4.4
+        },
+        "3+": {
+          "over": 2.45
+        },
+        "BTTS": {
+          "yes": 2.04,
+          "no": 1.71
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/espanyol-getafe-primera-division-spain-957928"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/espanyol-getafe-primera-division-spain-957928",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/espanyol-getafe-primera-division-spain-957928",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/espanyol-getafe-primera-division-spain-957928",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/espanyol-getafe-primera-division-spain-957928",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/espanyol-getafe-primera-division-spain-957928",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/espanyol-getafe-primera-division-spain-957928",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885386",
+      "league": "por.1",
+      "home": "Benfica",
+      "away": "FC Famalicao",
+      "start_utc": "2026-11-30T20:15:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.16,
+          "draw": 8.55,
+          "away": 18.0
+        },
+        "3+": {
+          "over": 1.45
+        },
+        "BTTS": {
+          "yes": 2.08,
+          "no": 1.67
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/benfica-famalicao-primeira-liga-portugal-957933"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/benfica-famalicao-primeira-liga-portugal-957933",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/benfica-famalicao-primeira-liga-portugal-957933",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/benfica-famalicao-primeira-liga-portugal-957933",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/benfica-famalicao-primeira-liga-portugal-957933",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/benfica-famalicao-primeira-liga-portugal-957933",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/benfica-famalicao-primeira-liga-portugal-957933",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885391",
+      "league": "por.1",
+      "home": "Casa Pia",
+      "away": "Braga",
+      "start_utc": "2026-11-30T20:15:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 7.39,
+          "draw": 4.33,
+          "away": 1.51
+        },
+        "3+": {
+          "over": 2.0
+        },
+        "BTTS": {
+          "yes": 2.08,
+          "no": 1.67
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/casa-pia-sc-braga-primeira-liga-portugal-957934"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/casa-pia-sc-braga-primeira-liga-portugal-957934",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/casa-pia-sc-braga-primeira-liga-portugal-957934",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/casa-pia-sc-braga-primeira-liga-portugal-957934",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/casa-pia-sc-braga-primeira-liga-portugal-957934",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/casa-pia-sc-braga-primeira-liga-portugal-957934",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/casa-pia-sc-braga-primeira-liga-portugal-957934",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    }
+  ]
+}
