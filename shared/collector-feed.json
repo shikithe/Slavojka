@@ -1,64 +1,16 @@
 {
-  "date": "2026-11-30",
-  "generated_at_utc": "2026-11-30T08:45:38.421917+00:00",
-  "window_start_utc": "2026-11-30T09:00:00+00:00",
-  "window_end_utc": "2026-12-01T08:00:00+00:00",
-  "expires_at_utc": "2026-12-01T08:00:00+00:00",
+  "date": "2026-12-01",
+  "generated_at_utc": "2026-12-01T08:45:54.725140+00:00",
+  "window_start_utc": "2026-12-01T09:00:00+00:00",
+  "window_end_utc": "2026-12-02T08:00:00+00:00",
+  "expires_at_utc": "2026-12-02T08:00:00+00:00",
   "football_candidates": [
     {
-      "fixture_id": "espn:football:tur.1:401888239",
-      "home": "Goztepe",
-      "away": "Trabzonspor",
-      "league": "tur.1",
-      "start_utc": "2026-11-30T16:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:ita.1:401875095",
-      "home": "Lecce",
-      "away": "Atalanta",
-      "league": "ita.1",
-      "start_utc": "2026-11-30T17:30:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:tur.1:401888237",
-      "home": "Besiktas",
-      "away": "Galatasaray",
-      "league": "tur.1",
-      "start_utc": "2026-11-30T18:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:ita.1:401875019",
-      "home": "Cagliari",
-      "away": "AC Milan",
-      "league": "ita.1",
-      "start_utc": "2026-11-30T19:45:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:esp.1:401882792",
-      "home": "Espanyol",
-      "away": "Getafe",
-      "league": "esp.1",
-      "start_utc": "2026-11-30T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:por.1:401885386",
-      "home": "Benfica",
-      "away": "FC Famalicao",
-      "league": "por.1",
-      "start_utc": "2026-11-30T20:15:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:por.1:401885391",
-      "home": "Casa Pia",
-      "away": "Braga",
-      "league": "por.1",
-      "start_utc": "2026-11-30T20:15:00Z",
+      "fixture_id": "espn:football:eng.1:401879221",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "league": "eng.1",
+      "start_utc": "2026-12-01T20:00:00Z",
       "sport": "football"
     }
   ],
