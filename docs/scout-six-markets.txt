@@ -1,10 +1,27 @@
-FAIRXG DAILY LIST | 2026-11-30
-Covered ESPN matches: 7/7
+FAIRXG DAILY LIST | 2026-12-02
+Covered ESPN matches: 24/29
 FIXTURE | 1 | X | 2 | 3+ | GG | NG | RANKED MARKET | EV %
-Benfica - FC Famalicao | 83.0 | 11.0 | 6.0 | 54.0 | 52.0 | 48.0 | 1 | -3.72
-Casa Pia - Braga | 12.0 | 21.0 | 67.0 | 45.0 | 47.0 | 53.0 | 2 | 1.17
-Besiktas - Galatasaray | 48.0 | 24.0 | 29.0 | 66.0 | 67.0 | 33.0 | 3+ | -1.0
-Cagliari - AC Milan | 18.0 | 24.0 | 58.0 | 51.0 | 55.0 | 45.0 | 2 | 2.66
-Goztepe - Trabzonspor | 28.0 | 24.0 | 47.0 | 58.0 | 61.0 | 39.0 | 3+ | -3.72
-Lecce - Atalanta | 23.0 | 24.0 | 53.0 | 54.0 | 57.0 | 43.0 | 2 | 0.17
-Espanyol - Getafe | 47.0 | 29.0 | 24.0 | 41.0 | 44.0 | 56.0 | NG | -4.24
+Palmeiras - Coritiba | 41.0 | 26.0 | 32.0 | 56.0 | 44.0 | 56.0 | NG | 31.6
+Cruzeiro - Internacional | 38.0 | 25.0 | 36.0 | 55.0 | 48.0 | 52.0 | NG | 25.84
+Rangers - Dundee United | 80.0 | 12.0 | 8.0 | 69.0 | 60.0 | 40.0 | 1 | -2.4
+Liverpool - Sunderland | 76.0 | 15.0 | 8.0 | 61.0 | 46.0 | 54.0 | 1 | 1.08
+Barcelona - Atlético Madrid | 71.0 | 15.0 | 13.0 | 70.0 | 62.0 | 38.0 | 1 | 3.66
+Dundee - Celtic | 10.0 | 15.0 | 75.0 | 67.0 | 62.0 | 38.0 | 2 | -1.75
+Real Sociedad - Real Madrid | 14.0 | 16.0 | 69.0 | 70.0 | 65.0 | 35.0 | 2 | 0.05
+Bahia - Atlético-MG | 49.0 | 25.0 | 26.0 | 44.0 | 49.0 | 51.0 | NG | 15.26
+Remo - Corinthians | 15.0 | 22.0 | 63.0 | 48.0 | 53.0 | 47.0 | 2 | 2.69
+Chelsea - Crystal Palace | 63.0 | 20.0 | 17.0 | 61.0 | 61.0 | 39.0 | 1 | 2.69
+Manchester City - Leeds United | 60.0 | 21.0 | 18.0 | 56.0 | 56.0 | 44.0 | 1 | 2.0
+Brentford - Arsenal | 24.0 | 25.0 | 51.0 | 41.0 | 48.0 | 52.0 | NG | 9.72
+Heart of Midlothian - Aberdeen | 63.0 | 20.0 | 17.0 | 57.0 | 54.0 | 46.0 | 1 | -2.35
+St Johnstone - St Mirren | 49.0 | 24.0 | 26.0 | 50.0 | 52.0 | 48.0 | NG | 10.4
+Newcastle United - Manchester United | 42.0 | 24.0 | 34.0 | 63.0 | 65.0 | 35.0 | 3+ | -6.13
+Grêmio - Mirassol | 54.0 | 24.0 | 22.0 | 44.0 | 50.0 | 50.0 | 1 | 0.44
+Athletico-PR - São Paulo | 64.0 | 21.0 | 14.0 | 45.0 | 50.0 | 50.0 | 1 | -9.76
+San Jose Earthquakes - Houston Dynamo FC | 48.0 | 26.0 | 26.0 | 54.0 | 58.0 | 42.0 | GG | -4.88
+Aston Villa - Everton | 50.0 | 25.0 | 25.0 | 52.0 | 53.0 | 47.0 | 1 | 1.0
+Hull City - Nottingham Forest | 24.0 | 26.0 | 50.0 | 47.0 | 51.0 | 49.0 | 2 | 0.5
+Kilmarnock - Hibernian | 28.0 | 25.0 | 47.0 | 55.0 | 59.0 | 41.0 | GG | -10.91
+New England Revolution - Philadelphia Union | 34.0 | 26.0 | 41.0 | 55.0 | 59.0 | 41.0 | GG | -11.5
+AFC Bournemouth - Brighton & Hove Albion | 45.0 | 26.0 | 29.0 | 52.0 | 56.0 | 44.0 | 1 | 0.35
+Falkirk - Motherwell | 42.0 | 25.0 | 33.0 | 53.0 | 57.0 | 43.0 | GG | -12.22

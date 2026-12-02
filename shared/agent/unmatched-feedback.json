@@ -1,8 +1,49 @@
 {
-  "date": "2026-11-30",
-  "feedback": "ALIASES_COMPLETE",
-  "source_fingerprint": "47becf79c2e999da9994a566546ee9988cd0fc76a10fb33a3a60b7400fe81143",
-  "count": 0,
-  "unmatched": [],
+  "date": "2026-12-02",
+  "feedback": "ALIASES_RESEARCH_REQUIRED",
+  "source_fingerprint": "fb968ea3f8bb335401cb9e85a6800f47ab23fbf8550cbd7adbc5d758b5ad3237",
+  "count": 5,
+  "unmatched": [
+    {
+      "fixture_id": "espn:football:bra.1:401841341",
+      "match": "Flamengo - Chapecoense",
+      "league": "bra.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:bra.1:401841344",
+      "match": "Red Bull Bragantino - Fluminense",
+      "league": "bra.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:bra.1:401841346",
+      "match": "Santos - Botafogo",
+      "league": "bra.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:bra.1:401841342",
+      "match": "Vasco da Gama - Vitória",
+      "league": "bra.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:usa.1:401933735",
+      "match": "St. Louis CITY SC - LAFC",
+      "league": "usa.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    }
+  ],
   "instructions": "Research provider presence and team aliases independently; require source URLs and ordered home/away, same league and date. Never invent probabilities."
 }
