@@ -92,6 +92,11 @@
         "league": "ita.1",
         "date": "20261204",
         "event": "401874984"
+      },
+      "rezultati": {
+        "event": "6JLye6uf",
+        "home": "0M9xNN8N",
+        "away": "zVqqL0ma"
       }
     },
     {
@@ -116,7 +121,12 @@
         58,
         81
       ],
-      "source": "https://fairxg.com/sport/football/match/toulouse-vs-paris-sg"
+      "source": "https://fairxg.com/sport/football/match/toulouse-vs-paris-sg",
+      "rezultati": {
+        "event": "YoDu3Xa5",
+        "home": "MLmY2yB1",
+        "away": "CjhkPw0k"
+      }
     },
     {
       "id": "fairxg:2026-12-04T20:00:00+00:00:/sport/football/match/alaves-vs-espanol",
@@ -208,7 +218,12 @@
         60,
         82
       ],
-      "source": "https://fairxg.com/sport/football/match/santander-vs-la-coruna"
+      "source": "https://fairxg.com/sport/football/match/santander-vs-la-coruna",
+      "rezultati": {
+        "event": "ppVW86sp",
+        "home": "nVpEwOrl",
+        "away": "Q51ZzMS6"
+      }
     },
     {
       "id": "fairxg:2026-12-05T14:00:00+00:00:/sport/football/match/monza-vs-como",
@@ -266,7 +281,12 @@
         62,
         83
       ],
-      "source": "https://fairxg.com/sport/football/match/augsburg-vs-fc-koln"
+      "source": "https://fairxg.com/sport/football/match/augsburg-vs-fc-koln",
+      "rezultati": {
+        "event": "nRbXQeu0",
+        "home": "fTVNku3I",
+        "away": "WG9pOTse"
+      }
     },
     {
       "id": "fairxg:2026-12-05T14:30:00+00:00:/sport/football/match/freiburg-vs-hoffenheim",
@@ -324,7 +344,12 @@
         74,
         90
       ],
-      "source": "https://fairxg.com/sport/football/match/leverkusen-vs-m-gladbach"
+      "source": "https://fairxg.com/sport/football/match/leverkusen-vs-m-gladbach",
+      "rezultati": {
+        "event": "Wt38AzeJ",
+        "home": "4jcj2zMd",
+        "away": "88HSzjDr"
+      }
     },
     {
       "id": "fairxg:2026-12-05T14:30:00+00:00:/sport/football/match/rb-leipzig-vs-mainz",
@@ -387,6 +412,11 @@
         "league": "ger.1",
         "date": "20261205",
         "event": "401884712"
+      },
+      "rezultati": {
+        "event": "fi2uPZ9C",
+        "home": "pzHW4oaE",
+        "away": "v9k3aY5F"
       }
     },
     {
@@ -547,7 +577,12 @@
         55,
         79
       ],
-      "source": "https://fairxg.com/sport/football/match/vallecano-vs-levante"
+      "source": "https://fairxg.com/sport/football/match/vallecano-vs-levante",
+      "rezultati": {
+        "event": "IBrv7pCd",
+        "home": "8bcjFy6O",
+        "away": "G8FL0ShI"
+      }
     },
     {
       "id": "fairxg:2026-12-05T15:30:00+00:00:/sport/football/match/willem-ii-vs-feyenoord",
@@ -736,7 +771,12 @@
         63,
         84
       ],
-      "source": "https://fairxg.com/sport/football/match/ein-frankfurt-vs-werder-bremen"
+      "source": "https://fairxg.com/sport/football/match/ein-frankfurt-vs-werder-bremen",
+      "rezultati": {
+        "event": "v1ePSHAm",
+        "home": "8vndvXTk",
+        "away": "Ig1f1fy3"
+      }
     },
     {
       "id": "fairxg:2026-12-05T17:45:00+00:00:/sport/football/match/sparta-rotterdam-vs-nijmegen",
@@ -799,6 +839,11 @@
         "league": "ned.1",
         "date": "20261205",
         "event": "401875527"
+      },
+      "rezultati": {
+        "event": "j73EgTG5",
+        "home": "2RxOow1i",
+        "away": "M9UEHJWi"
       }
     },
     {
@@ -1056,7 +1101,12 @@
         57,
         80
       ],
-      "source": "https://fairxg.com/sport/football/match/for-sittard-vs-zwolle"
+      "source": "https://fairxg.com/sport/football/match/for-sittard-vs-zwolle",
+      "rezultati": {
+        "event": "rFLLi7oI",
+        "home": "YH8HX5iP",
+        "away": "r1L5w2EB"
+      }
     },
     {
       "id": "fairxg:2026-12-06T11:15:00+00:00:/sport/football/match/heerenveen-vs-cambuur",
@@ -1216,6 +1266,11 @@
         "league": "ned.1",
         "date": "20261206",
         "event": "401875525"
+      },
+      "rezultati": {
+        "event": "GSJTkoGU",
+        "home": "hG8POBb8",
+        "away": "dhOKTHGA"
       }
     },
     {
@@ -1381,6 +1436,11 @@
         "league": "ger.1",
         "date": "20261206",
         "event": "401884711"
+      },
+      "rezultati": {
+        "event": "QLPayD23",
+        "home": "0Ija0Ej9",
+        "away": "nP1i5US1"
       }
     },
     {
@@ -1638,6 +1698,11 @@
         "league": "ita.1",
         "date": "20261206",
         "event": "401874995"
+      },
+      "rezultati": {
+        "event": "2m2P5NgC",
+        "home": "8Sa8HInO",
+        "away": "6DxlaxHN"
       }
     },
     {
@@ -1812,5 +1877,5 @@
     }
   ],
   "source": "FairXG",
-  "generated_at": "2026-12-04T10:26:21.565053+00:00"
+  "generated_at": "2026-12-04T10:28:36.866159+00:00"
 }
