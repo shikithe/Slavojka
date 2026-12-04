@@ -35,7 +35,12 @@ RESULTS_ALIASES = {'korona kielce':'korona','bayern munich':'bayern','ath madrid
                    'st gilloise':'royale union sg','standard':'st liege','espanol':'espanyol',
                    'sociedad':'real sociedad','man city':'manchester city','dundee':'dundee fc',
                    'dundee united':'dundee utd','celta':'celta vigo','leverkusen':'bayer leverkusen',
-                   'dortmund':'borussia dortmund','nijmegen':'nec nijmegen','twente':'fc twente'}
+                   'dortmund':'borussia dortmund','nijmegen':'nec nijmegen','twente':'fc twente',
+                   'as roma':'roma','paris sg':'psg','santander':'r santander',
+                   'la coruna':'dep a coruna','fc koln':'1 fc koln','m gladbach':'b monchengladbach',
+                   'hamburg':'hsv','vallecano':'rayo vallecano','ein frankfurt':'eintracht frankfurt',
+                   'psv eindhoven':'psv','for sittard':'fortuna sittard','go ahead eagles':'g a eagles',
+                   'schalke 04':'schalke','milan':'ac milan'}
 
 
 def results_name(name):
