@@ -1,34 +1,36 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "model": "FairXG",
-  "source_fingerprint": "fb968ea3f8bb335401cb9e85a6800f47ab23fbf8550cbd7adbc5d758b5ad3237",
-  "generated_at_utc": "2026-12-02T08:46:50.559681+00:00",
+  "source_fingerprint": "b7f9a35d9a7124a9b87c744aef08fdc6de8bc3a24407bf7f6492b53ab40f055b",
+  "generated_at_utc": "2026-12-06T09:59:34.640588+00:00",
   "coverage": {
-    "espn_total": 29,
-    "matched": 24,
-    "unmatched": 5,
-    "competition_errors": {},
+    "espn_total": 33,
+    "matched": 27,
+    "unmatched": 6,
+    "competition_errors": {
+      "arg.1": "competition_not_mapped"
+    },
     "full": false
   },
   "identity_checks": {
     "status": "SECOND_PASS_COMPLETE",
-    "first_pass_checked": 29,
-    "first_pass_matched": 24,
-    "second_pass_attempted": 5,
+    "first_pass_checked": 33,
+    "first_pass_matched": 0,
+    "second_pass_attempted": 31,
     "second_pass_matched": 0,
-    "unmatched_after_second_pass": 5,
-    "third_pass_attempted": 5,
-    "third_pass_matched": 0,
-    "unmatched_after_third_pass": 5,
-    "registry_attempted": 5,
+    "unmatched_after_second_pass": 6,
+    "third_pass_attempted": 31,
+    "third_pass_matched": 27,
+    "unmatched_after_third_pass": 6,
+    "registry_attempted": 4,
     "registry_matched": 0,
-    "unmatched_after_registry": 5,
+    "unmatched_after_registry": 6,
     "checked_unique_source_urls": true,
     "verification_basis": "league + UTC/local date + ordered teams + explicit or validated provider aliases",
     "validation_complete": true
   },
   "feedback": "FAIRXG_LIST_READY",
   "status": "partial",
-  "all_fixtures_evaluated": 24,
-  "market_probabilities": 144
+  "all_fixtures_evaluated": 27,
+  "market_probabilities": 162
 }

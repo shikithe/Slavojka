@@ -1,48 +1,56 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "feedback": "ALIASES_RESEARCH_REQUIRED",
-  "source_fingerprint": "fb968ea3f8bb335401cb9e85a6800f47ab23fbf8550cbd7adbc5d758b5ad3237",
-  "count": 5,
+  "source_fingerprint": "b7f9a35d9a7124a9b87c744aef08fdc6de8bc3a24407bf7f6492b53ab40f055b",
+  "count": 6,
   "unmatched": [
     {
-      "fixture_id": "espn:football:bra.1:401841341",
-      "match": "Flamengo - Chapecoense",
-      "league": "bra.1",
+      "fixture_id": "espn:football:tur.1:401888229",
+      "match": "Erzurum BB - Kocaelispor",
+      "league": "tur.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:bra.1:401841344",
-      "match": "Red Bull Bragantino - Fluminense",
-      "league": "bra.1",
+      "fixture_id": "espn:football:ned.1:401875529",
+      "match": "ADO Den Haag - Excelsior",
+      "league": "ned.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:bra.1:401841346",
-      "match": "Santos - Botafogo",
-      "league": "bra.1",
+      "fixture_id": "espn:football:por.1:401885381",
+      "match": "Estoril - Vitória de Guimaraes",
+      "league": "por.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:bra.1:401841342",
-      "match": "Vasco da Gama - Vitória",
-      "league": "bra.1",
+      "fixture_id": "espn:football:esp.1:401882784",
+      "match": "Atlético Madrid - Real Betis",
+      "league": "esp.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:usa.1:401933735",
-      "match": "St. Louis CITY SC - LAFC",
-      "league": "usa.1",
+      "fixture_id": "espn:football:arg.1:401937453",
+      "match": "River Plate - Independiente",
+      "league": "arg.1",
       "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
+      "reason": "competition_not_mapped",
+      "matching_pass": "competition_unavailable"
+    },
+    {
+      "fixture_id": "espn:football:arg.1:401937487",
+      "match": "Rosario Central - Boca Juniors",
+      "league": "arg.1",
+      "status": "unavailable",
+      "reason": "competition_not_mapped",
+      "matching_pass": "competition_unavailable"
     }
   ],
   "instructions": "Research provider presence and team aliases independently; require source URLs and ordered home/away, same league and date. Never invent probabilities."
