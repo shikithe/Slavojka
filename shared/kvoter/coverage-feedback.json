@@ -1,24 +1,31 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "status": "ready_for_scout",
   "feedback": "ODDS_READY",
-  "espn_total": 29,
-  "with_at_least_one_quote": 27,
-  "without_quote": 2,
+  "espn_total": 33,
+  "with_at_least_one_quote": 30,
+  "without_quote": 3,
   "missing_fixtures": [
     {
-      "fixture_id": "espn:football:bra.1:401841346",
-      "league": "bra.1",
-      "home": "Santos",
-      "away": "Botafogo",
-      "start_utc": "2026-12-03T00:30:00Z"
+      "fixture_id": "espn:football:por.1:401885383",
+      "league": "por.1",
+      "home": "Estrela",
+      "away": "Gil Vicente",
+      "start_utc": "2026-12-06T15:30:00Z"
     },
     {
-      "fixture_id": "espn:football:usa.1:401933735",
+      "fixture_id": "espn:football:por.1:401885381",
+      "league": "por.1",
+      "home": "Estoril",
+      "away": "Vitória de Guimaraes",
+      "start_utc": "2026-12-06T18:00:00Z"
+    },
+    {
+      "fixture_id": "espn:football:usa.1:401937447",
       "league": "usa.1",
-      "home": "St. Louis CITY SC",
-      "away": "LAFC",
-      "start_utc": "2026-12-03T01:30:00Z"
+      "home": "Vancouver Whitecaps",
+      "away": "San Jose Earthquakes",
+      "start_utc": "2026-12-06T23:30:00Z"
     }
   ],
   "ai_prompt": "prompts/tipster-unmatched-ai-review.md",
@@ -28,24 +35,31 @@
   "sensor_action_required": true,
   "sensor_missing_fixtures": [
     {
-      "fixture_id": "espn:football:bra.1:401841346",
-      "league": "bra.1",
-      "home": "Santos",
-      "away": "Botafogo",
-      "start_utc": "2026-12-03T00:30:00Z"
+      "fixture_id": "espn:football:por.1:401885383",
+      "league": "por.1",
+      "home": "Estrela",
+      "away": "Gil Vicente",
+      "start_utc": "2026-12-06T15:30:00Z"
     },
     {
-      "fixture_id": "espn:football:usa.1:401933735",
+      "fixture_id": "espn:football:por.1:401885381",
+      "league": "por.1",
+      "home": "Estoril",
+      "away": "Vitória de Guimaraes",
+      "start_utc": "2026-12-06T18:00:00Z"
+    },
+    {
+      "fixture_id": "espn:football:usa.1:401937447",
       "league": "usa.1",
-      "home": "St. Louis CITY SC",
-      "away": "LAFC",
-      "start_utc": "2026-12-03T01:30:00Z"
+      "home": "Vancouver Whitecaps",
+      "away": "San Jose Earthquakes",
+      "start_utc": "2026-12-06T23:30:00Z"
     }
   ],
   "final": true,
   "retry_attempted": true,
-  "matched_with_quotes": 27,
-  "skipped_unmatched": 2,
+  "matched_with_quotes": 30,
+  "skipped_unmatched": 3,
   "incomplete_markets_allowed": true,
-  "finished_at_utc": "2026-12-02T08:46:28.072660+00:00"
+  "finished_at_utc": "2026-12-06T09:59:08.117646+00:00"
 }
