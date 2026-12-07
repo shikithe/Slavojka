@@ -2,7 +2,7 @@
   "schema_version": 3,
   "date": "2026-12-07",
   "model": "FairXG",
-  "generated_at_utc": "2026-12-07T20:38:28.183768+00:00",
+  "generated_at_utc": "2026-12-07T21:43:09.311917+00:00",
   "identity_checks": {
     "status": "SECOND_PASS_COMPLETE",
     "first_pass_checked": 6,
@@ -20,7 +20,7 @@
     "verification_basis": "league + UTC/local date + ordered teams + explicit or validated provider aliases",
     "validation_complete": true
   },
-  "checked_at_utc": "2026-12-07T20:38:28.183768+00:00",
+  "checked_at_utc": "2026-12-07T21:43:09.311917+00:00",
   "source_feed_generated_at_utc": "2026-12-07T08:59:06.205245+00:00",
   "source_feed_sha256": "14bebf0b383c0162ca9086e40999d8baf40b86b44b2f627286cd63f5e87abcca",
   "source_active_sha256": "d1b39eb4186ca65e570adbbbff8e51b3eb7e4ef5008c9d580e059d3b1142b41e",
@@ -51,7 +51,7 @@
       "league": "esp.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/sevilla-vs-malaga",
-      "checked_at_utc": "2026-12-07T20:38:28.183768+00:00",
+      "checked_at_utc": "2026-12-07T21:43:09.311917+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -163,7 +163,7 @@
       "league": "ita.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/fiorentina-vs-cagliari",
-      "checked_at_utc": "2026-12-07T20:38:28.183768+00:00",
+      "checked_at_utc": "2026-12-07T21:43:09.311917+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -275,7 +275,7 @@
       "league": "ita.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/venezia-vs-sassuolo",
-      "checked_at_utc": "2026-12-07T20:38:28.183768+00:00",
+      "checked_at_utc": "2026-12-07T21:43:09.311917+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -387,7 +387,7 @@
       "league": "sco.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/hibernian-vs-rangers",
-      "checked_at_utc": "2026-12-07T20:38:28.183768+00:00",
+      "checked_at_utc": "2026-12-07T21:43:09.311917+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -499,7 +499,7 @@
       "league": "tur.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/kasimpasa-vs-goztep",
-      "checked_at_utc": "2026-12-07T20:38:28.183768+00:00",
+      "checked_at_utc": "2026-12-07T21:43:09.311917+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -611,7 +611,7 @@
       "league": "por.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/alverca-vs-moreirense",
-      "checked_at_utc": "2026-12-07T20:38:28.183768+00:00",
+      "checked_at_utc": "2026-12-07T21:43:09.311917+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
