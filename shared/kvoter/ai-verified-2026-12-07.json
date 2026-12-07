@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-07",
+  "feed_generated_at_utc": "2026-12-07T08:59:06.205245+00:00",
+  "source": "AI or TipsterArea verified public prices",
+  "fixtures": [
+    {
+      "fixture_id": "espn:football:tur.1:401888235",
+      "league": "tur.1",
+      "home": "Kasimpasa",
+      "away": "Goztepe",
+      "start_utc": "2026-12-07T17:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.6,
+          "draw": 3.59,
+          "away": 2.72
+        },
+        "3+": {
+          "over": 1.87
+        },
+        "BTTS": {
+          "yes": 1.63,
+          "no": 2.14
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/kasimpasa-goztepe-super-lig-turkiye-959095"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/kasimpasa-goztepe-super-lig-turkiye-959095",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/kasimpasa-goztepe-super-lig-turkiye-959095",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/kasimpasa-goztepe-super-lig-turkiye-959095",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/kasimpasa-goztepe-super-lig-turkiye-959095",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/kasimpasa-goztepe-super-lig-turkiye-959095",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/kasimpasa-goztepe-super-lig-turkiye-959095",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875011",
+      "league": "ita.1",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "start_utc": "2026-12-07T17:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.26,
+          "draw": 3.55,
+          "away": 3.44
+        },
+        "3+": {
+          "over": 1.88
+        },
+        "BTTS": {
+          "yes": 1.63,
+          "no": 2.17
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/venezia-sassuolo-serie-a-italy-959086"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/venezia-sassuolo-serie-a-italy-959086",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/venezia-sassuolo-serie-a-italy-959086",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/venezia-sassuolo-serie-a-italy-959086",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/venezia-sassuolo-serie-a-italy-959086",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/venezia-sassuolo-serie-a-italy-959086",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/venezia-sassuolo-serie-a-italy-959086",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875107",
+      "league": "ita.1",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "start_utc": "2026-12-07T19:45:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.74,
+          "draw": 4.12,
+          "away": 5.08
+        },
+        "3+": {
+          "over": 1.81
+        },
+        "BTTS": {
+          "yes": 1.7,
+          "no": 2.05
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/fiorentina-cagliari-serie-a-italy-959087"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/fiorentina-cagliari-serie-a-italy-959087",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/fiorentina-cagliari-serie-a-italy-959087",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/fiorentina-cagliari-serie-a-italy-959087",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/fiorentina-cagliari-serie-a-italy-959087",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/fiorentina-cagliari-serie-a-italy-959087",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/fiorentina-cagliari-serie-a-italy-959087",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882778",
+      "league": "esp.1",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "start_utc": "2026-12-07T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.5,
+          "draw": 4.73,
+          "away": 7.21
+        },
+        "3+": {
+          "over": 1.84
+        },
+        "BTTS": {
+          "yes": 1.89,
+          "no": 1.83
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/sevilla-malaga-primera-division-spain-959085"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/sevilla-malaga-primera-division-spain-959085",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/sevilla-malaga-primera-division-spain-959085",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/sevilla-malaga-primera-division-spain-959085",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/sevilla-malaga-primera-division-spain-959085",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/sevilla-malaga-primera-division-spain-959085",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/sevilla-malaga-primera-division-spain-959085",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878317",
+      "league": "sco.1",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "start_utc": "2026-12-07T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 5.16,
+          "draw": 4.25,
+          "away": 1.56
+        },
+        "3+": {
+          "over": 1.53
+        },
+        "BTTS": {
+          "yes": 1.64,
+          "no": 2.13
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/hibernian-rangers-premiership-scotland-959098"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/hibernian-rangers-premiership-scotland-959098",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/hibernian-rangers-premiership-scotland-959098",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/hibernian-rangers-premiership-scotland-959098",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/hibernian-rangers-premiership-scotland-959098",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/hibernian-rangers-premiership-scotland-959098",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/hibernian-rangers-premiership-scotland-959098",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885384",
+      "league": "por.1",
+      "home": "Alverca",
+      "away": "Moreirense",
+      "start_utc": "2026-12-07T20:15:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.9,
+          "draw": 3.67,
+          "away": 4.33
+        },
+        "3+": {
+          "over": 2.12
+        },
+        "BTTS": {
+          "yes": 1.87,
+          "no": 1.83
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/alverca-moreirense-primeira-liga-portugal-959096"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/alverca-moreirense-primeira-liga-portugal-959096",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/alverca-moreirense-primeira-liga-portugal-959096",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/alverca-moreirense-primeira-liga-portugal-959096",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/alverca-moreirense-primeira-liga-portugal-959096",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/alverca-moreirense-primeira-liga-portugal-959096",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/alverca-moreirense-primeira-liga-portugal-959096",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    }
+  ]
+}
