@@ -39,6 +39,15 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if git ls-remote --exit-code --heads origin gol-linija-offer >/dev/null; then
             git fetch --depth=1 origin gol-linija-offer
+            if [ "$PREPARE_NEXT" != true ]; then
+              for data in offer.json prepared-offers.json; do
+                if git cat-file -e "FETCH_HEAD:$data"; then
+                  git show "FETCH_HEAD:$data" > "$RUNNER_TEMP/previous-$data"
+                fi
+              done
+              python3 gol-linija/retain_started.py "$RUNNER_TEMP/offer.json" \
+                "$RUNNER_TEMP/previous-offer.json" "$RUNNER_TEMP/previous-prepared-offers.json"
+            fi
             git switch -c gol-linija-offer FETCH_HEAD
           else
             git switch --orphan gol-linija-offer
