@@ -22,7 +22,8 @@ ALIASES = {'roma':'as roma', 'standard':'standard liege', 'celta':'celta vigo',
            'monaco':'as monaco', 'milan':'ac milan', 'espanol':'espanyol',
            'hull':'hull city', 'nott m forest':'nottingham forest',
            'newcastle':'newcastle united', 'man united':'manchester united',
-           'ath madrid':'atletico madrid', 'tottenham':'tottenham hotspur'}
+           'ath madrid':'atletico madrid', 'tottenham':'tottenham hotspur',
+           'vallecano':'rayo vallecano', 'ath bilbao':'athletic club'}
 
 
 RESULTS_LEAGUES = ('engleska/premier-league','spanjolska/laliga','njemacka/bundesliga',

@@ -4,10 +4,12 @@ on:
   schedule:
     - cron: '0 9 * * 2,5'
       timezone: Europe/Sarajevo
+    - cron: '17 8 * * 1,4'
+      timezone: Europe/Sarajevo
   workflow_dispatch:
     inputs:
       next_window:
-        description: 'Prepare the next window before 09:00'
+        description: 'Prepare the next window without replacing the current offer'
         type: boolean
         default: false
 
@@ -22,14 +24,14 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PREPARE_NEXT: ${{ inputs.next_window || github.event.schedule == '17 8 * * 1,4' }}
     steps:
       - uses: actions/checkout@v4
       - name: Collect offer
-        env:
-          NEXT_WINDOW: ${{ inputs.next_window }}
         run: |
           args=()
-          if [ "$NEXT_WINDOW" = true ]; then args+=(--next-window); fi
+          if [ "$PREPARE_NEXT" = true ]; then args+=(--next-window); fi
           python3 gol-linija/collect_offer.py "${args[@]}" --output "$RUNNER_TEMP/offer.json"
       - name: Publish offer on data branch
         run: |
@@ -41,8 +43,27 @@ jobs:
           else
             git switch --orphan gol-linija-offer
           fi
-          cp "$RUNNER_TEMP/offer.json" offer.json
-          git add -- offer.json
+          output=offer.json
+          if [ "$PREPARE_NEXT" = true ]; then
+            output=prepared-offers.json
+            python3 - "$RUNNER_TEMP/offer.json" "$output" <<'PY'
+          import json
+          import sys
+          import time
+          from pathlib import Path
+
+          collected, destination = map(Path, sys.argv[1:])
+          snapshot = json.loads(collected.read_text())
+          previous = json.loads(destination.read_text()) if destination.exists() else []
+          snapshots = {offer["start"]: offer for offer in previous if offer["end"] > time.time() * 1000}
+          snapshots[snapshot["start"]] = snapshot
+          destination.write_text(json.dumps(sorted(snapshots.values(), key=lambda offer: offer["start"]),
+                                            ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          PY
+          else
+            cp "$RUNNER_TEMP/offer.json" "$output"
+          fi
+          git add -- "$output"
           git diff --cached --quiet && exit 0
           git commit -m 'Refresh Gol Linija FairXG offer'
           git push origin HEAD:refs/heads/gol-linija-offer
