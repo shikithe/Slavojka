@@ -52,7 +52,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/villarreal-sabah-fk-19315744",
+        "prices": [
+          null,
+          null,
+          null,
+          1.81,
+          1.25,
+          1.05
+        ]
+      }
     },
     {
       "id": "rezultati:f3UMmZHE",
@@ -73,7 +84,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/viking-feyenoord-19315745",
+        "prices": [
+          null,
+          null,
+          null,
+          1.3,
+          1.29,
+          1.06
+        ]
+      }
     },
     {
       "id": "rezultati:0Irves6b",
@@ -94,7 +116,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/roma-sporting-cp-19317633",
+        "prices": [
+          null,
+          null,
+          null,
+          1.46,
+          1.37,
+          1.09
+        ]
+      }
     },
     {
       "id": "rezultati:Qmhi7GKs",
@@ -115,7 +148,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/barcelona-man-city-19317627",
+        "prices": [
+          null,
+          null,
+          null,
+          1.3,
+          1.31,
+          1.07
+        ]
+      }
     },
     {
       "id": "rezultati:QsgOBBUG",
@@ -136,7 +180,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/aston-villa-psg-19317626",
+        "prices": [
+          null,
+          null,
+          null,
+          1.43,
+          1.42,
+          1.09
+        ]
+      }
     },
     {
       "id": "rezultati:baJ0tiAl",
@@ -157,7 +212,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/aek-athens-galatasaray-19317632",
+        "prices": [
+          null,
+          null,
+          null,
+          1.51,
+          1.63,
+          1.19
+        ]
+      }
     },
     {
       "id": "rezultati:ld6bmj4k",
@@ -178,7 +244,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/napoli-club-brugge-19317625",
+        "prices": [
+          null,
+          null,
+          null,
+          1.31,
+          1.26,
+          1.04
+        ]
+      }
     },
     {
       "id": "rezultati:tQRcsIxh",
@@ -192,14 +269,25 @@
       },
       "league": 9,
       "prices": [
-        2.0,
-        4.2,
-        3.2,
+        2.05,
+        4.1,
+        3.1,
         null,
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/man-utd-rb-leipzig-19317630",
+        "prices": [
+          null,
+          null,
+          null,
+          1.3,
+          1.29,
+          1.06
+        ]
+      }
     },
     {
       "id": "rezultati:zFs4TzdJ",
@@ -220,7 +308,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/bayern-munchen-slavia-prague-19317629",
+        "prices": [
+          null,
+          null,
+          null,
+          1.6,
+          1.21,
+          1.02
+        ]
+      }
     },
     {
       "id": "rezultati:08D0y5Si",
@@ -241,7 +340,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/slovan-bratislava-shakhtar-donetsk-19335660",
+        "prices": [
+          null,
+          null,
+          null,
+          1.65,
+          1.61,
+          1.18
+        ]
+      }
     },
     {
       "id": "rezultati:KGUbPqH6",
@@ -262,7 +372,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/betis-como-19335661",
+        "prices": [
+          null,
+          null,
+          null,
+          1.45,
+          1.5,
+          1.15
+        ]
+      }
     },
     {
       "id": "rezultati:2BEZlZ4D",
@@ -283,7 +404,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/arsenal-fc-real-madrid-19337898",
+        "prices": [
+          null,
+          null,
+          null,
+          1.5,
+          1.57,
+          1.17
+        ]
+      }
     },
     {
       "id": "rezultati:ADHdWrB7",
@@ -304,7 +436,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/borussia-dortmund-inter-milan-19337901",
+        "prices": [
+          null,
+          null,
+          null,
+          1.37,
+          1.4,
+          1.1
+        ]
+      }
     },
     {
       "id": "rezultati:GIbYfjPs",
@@ -325,7 +468,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/vfb-stuttgart-lille-19337897",
+        "prices": [
+          null,
+          null,
+          null,
+          1.47,
+          1.49,
+          1.15
+        ]
+      }
     },
     {
       "id": "rezultati:dpzlSWEc",
@@ -346,7 +500,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/liverpool-fc-porto-19337899",
+        "prices": [
+          null,
+          null,
+          null,
+          1.63,
+          1.49,
+          1.14
+        ]
+      }
     },
     {
       "id": "rezultati:hrpdDht2",
@@ -367,7 +532,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/lens-bodo-glimt-19337903",
+        "prices": [
+          null,
+          null,
+          null,
+          1.35,
+          1.37,
+          1.09
+        ]
+      }
     },
     {
       "id": "rezultati:r3cy1fGb",
@@ -388,7 +564,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/psv-atletico-madrid-19337902",
+        "prices": [
+          null,
+          null,
+          null,
+          1.4,
+          1.4,
+          1.1
+        ]
+      }
     },
     {
       "id": "rezultati:zkKTRiee",
@@ -409,7 +596,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/lask-linz-fenerbahce-19337900",
+        "prices": [
+          null,
+          null,
+          null,
+          1.39,
+          1.43,
+          1.11
+        ]
+      }
     },
     {
       "id": "rezultati:Q1N8QgNt",
@@ -430,7 +628,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/kairat-almaty-cs-universitatea-craiova-19155689",
+        "prices": [
+          null,
+          null,
+          null,
+          1.79,
+          2.06,
+          1.34
+        ]
+      }
     },
     {
       "id": "rezultati:Im6yd5OP",
@@ -451,7 +660,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/rennes-dinamo-zagreb-19747947",
+        "prices": [
+          null,
+          null,
+          null,
+          1.61,
+          1.6,
+          1.18
+        ]
+      }
     },
     {
       "id": "rezultati:Y15CxWue",
@@ -472,7 +692,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/az-alkmaar-sturm-graz-19747944",
+        "prices": [
+          null,
+          null,
+          null,
+          1.69,
+          1.46,
+          1.12
+        ]
+      }
     },
     {
       "id": "rezultati:dE7PplZ7",
@@ -493,7 +724,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/marseille-celta-19747951",
+        "prices": [
+          null,
+          null,
+          null,
+          1.67,
+          1.79,
+          1.25
+        ]
+      }
     },
     {
       "id": "rezultati:ddQ4GoOa",
@@ -514,7 +756,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/nk-celje-olympiacos-piraeus-19747954",
+        "prices": [
+          null,
+          null,
+          null,
+          1.77,
+          1.64,
+          1.2
+        ]
+      }
     },
     {
       "id": "rezultati:hQboYtFL",
@@ -535,7 +788,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/hapoel-beer-sheva-juventus-19747946",
+        "prices": [
+          null,
+          null,
+          null,
+          1.84,
+          1.43,
+          1.11
+        ]
+      }
     },
     {
       "id": "rezultati:n3lP8fMj",
@@ -556,7 +820,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/fc-ararat-armenia-nec-nijmegen-19747952",
+        "prices": [
+          null,
+          null,
+          null,
+          1.57,
+          1.38,
+          1.1
+        ]
+      }
     },
     {
       "id": "rezultati:nuULtTJE",
@@ -577,7 +852,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/jagiellonia-bialystok-crystal-palace-19747948",
+        "prices": [
+          null,
+          null,
+          null,
+          1.6,
+          1.53,
+          1.16
+        ]
+      }
     },
     {
       "id": "rezultati:pAxR5PpL",
@@ -598,7 +884,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/anderlecht-tsg-hoffenheim-19747945",
+        "prices": [
+          null,
+          null,
+          null,
+          1.44,
+          1.5,
+          1.15
+        ]
+      }
     },
     {
       "id": "rezultati:xQdsgRqI",
@@ -619,7 +916,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/omonia-nicosia-celtic-19747949",
+        "prices": [
+          null,
+          null,
+          null,
+          1.49,
+          1.56,
+          1.17
+        ]
+      }
     },
     {
       "id": "rezultati:0AYw6sbm",
@@ -640,7 +948,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/riga-fc-atalanta-19157516",
+        "prices": [
+          null,
+          null,
+          null,
+          1.57,
+          1.51,
+          1.15
+        ]
+      }
     },
     {
       "id": "rezultati:IPwOaLg4",
@@ -661,7 +980,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/iberia-1999-crvena-zvezda-19157512",
+        "prices": [
+          null,
+          null,
+          null,
+          1.71,
+          1.6,
+          1.18
+        ]
+      }
     },
     {
       "id": "rezultati:Sf3Ot1lI",
@@ -682,7 +1012,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/getafe-inter-club-de-escaldes-19157515",
+        "prices": [
+          null,
+          null,
+          null,
+          2.54,
+          1.62,
+          1.19
+        ]
+      }
     },
     {
       "id": "rezultati:WpLkpzeA",
@@ -703,7 +1044,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/kups-cska-sofia-19157509",
+        "prices": [
+          null,
+          null,
+          null,
+          1.66,
+          1.7,
+          1.22
+        ]
+      }
     },
     {
       "id": "rezultati:YHsyk4un",
@@ -724,7 +1076,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/lincoln-red-imps-fc-fc-midtjylland-19157518",
+        "prices": [
+          null,
+          null,
+          null,
+          1.68,
+          1.43,
+          1.11
+        ]
+      }
     },
     {
       "id": "rezultati:hpkD7fZi",
@@ -745,7 +1108,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/brann-sporting-braga-19157513",
+        "prices": [
+          null,
+          null,
+          null,
+          1.63,
+          1.69,
+          1.21
+        ]
+      }
     },
     {
       "id": "rezultati:hvYh2TXh",
@@ -766,7 +1140,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/trabzonspor-jablonec-19157517",
+        "prices": [
+          null,
+          null,
+          null,
+          1.66,
+          1.5,
+          1.15
+        ]
+      }
     },
     {
       "id": "rezultati:nVb7YNw8",
@@ -787,7 +1172,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/fc-copenhagen-lugano-19157510",
+        "prices": [
+          null,
+          null,
+          null,
+          1.67,
+          1.73,
+          1.23
+        ]
+      }
     },
     {
       "id": "rezultati:vLZwBTup",
@@ -808,7 +1204,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/sc-freiburg-panathinaikos-19157514",
+        "prices": [
+          null,
+          null,
+          null,
+          1.75,
+          1.8,
+          1.25
+        ]
+      }
     },
     {
       "id": "rezultati:0YKY1IYP",
@@ -829,7 +1236,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/sl-benfica-ofi-19750112",
+        "prices": [
+          null,
+          null,
+          null,
+          1.94,
+          1.25,
+          1.05
+        ]
+      }
     },
     {
       "id": "rezultati:80gNn1oC",
@@ -850,7 +1268,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/rb-salzburg-sparta-prague-19750116",
+        "prices": [
+          null,
+          null,
+          null,
+          1.48,
+          1.51,
+          1.15
+        ]
+      }
     },
     {
       "id": "rezultati:CttBWcEc",
@@ -871,7 +1300,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/levski-lillestrom-19750114",
+        "prices": [
+          null,
+          null,
+          null,
+          1.82,
+          1.84,
+          1.27
+        ]
+      }
     },
     {
       "id": "rezultati:GOXtZyI5",
@@ -892,7 +1332,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/lyon-union-saint-gilloise-19750111",
+        "prices": [
+          null,
+          null,
+          null,
+          1.67,
+          1.81,
+          1.26
+        ]
+      }
     },
     {
       "id": "rezultati:YizZIg2l",
@@ -913,7 +1364,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/bournemouth-viktoria-plzen-19750118",
+        "prices": [
+          null,
+          null,
+          null,
+          1.81,
+          1.35,
+          1.09
+        ]
+      }
     },
     {
       "id": "rezultati:fJGALOnD",
@@ -934,7 +1396,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/bayer-leverkusen-besiktas-19750119",
+        "prices": [
+          null,
+          null,
+          null,
+          1.49,
+          1.38,
+          1.1
+        ]
+      }
     },
     {
       "id": "rezultati:jJeM4Z6c",
@@ -955,7 +1428,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/ac-milan-sunderland-19750109",
+        "prices": [
+          null,
+          null,
+          null,
+          1.84,
+          1.87,
+          1.28
+        ]
+      }
     },
     {
       "id": "rezultati:riL6ugcS",
@@ -976,7 +1460,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/real-sociedad-torreense-19750117",
+        "prices": [
+          null,
+          null,
+          null,
+          1.79,
+          1.3,
+          1.07
+        ]
+      }
     },
     {
       "id": "rezultati:tIJaHtRq",
@@ -997,7 +1492,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/lech-poznan-ferencvaros-19750115",
+        "prices": [
+          null,
+          null,
+          null,
+          1.58,
+          1.68,
+          1.21
+        ]
+      }
     },
     {
       "id": "rezultati:2cXhKXIc",
@@ -1018,7 +1524,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/sint-truiden-ajax-19159596",
+        "prices": [
+          null,
+          null,
+          null,
+          1.49,
+          1.54,
+          1.16
+        ]
+      }
     },
     {
       "id": "rezultati:GGqO47y1",
@@ -1039,7 +1556,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/mjallby-aif-pafos-19159594",
+        "prices": [
+          null,
+          null,
+          null,
+          1.7,
+          1.88,
+          1.28
+        ]
+      }
     },
     {
       "id": "rezultati:KCIeEK8c",
@@ -1060,7 +1588,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/fc-thun-kaa-gent-19159600",
+        "prices": [
+          null,
+          null,
+          null,
+          1.62,
+          1.67,
+          1.21
+        ]
+      }
     },
     {
       "id": "rezultati:WIAgLJ2b",
@@ -1081,7 +1620,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/hajduk-split-fc-nordsjaelland-19159598",
+        "prices": [
+          null,
+          null,
+          null,
+          1.54,
+          1.65,
+          1.2
+        ]
+      }
     },
     {
       "id": "rezultati:lYHJN6Pk",
@@ -1102,7 +1652,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/brighton-as-monaco-19159597",
+        "prices": [
+          null,
+          null,
+          null,
+          1.67,
+          1.57,
+          1.17
+        ]
+      }
     },
     {
       "id": "rezultati:xGDoSRFr",
@@ -1123,7 +1684,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/egnatia-rrogozhine-fk-kauno-zalgiris-19159601",
+        "prices": [
+          null,
+          null,
+          null,
+          1.73,
+          1.76,
+          1.24
+        ]
+      }
     },
     {
       "id": "rezultati:xUnLrry3",
@@ -1144,7 +1716,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/agf-aarhus-twente-19159603",
+        "prices": [
+          null,
+          null,
+          null,
+          1.58,
+          1.64,
+          1.19
+        ]
+      }
     },
     {
       "id": "rezultati:z7wFXHS1",
@@ -1165,7 +1748,18 @@
         null,
         null
       ],
-      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting",
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/hearts-borac-banja-luka-19159602",
+        "prices": [
+          null,
+          null,
+          null,
+          1.62,
+          1.46,
+          1.12
+        ]
+      }
     },
     {
       "id": "rezultati:xxorUruI",
@@ -1277,5 +1871,5 @@
     }
   ],
   "source": "FairXG",
-  "generated_at": "2026-12-08T14:17:36.598554+00:00"
+  "generated_at": "2026-12-08T15:01:36.393655+00:00"
 }
