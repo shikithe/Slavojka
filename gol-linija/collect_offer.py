@@ -1,5 +1,6 @@
 """Collect the Gol Linija betting offer and the schedule for the new leagues."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, time, timedelta, timezone
 from html import unescape
 import json
@@ -9,6 +10,8 @@ import time as clock
 import unicodedata
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
+
+import sportbet
 
 ZONE = ZoneInfo('Europe/Sarajevo')
 SOURCE = 'https://fairxg.com'
@@ -64,6 +67,17 @@ BET365_NAMES = {
     'hajduk split':'hajduk', 'fc nordsjaelland':'nordsjaelland', 'agf aarhus':'aarhus',
     'fc thun':'thun', 'mjallby aif':'mjallby', 'pafos fc':'pafos',
     'kf egnatia':'egnatia', 'fk kauno zalgiris':'kauno zalgiris',
+}
+SPORTBET_NAMES = {
+    'sabah fk':'sabah fc', 'sporting cp':'sporting', 'bayern munchen':'bayern',
+    'arsenal fc':'arsenal', 'cs universitatea craiova':'univ craiova',
+    'olympiacos piraeus':'olympiakos', 'fc ararat armenia':'ararat armenia',
+    'inter club de escaldes':'inter escaldes', 'fc midtjylland':'midtjylland',
+    'sporting braga':'braga', 'sl benfica':'benfica', 'ofi':'ofi crete',
+    'rb salzburg':'salzburg', 'sint truiden':'st truiden', 'kaa gent':'gent',
+    'as monaco':'monaco', 'egnatia rrogozhine':'egnatia', 'arca corum fk':'corum',
+    'amed sk':'amedspor', 'erzurumspor fk':'erzurumspor', 'caykur rizespor':'rizespor',
+    'istanbul basaksehir':'basaksehir', 'gaziantep fk':'gaziantep',
 }
 
 
@@ -161,6 +175,49 @@ def link_bet365(schedule, end):
             candidates = odds.get(fixture_key(match), [])
             if len(candidates) == 1:
                 match.update(prices=[*candidates[0], None, None, None], source=url)
+
+
+def sportbet_key(match):
+    start, home, away = fixture_key(match)
+    return (start, *(SPORTBET_NAMES.get(team, BET365_NAMES.get(team, team)) for team in (home, away)))
+
+
+def fetch_sportbet_event(url):
+    try:
+        return sportbet.fixture(fetch(url), url)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
+        print(f'Sportbet.one {url}: {error}')
+        return None
+
+
+def link_sportbet(schedule, now, end):
+    first, last = milliseconds(now), milliseconds(end)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for code, path in sportbet.LEAGUE_PATHS.items():
+            index = LEAGUES.index(code)
+            fixtures = [match for match in schedule if match['league'] == index and first <= match['start'] < last]
+            if not fixtures:
+                continue
+            try:
+                urls = sportbet.event_urls(fetch(sportbet.ROOT + path), path)
+            except OSError as error:
+                print(f'Sportbet.one {code}: {error}')
+                continue
+
+            odds = {}
+            for quote in pool.map(fetch_sportbet_event, urls):
+                if quote and first <= quote['start'] < last:
+                    odds.setdefault(sportbet_key(quote), []).append(quote)
+
+            for match in fixtures:
+                candidates = odds.get(fixture_key(match), [])
+                if len(candidates) != 1:
+                    continue
+                quote = candidates[0]
+                existing = match.get('prices', [None]*6)
+                prices = [price if primary is None else None for primary, price in zip(existing, quote['prices'])]
+                if any(price is not None for price in prices):
+                    match['backup'] = dict(source=quote['source'], prices=prices)
 
 
 def offer_window(now, next_window=False):
@@ -287,6 +344,7 @@ def main():
     schedule_end = end if args.next_window else offer_window(now, True)[1]
     schedule = link_rezultati(fixtures, milliseconds(start), milliseconds(schedule_end))
     link_bet365(schedule, milliseconds(end))
+    link_sportbet(schedule, now, end)
     link_scores(fixtures)
     fixtures.sort(key=lambda fixture:(fixture['start'],fixture['league'],fixture['id']))
     schedule.sort(key=lambda fixture:(fixture['start'],fixture['league'],fixture['id']))
@@ -298,7 +356,8 @@ def main():
     temp.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     temp.replace(args.output)
     print(f'{start.isoformat()} → {end.isoformat()}: {len(fixtures)} matches; {sum("rezultati" in m for m in fixtures)} Rezultati.com, {sum("scoreboard" in m for m in fixtures)} ESPN')
-    print(f'New league schedule: {len(schedule)} fixtures, {sum("prices" in match for match in schedule)} with bet365 odds')
+    print(f'New league schedule: {len(schedule)} fixtures, {sum("prices" in match for match in schedule)} with bet365 odds, '
+          f'{sum("backup" in match for match in schedule)} with Sportbet.one odds')
 
 
 if __name__ == '__main__':

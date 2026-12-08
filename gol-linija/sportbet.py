@@ -1,0 +1,90 @@
+"""Read pre-match prices from Sportbet.one's public event pages."""
+from datetime import datetime
+from html import unescape
+import json
+import re
+
+ROOT = 'https://sportbet.one'
+LEAGUE_PATHS = {
+    'CL':'/sports/soccer/uefa-champions-league',
+    'EL':'/sports/soccer/uefa-europa-league',
+    'ECL':'/sports/soccer/uefa-conference-league',
+    'T1':'/sports/soccer/turkey/super-league',
+}
+
+
+def event_urls(html, path):
+    links = re.findall(r'href="(' + re.escape(path) + r'/[a-z0-9/-]+-\d+)"', html)
+    return [ROOT + link for link in dict.fromkeys(links)]
+
+
+def market(html, title):
+    pattern = (r'<!-- -->' + re.escape(title) +
+               r'</div><div data-slot="accordion-body"[^>]*>(.*?)(?=<div data-slot="accordion-header")')
+    sections = re.findall(pattern, html, re.S)
+    return sections[0] if len(sections) == 1 else ''
+
+
+def span_text(html, class_name):
+    match = re.search(r'<span class="[^"]*\b' + class_name + r'\b[^"]*">([^<]+)', html)
+    return unescape(match[1]).strip() if match else ''
+
+
+def selections(html):
+    choices = []
+    for attributes, content in re.findall(r'<button\b([^>]*)>(.*?)</button>', html, re.S):
+        if 'class="bet-button ' not in attributes:
+            continue
+        name = span_text(content, 'text-bet-name')
+        raw = span_text(content, 'bet-odd-text')
+        price = float(raw) if re.fullmatch(r'\d{1,6}(?:\.\d{1,3})?', raw) else None
+        disabled = re.search(r'\s(?:disabled(?:\s|=|$)|aria-disabled="true")', attributes)
+        choices.append((name, price if not disabled and price is not None and price > 1 else None))
+    return choices
+
+
+def over_goals(html):
+    totals = market(html, 'Total')
+    header = re.search(r'>Over</div>\s*<div[^>]*>Under</div>', totals)
+    if not header:
+        return {}
+    prices = {}
+    rows = re.findall(
+        r'<div class="flex">\s*(<button\b[^>]*>.*?</button>)\s*(<button\b[^>]*>.*?</button>)\s*</div>',
+        totals[header.end():], re.S)
+    for over, under in rows:
+        first, second = selections(over), selections(under)
+        if len(first) == len(second) == 1 and first[0][0] == second[0][0]:
+            line, price = first[0]
+            prices[line] = price if line not in prices else None
+    return prices
+
+
+def event_details(html):
+    pattern = r'<script\b[^>]*\btype=["\']application/ld\+json["\'][^>]*>(.*?)</script>'
+    for raw in re.findall(pattern, html, re.S):
+        details = json.loads(raw)
+        if isinstance(details, dict) and details.get('@type') == 'SportsEvent':
+            return details
+    return {}
+
+
+def fixture(html, url):
+    event = event_details(html)
+    if event.get('url') != url or event.get('eventStatus') != 'https://schema.org/EventScheduled':
+        return None
+    teams = [team.get('name') for team in event.get('competitor', [])]
+    if len(teams) != 2 or not all(isinstance(name, str) and name for name in teams):
+        return None
+    home, away = teams
+    start = datetime.fromisoformat(event['startDate'])
+    if start.tzinfo is None:
+        return None
+
+    result = selections(market(html, '1x2'))
+    full_time = [price for _, price in result] if [name for name,_ in result] == [home, 'Draw', away] else [None]*3
+    both = selections(market(html, 'Both Teams to Score'))
+    gg = both[0][1] if [name for name,_ in both] == ['Yes','No'] else None
+    totals = over_goals(html)
+    return dict(start=int(start.timestamp()*1000), home=home, away=away, source=url,
+                prices=full_time+[gg, totals.get('2.5'), totals.get('1.5')])
