@@ -32,6 +32,1250 @@
       }
     }
   ],
+  "schedule": [
+    {
+      "id": "rezultati:65G8Zrc4",
+      "start": 1796751900000,
+      "home": "Villarreal",
+      "away": "Sabah FC",
+      "rezultati": {
+        "event": "65G8Zrc4",
+        "home": "lUatW5jE",
+        "away": "fNGcxbyr"
+      },
+      "league": 9,
+      "prices": [
+        1.16,
+        7.5,
+        15.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:f3UMmZHE",
+      "start": 1796751900000,
+      "home": "Viking",
+      "away": "Feyenoord",
+      "rezultati": {
+        "event": "f3UMmZHE",
+        "home": "bXAgOWwb",
+        "away": "8zjySeoN"
+      },
+      "league": 9,
+      "prices": [
+        2.1,
+        3.9,
+        3.1,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:0Irves6b",
+      "start": 1796760000000,
+      "home": "AS Roma",
+      "away": "Sporting",
+      "rezultati": {
+        "event": "0Irves6b",
+        "home": "zVqqL0ma",
+        "away": "tljXuHBC"
+      },
+      "league": 9,
+      "prices": [
+        1.53,
+        4.5,
+        5.5,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:Qmhi7GKs",
+      "start": 1796760000000,
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "rezultati": {
+        "event": "Qmhi7GKs",
+        "home": "SKbpVP5K",
+        "away": "Wtn9Stg0"
+      },
+      "league": 9,
+      "prices": [
+        2.0,
+        4.33,
+        3.1,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:QsgOBBUG",
+      "start": 1796760000000,
+      "home": "Aston Villa",
+      "away": "PSG",
+      "rezultati": {
+        "event": "QsgOBBUG",
+        "home": "W00wmLO0",
+        "away": "CjhkPw0k"
+      },
+      "league": 9,
+      "prices": [
+        3.6,
+        3.8,
+        1.95,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:baJ0tiAl",
+      "start": 1796760000000,
+      "home": "AEK",
+      "away": "Galatasaray",
+      "rezultati": {
+        "event": "baJ0tiAl",
+        "home": "ANpZncAM",
+        "away": "riaqqurF"
+      },
+      "league": 9,
+      "prices": [
+        2.45,
+        3.4,
+        2.8,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:ld6bmj4k",
+      "start": 1796760000000,
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "rezultati": {
+        "event": "ld6bmj4k",
+        "home": "69Dxbc61",
+        "away": "rgTHIK74"
+      },
+      "league": 9,
+      "prices": [
+        1.8,
+        4.33,
+        3.75,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:tQRcsIxh",
+      "start": 1796760000000,
+      "home": "Manchester Utd",
+      "away": "RB Leipzig",
+      "rezultati": {
+        "event": "tQRcsIxh",
+        "home": "ppjDR086",
+        "away": "KbS1suSm"
+      },
+      "league": 9,
+      "prices": [
+        2.0,
+        4.2,
+        3.2,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:zFs4TzdJ",
+      "start": 1796760000000,
+      "home": "Bayern",
+      "away": "Slavia Prag",
+      "rezultati": {
+        "event": "zFs4TzdJ",
+        "home": "nVp0wiqd",
+        "away": "viXGgnyB"
+      },
+      "league": 9,
+      "prices": [
+        1.18,
+        8.5,
+        11.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:08D0y5Si",
+      "start": 1796838300000,
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar",
+      "rezultati": {
+        "event": "08D0y5Si",
+        "home": "QRaWdwQf",
+        "away": "4ENWX2OA"
+      },
+      "league": 9,
+      "prices": [
+        5.0,
+        4.2,
+        1.61,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:KGUbPqH6",
+      "start": 1796838300000,
+      "home": "Betis",
+      "away": "Como",
+      "rezultati": {
+        "event": "KGUbPqH6",
+        "home": "vJbTeCGP",
+        "away": "ttyLthOA"
+      },
+      "league": 9,
+      "prices": [
+        2.55,
+        3.75,
+        2.5,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:2BEZlZ4D",
+      "start": 1796846400000,
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "rezultati": {
+        "event": "2BEZlZ4D",
+        "home": "hA1Zm19f",
+        "away": "W8mj7MDD"
+      },
+      "league": 9,
+      "prices": [
+        2.2,
+        4.0,
+        2.87,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:ADHdWrB7",
+      "start": 1796846400000,
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "rezultati": {
+        "event": "ADHdWrB7",
+        "home": "nP1i5US1",
+        "away": "Iw7eKK25"
+      },
+      "league": 9,
+      "prices": [
+        2.5,
+        3.7,
+        2.6,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:GIbYfjPs",
+      "start": 1796846400000,
+      "home": "Stuttgart",
+      "away": "Lille",
+      "rezultati": {
+        "event": "GIbYfjPs",
+        "home": "nJQmYp1B",
+        "away": "pfDZL71o"
+      },
+      "league": 9,
+      "prices": [
+        1.9,
+        4.0,
+        3.7,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:dpzlSWEc",
+      "start": 1796846400000,
+      "home": "Liverpool",
+      "away": "Porto",
+      "rezultati": {
+        "event": "dpzlSWEc",
+        "home": "lId4TMwf",
+        "away": "S2NmScGp"
+      },
+      "league": 9,
+      "prices": [
+        1.48,
+        4.5,
+        6.25,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:hrpdDht2",
+      "start": 1796846400000,
+      "home": "Lens",
+      "away": "Bodo/Glimt",
+      "rezultati": {
+        "event": "hrpdDht2",
+        "home": "IBmris38",
+        "away": "S0WZMUNG"
+      },
+      "league": 9,
+      "prices": [
+        2.25,
+        4.0,
+        2.75,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:r3cy1fGb",
+      "start": 1796846400000,
+      "home": "PSV",
+      "away": "Atletico Madrid",
+      "rezultati": {
+        "event": "r3cy1fGb",
+        "home": "M9UEHJWi",
+        "away": "jaarqpLQ"
+      },
+      "league": 9,
+      "prices": [
+        3.4,
+        3.9,
+        2.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:zkKTRiee",
+      "start": 1796846400000,
+      "home": "LASK",
+      "away": "Fenerbahce",
+      "rezultati": {
+        "event": "zkKTRiee",
+        "home": "MipWYeKQ",
+        "away": "MsbmracL"
+      },
+      "league": 9,
+      "prices": [
+        2.87,
+        3.75,
+        2.3,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/champions-league"
+    },
+    {
+      "id": "rezultati:Q1N8QgNt",
+      "start": 1796916600000,
+      "home": "Kairat Almaty",
+      "away": "Univ. Craiova",
+      "rezultati": {
+        "event": "Q1N8QgNt",
+        "home": "CrO7xXpJ",
+        "away": "bsd9fGaK"
+      },
+      "league": 11,
+      "prices": [
+        2.87,
+        3.3,
+        2.45,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:Im6yd5OP",
+      "start": 1796924700000,
+      "home": "Rennes",
+      "away": "Dinamo",
+      "rezultati": {
+        "event": "Im6yd5OP",
+        "home": "d2nnj1IE",
+        "away": "8G5ufQTg"
+      },
+      "league": 10,
+      "prices": [
+        1.75,
+        4.1,
+        4.2,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:Y15CxWue",
+      "start": 1796924700000,
+      "home": "AZ Alkmaar",
+      "away": "Sturm Graz",
+      "rezultati": {
+        "event": "Y15CxWue",
+        "home": "2RxOow1i",
+        "away": "zsktjfsD"
+      },
+      "league": 10,
+      "prices": [
+        1.4,
+        5.25,
+        6.5,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:dE7PplZ7",
+      "start": 1796924700000,
+      "home": "Marseille",
+      "away": "Celta Vigo",
+      "rezultati": {
+        "event": "dE7PplZ7",
+        "home": "SblU3Hee",
+        "away": "8pvUZFhf"
+      },
+      "league": 10,
+      "prices": [
+        2.25,
+        3.6,
+        3.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:ddQ4GoOa",
+      "start": 1796924700000,
+      "home": "Celje",
+      "away": "Olympiakos",
+      "rezultati": {
+        "event": "ddQ4GoOa",
+        "home": "SpbURe4O",
+        "away": "hnzvnHPS"
+      },
+      "league": 10,
+      "prices": [
+        5.75,
+        4.33,
+        1.53,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:hQboYtFL",
+      "start": 1796924700000,
+      "home": "H. Beer Sheva",
+      "away": "Juventus",
+      "rezultati": {
+        "event": "hQboYtFL",
+        "home": "EXAD1YZP",
+        "away": "C06aJvIB"
+      },
+      "league": 10,
+      "prices": [
+        10.0,
+        5.75,
+        1.27,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:n3lP8fMj",
+      "start": 1796924700000,
+      "home": "Ararat-Armenia",
+      "away": "NEC Nijmegen",
+      "rezultati": {
+        "event": "n3lP8fMj",
+        "home": "xlT9cL89",
+        "away": "nRluRF0T"
+      },
+      "league": 10,
+      "prices": [
+        7.0,
+        5.0,
+        1.4,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:nuULtTJE",
+      "start": 1796924700000,
+      "home": "Jagiellonia",
+      "away": "Crystal Palace",
+      "rezultati": {
+        "event": "nuULtTJE",
+        "home": "lIDaZJTc",
+        "away": "AovF1Mia"
+      },
+      "league": 10,
+      "prices": [
+        4.75,
+        4.2,
+        1.65,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:pAxR5PpL",
+      "start": 1796924700000,
+      "home": "Anderlecht",
+      "away": "Hoffenheim",
+      "rezultati": {
+        "event": "pAxR5PpL",
+        "home": "vslqAKNo",
+        "away": "hQAtP9Sl"
+      },
+      "league": 10,
+      "prices": [
+        2.6,
+        3.8,
+        2.5,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:xQdsgRqI",
+      "start": 1796924700000,
+      "home": "Omonia",
+      "away": "Celtic",
+      "rezultati": {
+        "event": "xQdsgRqI",
+        "home": "GSLWiAPe",
+        "away": "QFKRRD8M"
+      },
+      "league": 10,
+      "prices": [
+        3.1,
+        3.75,
+        2.15,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:0AYw6sbm",
+      "start": 1796924700000,
+      "home": "Riga FC",
+      "away": "Atalanta",
+      "rezultati": {
+        "event": "0AYw6sbm",
+        "home": "l2DXxTjh",
+        "away": "8C9JjMXu"
+      },
+      "league": 11,
+      "prices": [
+        4.5,
+        4.33,
+        1.61,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:IPwOaLg4",
+      "start": 1796924700000,
+      "home": "Iberia 1999",
+      "away": "Crvena zvezda",
+      "rezultati": {
+        "event": "IPwOaLg4",
+        "home": "dhfRkskl",
+        "away": "ncRzHK14"
+      },
+      "league": 11,
+      "prices": [
+        6.0,
+        4.33,
+        1.5,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:Sf3Ot1lI",
+      "start": 1796924700000,
+      "home": "Getafe",
+      "away": "Inter Escaldes",
+      "rezultati": {
+        "event": "Sf3Ot1lI",
+        "home": "dboeiWOt",
+        "away": "4CambolL"
+      },
+      "league": 11,
+      "prices": [
+        1.18,
+        7.0,
+        13.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:WpLkpzeA",
+      "start": 1796924700000,
+      "home": "KuPS",
+      "away": "CSKA Sofia",
+      "rezultati": {
+        "event": "WpLkpzeA",
+        "home": "nLBbqJDS",
+        "away": "0xFNNECi"
+      },
+      "league": 11,
+      "prices": [
+        4.5,
+        3.6,
+        1.72,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:YHsyk4un",
+      "start": 1796924700000,
+      "home": "Lincoln",
+      "away": "Midtjylland",
+      "rezultati": {
+        "event": "YHsyk4un",
+        "home": "bHbMply6",
+        "away": "8GZDmdbB"
+      },
+      "league": 11,
+      "prices": [
+        9.0,
+        5.0,
+        1.33,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:hpkD7fZi",
+      "start": 1796924700000,
+      "home": "Brann",
+      "away": "Braga",
+      "rezultati": {
+        "event": "hpkD7fZi",
+        "home": "QBbt6ivB",
+        "away": "dpUer7ht"
+      },
+      "league": 11,
+      "prices": [
+        3.8,
+        3.7,
+        1.9,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:hvYh2TXh",
+      "start": 1796924700000,
+      "home": "Trabzonspor",
+      "away": "Jablonec",
+      "rezultati": {
+        "event": "hvYh2TXh",
+        "home": "MmsYDc03",
+        "away": "CM8ySpMH"
+      },
+      "league": 11,
+      "prices": [
+        1.44,
+        5.25,
+        5.75,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:nVb7YNw8",
+      "start": 1796924700000,
+      "home": "FC Copenhagen",
+      "away": "Lugano",
+      "rezultati": {
+        "event": "nVb7YNw8",
+        "home": "hSPZwbEh",
+        "away": "IHaUjgT1"
+      },
+      "league": 11,
+      "prices": [
+        1.8,
+        3.75,
+        4.2,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:vLZwBTup",
+      "start": 1796924700000,
+      "home": "Freiburg",
+      "away": "Panathinaikos",
+      "rezultati": {
+        "event": "vLZwBTup",
+        "home": "fiEQZ7C7",
+        "away": "SENMmweG"
+      },
+      "league": 11,
+      "prices": [
+        1.8,
+        3.6,
+        4.33,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:0YKY1IYP",
+      "start": 1796932800000,
+      "home": "Benfica",
+      "away": "OFI Crete",
+      "rezultati": {
+        "event": "0YKY1IYP",
+        "home": "zBkyuyRI",
+        "away": "bTObIPJB"
+      },
+      "league": 10,
+      "prices": [
+        1.12,
+        10.0,
+        15.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:80gNn1oC",
+      "start": 1796932800000,
+      "home": "Salzburg",
+      "away": "Sparta Prag",
+      "rezultati": {
+        "event": "80gNn1oC",
+        "home": "Olvehxrl",
+        "away": "6qA358jH"
+      },
+      "league": 10,
+      "prices": [
+        1.9,
+        4.0,
+        3.6,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:CttBWcEc",
+      "start": 1796932800000,
+      "home": "Levski",
+      "away": "Lilleström",
+      "rezultati": {
+        "event": "CttBWcEc",
+        "home": "E5OOzgs4",
+        "away": "xYWBZlwN"
+      },
+      "league": 10,
+      "prices": [
+        1.7,
+        3.8,
+        5.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:GOXtZyI5",
+      "start": 1796932800000,
+      "home": "Lyon",
+      "away": "Royale Union SG",
+      "rezultati": {
+        "event": "GOXtZyI5",
+        "home": "2akflumR",
+        "away": "407h8Ird"
+      },
+      "league": 10,
+      "prices": [
+        2.2,
+        3.4,
+        3.25,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:YizZIg2l",
+      "start": 1796932800000,
+      "home": "Bournemouth",
+      "away": "Viktoria Plzen",
+      "rezultati": {
+        "event": "YizZIg2l",
+        "home": "OtpNdwrc",
+        "away": "2LA0e86b"
+      },
+      "league": 10,
+      "prices": [
+        1.2,
+        7.5,
+        11.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:fJGALOnD",
+      "start": 1796932800000,
+      "home": "Bayer Leverkusen",
+      "away": "Besiktas",
+      "rezultati": {
+        "event": "fJGALOnD",
+        "home": "4jcj2zMd",
+        "away": "IDmErJCR"
+      },
+      "league": 10,
+      "prices": [
+        1.53,
+        4.75,
+        5.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:jJeM4Z6c",
+      "start": 1796932800000,
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "rezultati": {
+        "event": "jJeM4Z6c",
+        "home": "8Sa8HInO",
+        "away": "WSzc94ws"
+      },
+      "league": 10,
+      "prices": [
+        1.72,
+        3.9,
+        4.5,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:riL6ugcS",
+      "start": 1796932800000,
+      "home": "Real Sociedad",
+      "away": "Torreense",
+      "rezultati": {
+        "event": "riL6ugcS",
+        "home": "jNvak2f3",
+        "away": "8jQErKhN"
+      },
+      "league": 10,
+      "prices": [
+        1.2,
+        7.0,
+        13.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:tIJaHtRq",
+      "start": 1796932800000,
+      "home": "Lech",
+      "away": "Ferencvaros",
+      "rezultati": {
+        "event": "tIJaHtRq",
+        "home": "OpNH7Ouf",
+        "away": "pKS9M7R7"
+      },
+      "league": 10,
+      "prices": [
+        2.8,
+        3.4,
+        2.5,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/europa-league"
+    },
+    {
+      "id": "rezultati:2cXhKXIc",
+      "start": 1796932800000,
+      "home": "St. Truiden",
+      "away": "Ajax",
+      "rezultati": {
+        "event": "2cXhKXIc",
+        "home": "d2EjBxMM",
+        "away": "8UOvIwnb"
+      },
+      "league": 11,
+      "prices": [
+        3.5,
+        3.7,
+        1.95,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:GGqO47y1",
+      "start": 1796932800000,
+      "home": "Mjällby",
+      "away": "Pafos",
+      "rezultati": {
+        "event": "GGqO47y1",
+        "home": "S0XtXM1E",
+        "away": "n99DUVW8"
+      },
+      "league": 11,
+      "prices": [
+        2.4,
+        3.5,
+        2.8,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:KCIeEK8c",
+      "start": 1796932800000,
+      "home": "Thun",
+      "away": "Gent",
+      "rezultati": {
+        "event": "KCIeEK8c",
+        "home": "4WElAd9p",
+        "away": "MgkzUx7T"
+      },
+      "league": 11,
+      "prices": [
+        3.7,
+        3.75,
+        1.9,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:WIAgLJ2b",
+      "start": 1796932800000,
+      "home": "Hajduk",
+      "away": "Nordsjaelland",
+      "rezultati": {
+        "event": "WIAgLJ2b",
+        "home": "2w5qgpq0",
+        "away": "2wZHnGDH"
+      },
+      "league": 11,
+      "prices": [
+        2.2,
+        3.4,
+        3.1,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:lYHJN6Pk",
+      "start": 1796932800000,
+      "home": "Brighton",
+      "away": "Monaco",
+      "rezultati": {
+        "event": "lYHJN6Pk",
+        "home": "2XrRecc3",
+        "away": "2PIvr8o4"
+      },
+      "league": 11,
+      "prices": [
+        1.5,
+        4.75,
+        5.25,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:xGDoSRFr",
+      "start": 1796932800000,
+      "home": "Egnatia",
+      "away": "Kauno Zalgiris",
+      "rezultati": {
+        "event": "xGDoSRFr",
+        "home": "CjYs7BO9",
+        "away": "0p17kQla"
+      },
+      "league": 11,
+      "prices": [
+        1.8,
+        3.6,
+        4.2,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:xUnLrry3",
+      "start": 1796932800000,
+      "home": "Aarhus",
+      "away": "Twente",
+      "rezultati": {
+        "event": "xUnLrry3",
+        "home": "OOXnKGbO",
+        "away": "dhOKTHGA"
+      },
+      "league": 11,
+      "prices": [
+        4.0,
+        3.8,
+        1.8,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:z7wFXHS1",
+      "start": 1796932800000,
+      "home": "Hearts",
+      "away": "Borac Banja Luka",
+      "rezultati": {
+        "event": "z7wFXHS1",
+        "home": "0rGrwwNc",
+        "away": "pWGUPhrD"
+      },
+      "league": 11,
+      "prices": [
+        1.44,
+        4.5,
+        7.0,
+        null,
+        null,
+        null
+      ],
+      "source": "https://www.bet365.com/hub/en-gb/football/football-competitions/conference-league-betting"
+    },
+    {
+      "id": "rezultati:xxorUruI",
+      "start": 1797008400000,
+      "home": "Corum",
+      "away": "Amedspor",
+      "rezultati": {
+        "event": "xxorUruI",
+        "home": "0vne21BK",
+        "away": "EHdgkFvm"
+      },
+      "league": 12
+    },
+    {
+      "id": "rezultati:nVM7p4Pb",
+      "start": 1797071400000,
+      "home": "Erzurumspor",
+      "away": "Kasimpasa",
+      "rezultati": {
+        "event": "nVM7p4Pb",
+        "home": "xQZ3CpVE",
+        "away": "dOlaIG4l"
+      },
+      "league": 12
+    },
+    {
+      "id": "rezultati:lYuKZnBt",
+      "start": 1797080400000,
+      "home": "Alanyaspor",
+      "away": "Samsunspor",
+      "rezultati": {
+        "event": "lYuKZnBt",
+        "home": "IcN8oPcJ",
+        "away": "pSc6z7bf"
+      },
+      "league": 12
+    },
+    {
+      "id": "rezultati:0x1AFqQO",
+      "start": 1797091200000,
+      "home": "Eyupspor",
+      "away": "Galatasaray",
+      "rezultati": {
+        "event": "0x1AFqQO",
+        "home": "276zKCgt",
+        "away": "riaqqurF"
+      },
+      "league": 12
+    },
+    {
+      "id": "rezultati:v5JanQfn",
+      "start": 1797157800000,
+      "home": "Kocaelispor",
+      "away": "Genclerbirligi",
+      "rezultati": {
+        "event": "v5JanQfn",
+        "home": "hfvQIzKf",
+        "away": "GOPqBIRK"
+      },
+      "league": 12
+    },
+    {
+      "id": "rezultati:MovSXQug",
+      "start": 1797166800000,
+      "home": "Rizespor",
+      "away": "Basaksehir",
+      "rezultati": {
+        "event": "MovSXQug",
+        "home": "EFRnJdkr",
+        "away": "YqP5NmC1"
+      },
+      "league": 12
+    },
+    {
+      "id": "rezultati:UBszW4A5",
+      "start": 1797166800000,
+      "home": "Goztepe",
+      "away": "Konyaspor",
+      "rezultati": {
+        "event": "UBszW4A5",
+        "home": "0MJlDkrA",
+        "away": "YazuCbCE"
+      },
+      "league": 12
+    },
+    {
+      "id": "rezultati:AkqjSM9U",
+      "start": 1797177600000,
+      "home": "Fenerbahce",
+      "away": "Trabzonspor",
+      "rezultati": {
+        "event": "AkqjSM9U",
+        "home": "MsbmracL",
+        "away": "MmsYDc03"
+      },
+      "league": 12
+    },
+    {
+      "id": "rezultati:hCc2H5eC",
+      "start": 1797267600000,
+      "home": "Gaziantep",
+      "away": "Besiktas",
+      "rezultati": {
+        "event": "hCc2H5eC",
+        "home": "ITkIKZ7q",
+        "away": "IDmErJCR"
+      },
+      "league": 12
+    }
+  ],
   "source": "FairXG",
-  "generated_at": "2026-12-08T13:40:33.619882+00:00"
+  "generated_at": "2026-12-08T14:17:36.598554+00:00"
 }
