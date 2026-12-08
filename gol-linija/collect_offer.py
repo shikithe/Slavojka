@@ -12,9 +12,9 @@ from zoneinfo import ZoneInfo
 
 ZONE = ZoneInfo('Europe/Sarajevo')
 SOURCE = 'https://fairxg.com'
-LEAGUES = ('E0', 'SP1', 'D1', 'I1', 'F1', 'N1', 'B1', 'SC0', 'POL', 'CL', 'EL', 'ECL')
+LEAGUES = ('E0', 'SP1', 'D1', 'I1', 'F1', 'N1', 'B1', 'SC0', 'POL', 'CL', 'EL', 'ECL', 'T1')
 ESPN = ('eng.1', 'esp.1', 'ger.1', 'ita.1', 'fra.1', 'ned.1', 'bel.1', 'sco.1', None,
-        'uefa.champions', 'uefa.europa', 'uefa.europa.conf')
+        'uefa.champions', 'uefa.europa', 'uefa.europa.conf', 'tur.1')
 ALIASES = {'roma':'as roma', 'standard':'standard liege', 'celta':'celta vigo',
            'st gilloise':'union st gilloise', 'gent':'kaa gent',
            'dortmund':'borussia dortmund', 'leverkusen':'bayer leverkusen',
@@ -29,7 +29,8 @@ ALIASES = {'roma':'as roma', 'standard':'standard liege', 'celta':'celta vigo',
 RESULTS_LEAGUES = ('engleska/premier-league','spanjolska/laliga','njemacka/bundesliga',
                    'italija/serie-a','francuska/ligue-1','nizozemska/eredivisie',
                    'belgija/jupiler-pro-league','skotska/premiership','poljska/ekstraklasa',
-                   'europa/liga-prvaka','europa/europska-liga','europa/konferencijska-liga')
+                   'europa/liga-prvaka','europa/europska-liga','europa/konferencijska-liga',
+                   'turska/super-lig')
 RESULTS_ALIASES = {'korona kielce':'korona','bayern munich':'bayern','ath madrid':'atletico madrid',
                    'man united':'manchester utd','manchester united':'manchester utd',
                    'nott m forest':'nottingham forest','ath bilbao':'athletic bilbao',
@@ -115,6 +116,26 @@ def list_matches(html, start, end):
                    prices=prices, probabilities=pct, source=SOURCE + path[1])
 
 
+def collect_fixtures(start, end):
+    fixtures = list(list_matches(fetch(SOURCE + '/sport/football'), start, end))
+    present = {match['league'] for match in fixtures}
+    for code in ('CL', 'EL', 'ECL', 'T1'):
+        index = LEAGUES.index(code)
+        if index in present:
+            continue
+        url = f'{SOURCE}/sport/football?competition={code}'
+        try:
+            html = fetch(url)
+            if 'No upcoming matches in the data right now' in html:
+                print(f'FairXG {code}: no upcoming matches listed')
+                continue
+            extra = [match for match in list_matches(html, start, end) if match['league'] == index]
+            fixtures.extend(extra)
+        except (OSError, ValueError) as error:
+            print(f'FairXG {code}: {error}')
+    return fixtures
+
+
 def add_markets(match, html):
     kickoff = re.search(r'class="mh-when" data-kickoff-long="([^"]+)', html)
     if not kickoff or milliseconds(datetime.fromisoformat(kickoff[1])) != match['start']:
@@ -170,7 +191,7 @@ def main():
     args = parser.parse_args()
     now = datetime.now(ZONE)
     start, end = offer_window(now, args.next_window)
-    fixtures = list(list_matches(fetch(SOURCE+'/sport/football'), start, end))
+    fixtures = collect_fixtures(start, end)
     if len({match['id'] for match in fixtures}) != len(fixtures):
         raise ValueError('Duplicate fixtures in FairXG listing')
     for match in fixtures:
