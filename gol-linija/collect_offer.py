@@ -1,4 +1,4 @@
-"""Create a Gol Linija offer from public FairXG football pages."""
+"""Collect the Gol Linija betting offer and the schedule for the new leagues."""
 import argparse
 from datetime import datetime, time, timedelta, timezone
 from html import unescape
@@ -13,6 +13,10 @@ from zoneinfo import ZoneInfo
 ZONE = ZoneInfo('Europe/Sarajevo')
 SOURCE = 'https://fairxg.com'
 LEAGUES = ('E0', 'SP1', 'D1', 'I1', 'F1', 'N1', 'B1', 'SC0', 'POL', 'CL', 'EL', 'ECL', 'T1')
+SCHEDULE_COMPETITIONS = ('CL', 'EL', 'ECL', 'T1')
+SCHEDULE_LEAGUES = tuple(LEAGUES.index(code) for code in SCHEDULE_COMPETITIONS)
+BET365_HUB = 'https://www.bet365.com/hub/en-gb/football/football-competitions/'
+BET365_PAGES = {'CL':'champions-league', 'EL':'europa-league', 'ECL':'conference-league-betting'}
 ESPN = ('eng.1', 'esp.1', 'ger.1', 'ita.1', 'fra.1', 'ned.1', 'bel.1', 'sco.1', None,
         'uefa.champions', 'uefa.europa', 'uefa.europa.conf', 'tur.1')
 ALIASES = {'roma':'as roma', 'standard':'standard liege', 'celta':'celta vigo',
@@ -43,6 +47,24 @@ RESULTS_ALIASES = {'korona kielce':'korona','bayern munich':'bayern','ath madrid
                    'hamburg':'hsv','vallecano':'rayo vallecano','ein frankfurt':'eintracht frankfurt',
                    'psv eindhoven':'psv','for sittard':'fortuna sittard','go ahead eagles':'g a eagles',
                    'schalke 04':'schalke','milan':'ac milan'}
+BET365_NAMES = {
+    'sabah':'sabah fc', 'viking fk':'viking', 'slavia prague':'slavia prag',
+    'man utd':'manchester utd', 'aek athens':'aek', 'real betis':'betis',
+    'shakhtar donetsk':'shakhtar', 'fc porto':'porto', 'inter milan':'inter',
+    'vfb stuttgart':'stuttgart', 'lask linz':'lask', 'az':'az alkmaar',
+    'sk sturm graz':'sturm graz', 'dinamo zagreb':'dinamo', 'tsg hoffenheim':'hoffenheim',
+    'nk celje':'celje', 'olympiacos':'olympiakos', 'jagiellonia bialystok':'jagiellonia',
+    'omonia nicosia':'omonia', 'hapoel beer sheva':'h beer sheva', 'nec':'nec nijmegen',
+    'union saint gilloise':'royale union sg', 'fc salzburg':'salzburg',
+    'sparta prague':'sparta prag', 'lech poznan':'lech', 'ferencvarosi tc':'ferencvaros',
+    'levski sofia':'levski', 'cs u craiova':'univ craiova', 'sc freiburg':'freiburg',
+    'inter club d escaldes':'inter escaldes',
+    'lincoln red imps fc':'lincoln', 'sk brann':'brann', 'fk jablonec':'jablonec',
+    'fc iberia 1999':'iberia 1999', 'kups kuopio':'kups', 'sint truidense':'st truiden',
+    'hajduk split':'hajduk', 'fc nordsjaelland':'nordsjaelland', 'agf aarhus':'aarhus',
+    'fc thun':'thun', 'mjallby aif':'mjallby', 'pafos fc':'pafos',
+    'kf egnatia':'egnatia', 'fk kauno zalgiris':'kauno zalgiris',
+}
 
 
 def results_name(name):
@@ -51,8 +73,25 @@ def results_name(name):
     return RESULTS_ALIASES.get(name,name)
 
 
-def link_rezultati(fixtures):
-    for index in sorted({match['league'] for match in fixtures}):
+def results_fixtures(html):
+    for record in re.finditer(r'AA÷([a-zA-Z0-9]{8})¬([^~]{1,2500})',html):
+        fields = dict(re.findall(r'(?:^|¬)([A-Z]+)÷([^¬]+)',record[2]))
+        if not all(key in fields for key in ('AD','AE','AF','PX','PY')):
+            continue
+        if not re.fullmatch(r'\d{10}',fields['AD']) or not all(re.fullmatch(r'[a-zA-Z0-9]{8}',fields[k]) for k in ('PX','PY')):
+            continue
+        yield dict(id=f'rezultati:{record[1]}', start=int(fields['AD'])*1000,
+                   home=unescape(fields['AE']), away=unescape(fields['AF']),
+                   rezultati=dict(event=record[1], home=fields['PX'], away=fields['PY']))
+
+
+def fixture_key(match):
+    return match['start'], results_name(match['home']), results_name(match['away'])
+
+
+def link_rezultati(fixtures, start, schedule_end):
+    schedule = []
+    for index in sorted({match['league'] for match in fixtures}.union(SCHEDULE_LEAGUES)):
         league = RESULTS_LEAGUES[index]
         try:
             html = fetch(f'https://www.rezultati.com/nogomet/{league}/raspored/')
@@ -60,20 +99,68 @@ def link_rezultati(fixtures):
             print(f'Rezultati.com {league}: {error}')
             continue
         records = {}
-        for record in re.finditer(r'AA÷([a-zA-Z0-9]{8})¬([^~]{1,2500})',html):
-            fields = dict(re.findall(r'(?:^|¬)([A-Z]+)÷([^¬]+)',record[2]))
-            if not all(key in fields for key in ('AD','AE','AF','PX','PY')):
-                continue
-            if not re.fullmatch(r'\d{10}',fields['AD']) or not all(re.fullmatch(r'[a-zA-Z0-9]{8}',fields[k]) for k in ('PX','PY')):
-                continue
-            key = int(fields['AD'])*1000,results_name(fields['AE']),results_name(fields['AF'])
-            records.setdefault(key,{})[record[1]]=dict(event=record[1],home=fields['PX'],away=fields['PY'])
+        for record in results_fixtures(html):
+            records.setdefault(fixture_key(record), {})[record['id']] = record
+        listed = set()
         for match in fixtures:
             if match['league'] != index:
                 continue
-            candidates=records.get((match['start'],results_name(match['home']),results_name(match['away'])),{})
-            if len(candidates)==1:
-                match['rezultati']=next(iter(candidates.values()))
+            key = fixture_key(match)
+            listed.add(key)
+            candidates = records.get(key, {})
+            if len(candidates) == 1:
+                match['rezultati'] = next(iter(candidates.values()))['rezultati']
+        if index in SCHEDULE_LEAGUES:
+            for key, candidates in records.items():
+                if key in listed or not start <= key[0] < schedule_end or len(candidates) != 1:
+                    continue
+                record = next(iter(candidates.values()))
+                schedule.append(dict(record, league=index))
+    return schedule
+
+
+def bet365_fixtures(html):
+    for card in re.findall(r'<li class="fxt-Slide fs-FixtureContainer"([^>]*>.*?)</li>', html, re.S):
+        event = re.search(r'\bdata-fixture-id="(\d+)"', card)
+        kickoff = re.search(r'class="fxt-StartTime" data-utc="([^"]+)"', card)
+        teams = re.findall(r'<span class="fxt-teamNameWithKit">([^<]+)</span>', card)
+        if not event or not kickoff or len(teams) != 2:
+            continue
+        prices = {}
+        for button in re.findall(r'<button\b[^>]*\bclass="fxt-Odd"[^>]*>.*?</button>', card, re.S):
+            if f'data-item-id="{event[1]}"' not in button or 'data-item-category3="Full Time Result"' not in button:
+                continue
+            market = re.search(r'<span>([1X2])</span>', button)
+            price = re.search(r'data-item-odds="(\d+(?:\.\d{1,4})?)"', button)
+            if market and price and float(price[1]) > 1:
+                prices[market[1]] = float(price[1])
+        if prices.keys() != {'1','X','2'}:
+            continue
+        start = datetime.fromisoformat(kickoff[1])
+        names = [results_name(team.strip()) for team in teams]
+        yield (milliseconds(start), *(BET365_NAMES.get(name, name) for name in names)), [
+            prices[label] for label in ('1','X','2')
+        ]
+
+
+def link_bet365(schedule, end):
+    for code, slug in BET365_PAGES.items():
+        index = LEAGUES.index(code)
+        fixtures = [match for match in schedule if match['league'] == index and match['start'] < end]
+        if not fixtures:
+            continue
+        url = BET365_HUB + slug
+        odds = {}
+        try:
+            for key, prices in bet365_fixtures(fetch(url)):
+                odds.setdefault(key, []).append(prices)
+        except (OSError, ValueError) as error:
+            print(f'bet365 {code}: {error}')
+            continue
+        for match in fixtures:
+            candidates = odds.get(fixture_key(match), [])
+            if len(candidates) == 1:
+                match.update(prices=[*candidates[0], None, None, None], source=url)
 
 
 def offer_window(now, next_window=False):
@@ -119,7 +206,7 @@ def list_matches(html, start, end):
 def collect_fixtures(start, end):
     fixtures = list(list_matches(fetch(SOURCE + '/sport/football'), start, end))
     present = {match['league'] for match in fixtures}
-    for code in ('CL', 'EL', 'ECL', 'T1'):
+    for code in SCHEDULE_COMPETITIONS:
         index = LEAGUES.index(code)
         if index in present:
             continue
@@ -197,16 +284,21 @@ def main():
     for match in fixtures:
         add_markets(match, fetch(match['source']))
         clock.sleep(0.5)
-    link_rezultati(fixtures)
+    schedule_end = end if args.next_window else offer_window(now, True)[1]
+    schedule = link_rezultati(fixtures, milliseconds(start), milliseconds(schedule_end))
+    link_bet365(schedule, milliseconds(end))
     link_scores(fixtures)
     fixtures.sort(key=lambda fixture:(fixture['start'],fixture['league'],fixture['id']))
+    schedule.sort(key=lambda fixture:(fixture['start'],fixture['league'],fixture['id']))
     snapshot = dict(start=milliseconds(start), end=milliseconds(end), matches=fixtures,
+                    schedule=schedule,
                     source='FairXG', generated_at=datetime.now(timezone.utc).isoformat())
     args.output.parent.mkdir(parents=True,exist_ok=True)
     temp = args.output.with_suffix('.tmp')
     temp.write_text(json.dumps(snapshot,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     temp.replace(args.output)
     print(f'{start.isoformat()} → {end.isoformat()}: {len(fixtures)} matches; {sum("rezultati" in m for m in fixtures)} Rezultati.com, {sum("scoreboard" in m for m in fixtures)} ESPN')
+    print(f'New league schedule: {len(schedule)} fixtures, {sum("prices" in match for match in schedule)} with bet365 odds')
 
 
 if __name__ == '__main__':
