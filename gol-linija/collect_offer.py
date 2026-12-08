@@ -103,7 +103,7 @@ def fixture_key(match):
     return match['start'], results_name(match['home']), results_name(match['away'])
 
 
-def link_rezultati(fixtures, start, schedule_end):
+def link_rezultati(fixtures, start, end):
     schedule = []
     for index in sorted({match['league'] for match in fixtures}.union(SCHEDULE_LEAGUES)):
         league = RESULTS_LEAGUES[index]
@@ -126,7 +126,7 @@ def link_rezultati(fixtures, start, schedule_end):
                 match['rezultati'] = next(iter(candidates.values()))['rezultati']
         if index in SCHEDULE_LEAGUES:
             for key, candidates in records.items():
-                if key in listed or not start <= key[0] < schedule_end or len(candidates) != 1:
+                if key in listed or not start <= key[0] < end or len(candidates) != 1:
                     continue
                 record = next(iter(candidates.values()))
                 schedule.append(dict(record, league=index))
@@ -341,8 +341,7 @@ def main():
     for match in fixtures:
         add_markets(match, fetch(match['source']))
         clock.sleep(0.5)
-    schedule_end = end if args.next_window else offer_window(now, True)[1]
-    schedule = link_rezultati(fixtures, milliseconds(start), milliseconds(schedule_end))
+    schedule = link_rezultati(fixtures, milliseconds(start), milliseconds(end))
     link_bet365(schedule, milliseconds(end))
     link_sportbet(schedule, now, end)
     link_scores(fixtures)
