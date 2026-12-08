@@ -45,9 +45,9 @@
       },
       "league": 9,
       "prices": [
-        1.16,
+        1.18,
         7.5,
-        15.0,
+        13.0,
         null,
         null,
         null
@@ -59,7 +59,7 @@
           null,
           null,
           null,
-          1.81,
+          1.72,
           1.25,
           1.05
         ]
@@ -77,9 +77,9 @@
       },
       "league": 9,
       "prices": [
-        2.1,
-        3.9,
-        3.1,
+        2.15,
+        3.8,
+        3.0,
         null,
         null,
         null
@@ -91,9 +91,9 @@
           null,
           null,
           null,
-          1.3,
-          1.29,
-          1.06
+          1.34,
+          1.35,
+          1.08
         ]
       }
     },
@@ -156,7 +156,7 @@
           null,
           null,
           1.3,
-          1.31,
+          1.29,
           1.07
         ]
       }
@@ -205,9 +205,9 @@
       },
       "league": 9,
       "prices": [
-        2.45,
+        2.5,
         3.4,
-        2.8,
+        2.75,
         null,
         null,
         null
@@ -219,8 +219,8 @@
           null,
           null,
           null,
-          1.51,
-          1.63,
+          1.52,
+          1.64,
           1.19
         ]
       }
@@ -237,9 +237,9 @@
       },
       "league": 9,
       "prices": [
-        1.8,
+        1.85,
         4.33,
-        3.75,
+        3.5,
         null,
         null,
         null
@@ -269,9 +269,9 @@
       },
       "league": 9,
       "prices": [
-        2.05,
-        4.1,
-        3.1,
+        2.0,
+        4.2,
+        3.2,
         null,
         null,
         null
@@ -347,9 +347,9 @@
           null,
           null,
           null,
-          1.65,
-          1.61,
-          1.18
+          1.66,
+          1.62,
+          1.19
         ]
       }
     },
@@ -365,9 +365,9 @@
       },
       "league": 9,
       "prices": [
-        2.55,
-        3.75,
         2.5,
+        3.75,
+        2.55,
         null,
         null,
         null
@@ -397,9 +397,9 @@
       },
       "league": 9,
       "prices": [
-        2.2,
+        2.15,
         4.0,
-        2.87,
+        3.0,
         null,
         null,
         null
@@ -462,7 +462,7 @@
       "league": 9,
       "prices": [
         1.9,
-        4.0,
+        3.9,
         3.7,
         null,
         null,
@@ -539,9 +539,9 @@
           null,
           null,
           null,
-          1.35,
           1.37,
-          1.09
+          1.39,
+          1.1
         ]
       }
     },
@@ -557,9 +557,9 @@
       },
       "league": 9,
       "prices": [
-        3.4,
+        3.5,
         3.9,
-        2.0,
+        1.95,
         null,
         null,
         null
@@ -717,9 +717,9 @@
       },
       "league": 10,
       "prices": [
-        2.25,
-        3.6,
-        3.0,
+        2.2,
+        3.7,
+        3.1,
         null,
         null,
         null
@@ -1327,7 +1327,7 @@
       "prices": [
         2.2,
         3.4,
-        3.25,
+        3.2,
         null,
         null,
         null
@@ -1453,9 +1453,9 @@
       },
       "league": 10,
       "prices": [
-        1.2,
-        7.0,
-        13.0,
+        1.16,
+        7.5,
+        15.0,
         null,
         null,
         null
@@ -1760,116 +1760,8 @@
           1.12
         ]
       }
-    },
-    {
-      "id": "rezultati:xxorUruI",
-      "start": 1797008400000,
-      "home": "Corum",
-      "away": "Amedspor",
-      "rezultati": {
-        "event": "xxorUruI",
-        "home": "0vne21BK",
-        "away": "EHdgkFvm"
-      },
-      "league": 12
-    },
-    {
-      "id": "rezultati:nVM7p4Pb",
-      "start": 1797071400000,
-      "home": "Erzurumspor",
-      "away": "Kasimpasa",
-      "rezultati": {
-        "event": "nVM7p4Pb",
-        "home": "xQZ3CpVE",
-        "away": "dOlaIG4l"
-      },
-      "league": 12
-    },
-    {
-      "id": "rezultati:lYuKZnBt",
-      "start": 1797080400000,
-      "home": "Alanyaspor",
-      "away": "Samsunspor",
-      "rezultati": {
-        "event": "lYuKZnBt",
-        "home": "IcN8oPcJ",
-        "away": "pSc6z7bf"
-      },
-      "league": 12
-    },
-    {
-      "id": "rezultati:0x1AFqQO",
-      "start": 1797091200000,
-      "home": "Eyupspor",
-      "away": "Galatasaray",
-      "rezultati": {
-        "event": "0x1AFqQO",
-        "home": "276zKCgt",
-        "away": "riaqqurF"
-      },
-      "league": 12
-    },
-    {
-      "id": "rezultati:v5JanQfn",
-      "start": 1797157800000,
-      "home": "Kocaelispor",
-      "away": "Genclerbirligi",
-      "rezultati": {
-        "event": "v5JanQfn",
-        "home": "hfvQIzKf",
-        "away": "GOPqBIRK"
-      },
-      "league": 12
-    },
-    {
-      "id": "rezultati:MovSXQug",
-      "start": 1797166800000,
-      "home": "Rizespor",
-      "away": "Basaksehir",
-      "rezultati": {
-        "event": "MovSXQug",
-        "home": "EFRnJdkr",
-        "away": "YqP5NmC1"
-      },
-      "league": 12
-    },
-    {
-      "id": "rezultati:UBszW4A5",
-      "start": 1797166800000,
-      "home": "Goztepe",
-      "away": "Konyaspor",
-      "rezultati": {
-        "event": "UBszW4A5",
-        "home": "0MJlDkrA",
-        "away": "YazuCbCE"
-      },
-      "league": 12
-    },
-    {
-      "id": "rezultati:AkqjSM9U",
-      "start": 1797177600000,
-      "home": "Fenerbahce",
-      "away": "Trabzonspor",
-      "rezultati": {
-        "event": "AkqjSM9U",
-        "home": "MsbmracL",
-        "away": "MmsYDc03"
-      },
-      "league": 12
-    },
-    {
-      "id": "rezultati:hCc2H5eC",
-      "start": 1797267600000,
-      "home": "Gaziantep",
-      "away": "Besiktas",
-      "rezultati": {
-        "event": "hCc2H5eC",
-        "home": "ITkIKZ7q",
-        "away": "IDmErJCR"
-      },
-      "league": 12
     }
   ],
   "source": "FairXG",
-  "generated_at": "2026-12-08T15:01:36.393655+00:00"
+  "generated_at": "2026-12-08T16:51:56.441858+00:00"
 }
