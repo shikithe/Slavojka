@@ -1,16 +1,6 @@
 {
-  "date": "2026-12-07",
-  "feedback": "HISTORY_READY",
-  "espn_generated_at_utc": "2026-12-07T08:59:06.205245+00:00",
-  "history_generated_at_utc": "2026-12-07T08:59:39.094169+00:00",
-  "fixture_ids": [
-    "espn:football:tur.1:401888235",
-    "espn:football:ita.1:401875011",
-    "espn:football:ita.1:401875107",
-    "espn:football:esp.1:401882778",
-    "espn:football:sco.1:401878317",
-    "espn:football:por.1:401885384"
-  ],
-  "count": 6,
-  "checked_at_utc": "2026-12-07T21:42:58.983305+00:00"
+  "date": "2026-12-08",
+  "feedback": "WAIT_ODDS_READY",
+  "fixture_ids": [],
+  "count": 0
 }

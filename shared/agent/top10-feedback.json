@@ -1,38 +1,8 @@
 {
-  "date": "2026-12-07",
-  "model": "FairXG",
-  "source_fingerprint": "f0edc78f7bf3e79b7f51a90014d9b4571c0cfb271b31f01034e1fe7a9ebbbcfe",
-  "generated_at_utc": "2026-12-07T21:43:09.311917+00:00",
-  "coverage": {
-    "espn_total": 6,
-    "matched": 6,
-    "unmatched": 0,
-    "competition_errors": {},
-    "full": true
-  },
-  "identity_checks": {
-    "status": "SECOND_PASS_COMPLETE",
-    "first_pass_checked": 6,
-    "first_pass_matched": 0,
-    "second_pass_attempted": 6,
-    "second_pass_matched": 0,
-    "unmatched_after_second_pass": 0,
-    "third_pass_attempted": 6,
-    "third_pass_matched": 6,
-    "unmatched_after_third_pass": 0,
-    "registry_attempted": 0,
-    "registry_matched": 0,
-    "unmatched_after_registry": 0,
-    "checked_unique_source_urls": true,
-    "verification_basis": "league + UTC/local date + ordered teams + explicit or validated provider aliases",
-    "validation_complete": true
-  },
-  "feedback": "TOP10_UNAVAILABLE",
-  "status": "unavailable",
+  "date": "2026-12-08",
+  "feedback": "WAIT_SCOUT_6OF6",
+  "status": "waiting",
   "count": 0,
   "fixture_ids": [],
-  "candidates": [],
-  "scout_report": "shared/agent/scout-six-markets.json",
-  "ai_approval_required": true,
-  "publication_allowed": false
+  "candidates": []
 }

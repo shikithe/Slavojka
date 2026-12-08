@@ -1,7 +1,1 @@
-Br. | Datum/sat | Utakmica | 1 | X | 2 | 3+ | GG | NG
-1 | 2026-12-07T17:00:00Z | Kasimpasa - Goztepe | 2.6 | 3.59 | 2.72 | 1.87 | 1.63 | 2.14
-2 | 2026-12-07T17:30:00Z | Venezia - Sassuolo | 2.26 | 3.55 | 3.44 | 1.88 | 1.63 | 2.17
-3 | 2026-12-07T19:45:00Z | Fiorentina - Cagliari | 1.74 | 4.12 | 5.08 | 1.81 | 1.7 | 2.05
-4 | 2026-12-07T20:00:00Z | Hibernian - Rangers | 5.16 | 4.25 | 1.56 | 1.53 | 1.64 | 2.13
-5 | 2026-12-07T20:00:00Z | Sevilla - Málaga | 1.5 | 4.73 | 7.21 | 1.84 | 1.89 | 1.83
-6 | 2026-12-07T20:15:00Z | Alverca - Moreirense | 1.9 | 3.67 | 4.33 | 2.12 | 1.87 | 1.83
+Dnevna ponuda je prazna — čeka ESPN preuzimanje poslije 09:00 Sarajevo.
