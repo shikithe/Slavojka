@@ -1853,7 +1853,117 @@
         }
       }
     ],
+    "schedule": [
+      {
+        "id": "rezultati:xxorUruI",
+        "start": 1797008400000,
+        "home": "Corum",
+        "away": "Amedspor",
+        "rezultati": {
+          "event": "xxorUruI",
+          "home": "0vne21BK",
+          "away": "EHdgkFvm"
+        },
+        "league": 12
+      },
+      {
+        "id": "rezultati:nVM7p4Pb",
+        "start": 1797071400000,
+        "home": "Erzurumspor",
+        "away": "Kasimpasa",
+        "rezultati": {
+          "event": "nVM7p4Pb",
+          "home": "xQZ3CpVE",
+          "away": "dOlaIG4l"
+        },
+        "league": 12
+      },
+      {
+        "id": "rezultati:lYuKZnBt",
+        "start": 1797080400000,
+        "home": "Alanyaspor",
+        "away": "Samsunspor",
+        "rezultati": {
+          "event": "lYuKZnBt",
+          "home": "IcN8oPcJ",
+          "away": "pSc6z7bf"
+        },
+        "league": 12
+      },
+      {
+        "id": "rezultati:0x1AFqQO",
+        "start": 1797091200000,
+        "home": "Eyupspor",
+        "away": "Galatasaray",
+        "rezultati": {
+          "event": "0x1AFqQO",
+          "home": "276zKCgt",
+          "away": "riaqqurF"
+        },
+        "league": 12
+      },
+      {
+        "id": "rezultati:v5JanQfn",
+        "start": 1797157800000,
+        "home": "Kocaelispor",
+        "away": "Genclerbirligi",
+        "rezultati": {
+          "event": "v5JanQfn",
+          "home": "hfvQIzKf",
+          "away": "GOPqBIRK"
+        },
+        "league": 12
+      },
+      {
+        "id": "rezultati:MovSXQug",
+        "start": 1797166800000,
+        "home": "Rizespor",
+        "away": "Basaksehir",
+        "rezultati": {
+          "event": "MovSXQug",
+          "home": "EFRnJdkr",
+          "away": "YqP5NmC1"
+        },
+        "league": 12
+      },
+      {
+        "id": "rezultati:UBszW4A5",
+        "start": 1797166800000,
+        "home": "Goztepe",
+        "away": "Konyaspor",
+        "rezultati": {
+          "event": "UBszW4A5",
+          "home": "0MJlDkrA",
+          "away": "YazuCbCE"
+        },
+        "league": 12
+      },
+      {
+        "id": "rezultati:AkqjSM9U",
+        "start": 1797177600000,
+        "home": "Fenerbahce",
+        "away": "Trabzonspor",
+        "rezultati": {
+          "event": "AkqjSM9U",
+          "home": "MsbmracL",
+          "away": "MmsYDc03"
+        },
+        "league": 12
+      },
+      {
+        "id": "rezultati:hCc2H5eC",
+        "start": 1797267600000,
+        "home": "Gaziantep",
+        "away": "Besiktas",
+        "rezultati": {
+          "event": "hCc2H5eC",
+          "home": "ITkIKZ7q",
+          "away": "IDmErJCR"
+        },
+        "league": 12
+      }
+    ],
     "source": "FairXG",
-    "generated_at": "2026-12-08T13:43:25.272806+00:00"
+    "generated_at": "2026-12-08T14:19:58.050899+00:00"
   }
 ]
