@@ -24,9 +24,14 @@
         49,
         74
       ],
-      "source": "https://fairxg.com/sport/football/match/vallecano-vs-ath-bilbao"
+      "source": "https://fairxg.com/sport/football/match/vallecano-vs-ath-bilbao",
+      "scoreboard": {
+        "league": "esp.1",
+        "date": "20261209",
+        "event": "401882849"
+      }
     }
   ],
   "source": "FairXG",
-  "generated_at": "2026-12-08T13:23:40.074676+00:00"
+  "generated_at": "2026-12-08T13:27:42.516533+00:00"
 }
