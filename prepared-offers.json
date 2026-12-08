@@ -1864,7 +1864,18 @@
           "home": "0vne21BK",
           "away": "EHdgkFvm"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/arca-corum-fk-amed-sk-19790017",
+          "prices": [
+            2.58,
+            3.45,
+            2.55,
+            1.62,
+            1.75,
+            1.24
+          ]
+        }
       },
       {
         "id": "rezultati:nVM7p4Pb",
@@ -1876,7 +1887,18 @@
           "home": "xQZ3CpVE",
           "away": "dOlaIG4l"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/erzurumspor-fk-kasimpasa-19805388",
+          "prices": [
+            2.48,
+            3.27,
+            2.77,
+            1.8,
+            2.01,
+            1.33
+          ]
+        }
       },
       {
         "id": "rezultati:lYuKZnBt",
@@ -1888,7 +1910,18 @@
           "home": "IcN8oPcJ",
           "away": "pSc6z7bf"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/alanyaspor-samsunspor-19808131",
+          "prices": [
+            2.35,
+            3.37,
+            2.87,
+            1.72,
+            1.89,
+            1.28
+          ]
+        }
       },
       {
         "id": "rezultati:0x1AFqQO",
@@ -1900,7 +1933,18 @@
           "home": "276zKCgt",
           "away": "riaqqurF"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/eyupspor-galatasaray-19810826",
+          "prices": [
+            18.11,
+            7.56,
+            1.11,
+            1.98,
+            1.33,
+            1.08
+          ]
+        }
       },
       {
         "id": "rezultati:v5JanQfn",
@@ -1912,7 +1956,18 @@
           "home": "hfvQIzKf",
           "away": "GOPqBIRK"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/kocaelispor-genclerbirligi-19826577",
+          "prices": [
+            1.76,
+            3.66,
+            4.36,
+            1.84,
+            1.9,
+            1.29
+          ]
+        }
       },
       {
         "id": "rezultati:MovSXQug",
@@ -1924,7 +1979,18 @@
           "home": "EFRnJdkr",
           "away": "YqP5NmC1"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/caykur-rizespor-istanbul-basaksehir-19829064",
+          "prices": [
+            2.18,
+            3.8,
+            2.87,
+            1.43,
+            1.46,
+            1.12
+          ]
+        }
       },
       {
         "id": "rezultati:UBszW4A5",
@@ -1936,7 +2002,18 @@
           "home": "0MJlDkrA",
           "away": "YazuCbCE"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/goztepe-konyaspor-19829062",
+          "prices": [
+            1.92,
+            3.56,
+            3.71,
+            1.73,
+            1.83,
+            1.26
+          ]
+        }
       },
       {
         "id": "rezultati:AkqjSM9U",
@@ -1948,7 +2025,18 @@
           "home": "MsbmracL",
           "away": "MmsYDc03"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/fenerbahce-trabzonspor-19831859",
+          "prices": [
+            1.74,
+            4.15,
+            3.92,
+            1.43,
+            1.4,
+            1.1
+          ]
+        }
       },
       {
         "id": "rezultati:hCc2H5eC",
@@ -1960,10 +2048,21 @@
           "home": "ITkIKZ7q",
           "away": "IDmErJCR"
         },
-        "league": 12
+        "league": 12,
+        "backup": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/gaziantep-fk-besiktas-19853541",
+          "prices": [
+            5.47,
+            4.61,
+            1.48,
+            1.61,
+            1.48,
+            1.14
+          ]
+        }
       }
     ],
     "source": "FairXG",
-    "generated_at": "2026-12-08T14:19:58.050899+00:00"
+    "generated_at": "2026-12-08T15:03:23.515079+00:00"
   }
 ]
