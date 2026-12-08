@@ -1,0 +1,1859 @@
+[
+  {
+    "start": 1796976000000,
+    "end": 1797321600000,
+    "matches": [
+      {
+        "id": "fairxg:2026-12-11T19:30:00+00:00:/sport/football/match/hamburg-vs-schalke-04",
+        "league": 2,
+        "home": "Hamburg",
+        "away": "Schalke 04",
+        "start": 1797017400000,
+        "prices": [
+          2.3,
+          3.84,
+          3.27,
+          1.85,
+          1.84,
+          1.28
+        ],
+        "probabilities": [
+          43,
+          26,
+          31,
+          54,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/hamburg-vs-schalke-04",
+        "rezultati": {
+          "event": "rHtxRGdc",
+          "home": "v9k3aY5F",
+          "away": "0Ija0Ej9"
+        },
+        "scoreboard": {
+          "league": "ger.1",
+          "date": "20261211",
+          "event": "401884704"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-11T19:45:00+00:00:/sport/football/match/udinese-vs-frosinone",
+        "league": 3,
+        "home": "Udinese",
+        "away": "Frosinone",
+        "start": 1797018300000,
+        "prices": [
+          3.0,
+          4.17,
+          2.34,
+          1.56,
+          1.62,
+          1.2
+        ],
+        "probabilities": [
+          33,
+          24,
+          43,
+          64,
+          62,
+          83
+        ],
+        "source": "https://fairxg.com/sport/football/match/udinese-vs-frosinone",
+        "rezultati": {
+          "event": "f1eBYCTF",
+          "home": "rXw8YKDE",
+          "away": "pfo9H1Wp"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261211",
+          "event": "401874775"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-11T19:45:00+00:00:/sport/football/match/auxerre-vs-toulouse",
+        "league": 4,
+        "home": "Auxerre",
+        "away": "Toulouse",
+        "start": 1797018300000,
+        "prices": [
+          3.88,
+          3.94,
+          2.05,
+          1.85,
+          2.04,
+          1.34
+        ],
+        "probabilities": [
+          26,
+          25,
+          49,
+          54,
+          49,
+          75
+        ],
+        "source": "https://fairxg.com/sport/football/match/auxerre-vs-toulouse",
+        "rezultati": {
+          "event": "Uk44Jhpn",
+          "home": "MTLr36WA",
+          "away": "MLmY2yB1"
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20261211",
+          "event": "401876375"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-11T20:00:00+00:00:/sport/football/match/elche-vs-sevilla",
+        "league": 1,
+        "home": "Elche",
+        "away": "Sevilla",
+        "start": 1797019200000,
+        "prices": [
+          3.76,
+          3.68,
+          2.16,
+          1.79,
+          1.95,
+          1.31
+        ],
+        "probabilities": [
+          27,
+          27,
+          46,
+          56,
+          51,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/elche-vs-sevilla",
+        "rezultati": {
+          "event": "db53RZE8",
+          "home": "4jl02tPF",
+          "away": "h8oAv4Ts"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20261211",
+          "event": "401882773"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T13:00:00+00:00:/sport/football/match/levante-vs-alaves",
+        "league": 1,
+        "home": "Levante",
+        "away": "Alaves",
+        "start": 1797080400000,
+        "prices": [
+          2.71,
+          3.61,
+          2.82,
+          1.8,
+          1.97,
+          1.32
+        ],
+        "probabilities": [
+          37,
+          28,
+          35,
+          55,
+          51,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/levante-vs-alaves",
+        "rezultati": {
+          "event": "0ffsKi7r",
+          "home": "G8FL0ShI",
+          "away": "hxt57t2q"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20261212",
+          "event": "401882771"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T14:00:00+00:00:/sport/football/match/cagliari-vs-venezia",
+        "league": 3,
+        "home": "Cagliari",
+        "away": "Venezia",
+        "start": 1797084000000,
+        "prices": [
+          2.7,
+          3.45,
+          2.94,
+          1.84,
+          1.98,
+          1.32
+        ],
+        "probabilities": [
+          37,
+          29,
+          34,
+          54,
+          50,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/cagliari-vs-venezia",
+        "rezultati": {
+          "event": "vVf4I0wI",
+          "home": "SCGVmKHb",
+          "away": "MkPmVv50"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261212",
+          "event": "401874820"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T14:30:00+00:00:/sport/football/match/dortmund-vs-augsburg",
+        "league": 2,
+        "home": "Dortmund",
+        "away": "Augsburg",
+        "start": 1797085800000,
+        "prices": [
+          1.43,
+          6.11,
+          7.3,
+          1.64,
+          1.68,
+          1.22
+        ],
+        "probabilities": [
+          70,
+          16,
+          14,
+          61,
+          60,
+          82
+        ],
+        "source": "https://fairxg.com/sport/football/match/dortmund-vs-augsburg",
+        "rezultati": {
+          "event": "Y3bdEwDi",
+          "home": "nP1i5US1",
+          "away": "fTVNku3I"
+        },
+        "scoreboard": {
+          "league": "ger.1",
+          "date": "20261212",
+          "event": "401884709"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T14:30:00+00:00:/sport/football/match/fc-koln-vs-rb-leipzig",
+        "league": 2,
+        "home": "FC Koln",
+        "away": "RB Leipzig",
+        "start": 1797085800000,
+        "prices": [
+          4.15,
+          4.25,
+          1.91,
+          1.54,
+          1.59,
+          1.19
+        ],
+        "probabilities": [
+          24,
+          24,
+          52,
+          65,
+          63,
+          84
+        ],
+        "source": "https://fairxg.com/sport/football/match/fc-koln-vs-rb-leipzig",
+        "rezultati": {
+          "event": "jsppPfR9",
+          "home": "WG9pOTse",
+          "away": "KbS1suSm"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T14:30:00+00:00:/sport/football/match/paderborn-vs-elversberg",
+        "league": 2,
+        "home": "Paderborn",
+        "away": "Elversberg",
+        "start": 1797085800000,
+        "prices": [
+          2.25,
+          4.16,
+          3.17,
+          1.68,
+          1.77,
+          1.25
+        ],
+        "probabilities": [
+          44,
+          24,
+          32,
+          59,
+          56,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/paderborn-vs-elversberg",
+        "rezultati": {
+          "event": "fwZNHCJq",
+          "home": "G2Op923t",
+          "away": "6in2Eknb"
+        },
+        "scoreboard": {
+          "league": "ger.1",
+          "date": "20261212",
+          "event": "401884701"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T14:30:00+00:00:/sport/football/match/stuttgart-vs-union-berlin",
+        "league": 2,
+        "home": "Stuttgart",
+        "away": "Union Berlin",
+        "start": 1797085800000,
+        "prices": [
+          1.34,
+          6.9,
+          9.34,
+          1.67,
+          1.54,
+          1.18
+        ],
+        "probabilities": [
+          75,
+          14,
+          11,
+          60,
+          65,
+          85
+        ],
+        "source": "https://fairxg.com/sport/football/match/stuttgart-vs-union-berlin",
+        "rezultati": {
+          "event": "tU14CHs4",
+          "home": "nJQmYp1B",
+          "away": "pzHW4oaE"
+        },
+        "scoreboard": {
+          "league": "ger.1",
+          "date": "20261212",
+          "event": "401884708"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T15:00:00+00:00:/sport/football/match/fulham-vs-brentford",
+        "league": 0,
+        "home": "Fulham",
+        "away": "Brentford",
+        "start": 1797087600000,
+        "prices": [
+          2.74,
+          3.63,
+          2.79,
+          1.86,
+          2.06,
+          1.35
+        ],
+        "probabilities": [
+          37,
+          28,
+          36,
+          54,
+          49,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/fulham-vs-brentford",
+        "rezultati": {
+          "event": "0pkBTumC",
+          "home": "69ZiU2Om",
+          "away": "xYe7DwID"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261212",
+          "event": "401879206"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T15:00:00+00:00:/sport/football/match/ipswich-vs-newcastle",
+        "league": 0,
+        "home": "Ipswich",
+        "away": "Newcastle",
+        "start": 1797087600000,
+        "prices": [
+          3.3,
+          3.71,
+          2.34,
+          1.72,
+          1.84,
+          1.27
+        ],
+        "probabilities": [
+          30,
+          27,
+          43,
+          58,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/ipswich-vs-newcastle",
+        "rezultati": {
+          "event": "2DNSoN2t",
+          "home": "thqhB2MB",
+          "away": "p6ahwuwJ"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261212",
+          "event": "401878744"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T15:00:00+00:00:/sport/football/match/liverpool-vs-leeds",
+        "league": 0,
+        "home": "Liverpool",
+        "away": "Leeds",
+        "start": 1797087600000,
+        "prices": [
+          1.69,
+          4.49,
+          5.42,
+          1.86,
+          1.99,
+          1.33
+        ],
+        "probabilities": [
+          59,
+          22,
+          18,
+          54,
+          50,
+          75
+        ],
+        "source": "https://fairxg.com/sport/football/match/liverpool-vs-leeds",
+        "rezultati": {
+          "event": "AwRzp1Xh",
+          "home": "lId4TMwf",
+          "away": "tUxUbLR2"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261212",
+          "event": "401878743"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T15:15:00+00:00:/sport/football/match/villarreal-vs-vallecano",
+        "league": 1,
+        "home": "Villarreal",
+        "away": "Vallecano",
+        "start": 1797088500000,
+        "prices": [
+          1.65,
+          4.72,
+          5.48,
+          1.75,
+          1.78,
+          1.26
+        ],
+        "probabilities": [
+          61,
+          21,
+          18,
+          57,
+          56,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/villarreal-vs-vallecano",
+        "rezultati": {
+          "event": "fenixiTQ",
+          "home": "lUatW5jE",
+          "away": "8bcjFy6O"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20261212",
+          "event": "401882767"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T15:30:00+00:00:/sport/football/match/utrecht-vs-for-sittard",
+        "league": 5,
+        "home": "Utrecht",
+        "away": "For Sittard",
+        "start": 1797089400000,
+        "prices": [
+          1.87,
+          4.32,
+          4.26,
+          1.57,
+          1.62,
+          1.2
+        ],
+        "probabilities": [
+          53,
+          23,
+          23,
+          64,
+          62,
+          83
+        ],
+        "source": "https://fairxg.com/sport/football/match/utrecht-vs-for-sittard",
+        "rezultati": {
+          "event": "r1h4ppek",
+          "home": "p6QXMgOj",
+          "away": "YH8HX5iP"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T16:15:00+00:00:/sport/football/match/paris-sg-vs-paris-fc",
+        "league": 4,
+        "home": "Paris SG",
+        "away": "Paris FC",
+        "start": 1797092100000,
+        "prices": [
+          1.51,
+          5.41,
+          6.58,
+          1.78,
+          1.76,
+          1.25
+        ],
+        "probabilities": [
+          66,
+          18,
+          15,
+          56,
+          57,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/paris-sg-vs-paris-fc",
+        "rezultati": {
+          "event": "nTkhU9b4",
+          "home": "CjhkPw0k",
+          "away": "0OEHEprs"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T17:00:00+00:00:/sport/football/match/lecce-vs-sassuolo",
+        "league": 3,
+        "home": "Lecce",
+        "away": "Sassuolo",
+        "start": 1797094800000,
+        "prices": [
+          2.84,
+          3.75,
+          2.63,
+          1.81,
+          1.86,
+          1.28
+        ],
+        "probabilities": [
+          35,
+          27,
+          38,
+          55,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/lecce-vs-sassuolo",
+        "rezultati": {
+          "event": "nH19Eixp",
+          "home": "G8lYsMgU",
+          "away": "QDdvI0zl"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261212",
+          "event": "401874982"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T17:30:00+00:00:/sport/football/match/man-city-vs-chelsea",
+        "league": 0,
+        "home": "Man City",
+        "away": "Chelsea",
+        "start": 1797096600000,
+        "prices": [
+          1.51,
+          5.46,
+          6.53,
+          1.7,
+          1.65,
+          1.21
+        ],
+        "probabilities": [
+          66,
+          18,
+          15,
+          59,
+          60,
+          82
+        ],
+        "source": "https://fairxg.com/sport/football/match/man-city-vs-chelsea",
+        "rezultati": {
+          "event": "riPrru25",
+          "home": "Wtn9Stg0",
+          "away": "4fGZN2oK"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261212",
+          "event": "401878742"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T17:30:00+00:00:/sport/football/match/malaga-vs-barcelona",
+        "league": 1,
+        "home": "Malaga",
+        "away": "Barcelona",
+        "start": 1797096600000,
+        "prices": [
+          19.31,
+          11.57,
+          1.16,
+          1.81,
+          1.25,
+          1.08
+        ],
+        "probabilities": [
+          5,
+          9,
+          86,
+          55,
+          80,
+          93
+        ],
+        "source": "https://fairxg.com/sport/football/match/malaga-vs-barcelona",
+        "rezultati": {
+          "event": "nBhkIVye",
+          "home": "25tIqYiJ",
+          "away": "SKbpVP5K"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20261212",
+          "event": "401882770"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T17:30:00+00:00:/sport/football/match/m-gladbach-vs-ein-frankfurt",
+        "league": 2,
+        "home": "M'gladbach",
+        "away": "Ein Frankfurt",
+        "start": 1797096600000,
+        "prices": [
+          2.87,
+          4.19,
+          2.42,
+          1.49,
+          1.51,
+          1.16
+        ],
+        "probabilities": [
+          35,
+          24,
+          41,
+          67,
+          66,
+          86
+        ],
+        "source": "https://fairxg.com/sport/football/match/m-gladbach-vs-ein-frankfurt",
+        "rezultati": {
+          "event": "jNgj3D4j",
+          "home": "88HSzjDr",
+          "away": "8vndvXTk"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T17:45:00+00:00:/sport/football/match/heerenveen-vs-go-ahead-eagles",
+        "league": 5,
+        "home": "Heerenveen",
+        "away": "Go Ahead Eagles",
+        "start": 1797097500000,
+        "prices": [
+          1.77,
+          4.63,
+          4.55,
+          1.57,
+          1.48,
+          1.15
+        ],
+        "probabilities": [
+          56,
+          22,
+          22,
+          64,
+          68,
+          87
+        ],
+        "source": "https://fairxg.com/sport/football/match/heerenveen-vs-go-ahead-eagles",
+        "rezultati": {
+          "event": "jon645nL",
+          "home": "EDjXSyWG",
+          "away": "hG8POBb8"
+        },
+        "scoreboard": {
+          "league": "ned.1",
+          "date": "20261212",
+          "event": "401875513"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T19:45:00+00:00:/sport/football/match/como-vs-bologna",
+        "league": 3,
+        "home": "Como",
+        "away": "Bologna",
+        "start": 1797104700000,
+        "prices": [
+          1.54,
+          4.84,
+          6.91,
+          2.04,
+          2.11,
+          1.36
+        ],
+        "probabilities": [
+          65,
+          21,
+          14,
+          49,
+          47,
+          73
+        ],
+        "source": "https://fairxg.com/sport/football/match/como-vs-bologna",
+        "rezultati": {
+          "event": "nebCGv8U",
+          "home": "ttyLthOA",
+          "away": "0M9xNN8N"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261212",
+          "event": "401874821"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T19:45:00+00:00:/sport/football/match/angers-vs-strasbourg",
+        "league": 4,
+        "home": "Angers",
+        "away": "Strasbourg",
+        "start": 1797104700000,
+        "prices": [
+          4.43,
+          4.15,
+          1.88,
+          1.76,
+          1.77,
+          1.25
+        ],
+        "probabilities": [
+          23,
+          24,
+          53,
+          57,
+          56,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/angers-vs-strasbourg",
+        "rezultati": {
+          "event": "EPEeakaU",
+          "home": "SAlF91iL",
+          "away": "nP6UzIU1"
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20261212",
+          "event": "401876376"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T19:45:00+00:00:/sport/football/match/brest-vs-troyes",
+        "league": 4,
+        "home": "Brest",
+        "away": "Troyes",
+        "start": 1797104700000,
+        "prices": [
+          1.86,
+          4.07,
+          4.6,
+          1.87,
+          1.87,
+          1.29
+        ],
+        "probabilities": [
+          54,
+          25,
+          22,
+          54,
+          53,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/brest-vs-troyes",
+        "rezultati": {
+          "event": "xG7CHWEb",
+          "home": "Cr4VGaUl",
+          "away": "fsfAHubD"
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20261212",
+          "event": "401876374"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T19:45:00+00:00:/sport/football/match/le-havre-vs-le-mans",
+        "league": 4,
+        "home": "Le Havre",
+        "away": "Le Mans",
+        "start": 1797104700000,
+        "prices": [
+          2.78,
+          3.74,
+          2.68,
+          1.85,
+          2.04,
+          1.34
+        ],
+        "probabilities": [
+          36,
+          27,
+          37,
+          54,
+          49,
+          75
+        ],
+        "source": "https://fairxg.com/sport/football/match/le-havre-vs-le-mans",
+        "rezultati": {
+          "event": "AT5KFAqB",
+          "home": "CIEe04GT",
+          "away": "ER0NeOOp"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T19:45:00+00:00:/sport/football/match/nice-vs-lens",
+        "league": 4,
+        "home": "Nice",
+        "away": "Lens",
+        "start": 1797104700000,
+        "prices": [
+          2.47,
+          3.94,
+          2.93,
+          1.68,
+          1.8,
+          1.26
+        ],
+        "probabilities": [
+          41,
+          25,
+          34,
+          59,
+          56,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/nice-vs-lens",
+        "rezultati": {
+          "event": "v3npWVTi",
+          "home": "YagoQJpq",
+          "away": "IBmris38"
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20261212",
+          "event": "401876371"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T20:00:00+00:00:/sport/football/match/betis-vs-santander",
+        "league": 1,
+        "home": "Betis",
+        "away": "Santander",
+        "start": 1797105600000,
+        "prices": [
+          1.54,
+          5.33,
+          6.16,
+          1.58,
+          1.43,
+          1.14
+        ],
+        "probabilities": [
+          65,
+          19,
+          16,
+          63,
+          70,
+          88
+        ],
+        "source": "https://fairxg.com/sport/football/match/betis-vs-santander",
+        "rezultati": {
+          "event": "fBSBLqRk",
+          "home": "vJbTeCGP",
+          "away": "nVpEwOrl"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-12T20:00:00+00:00:/sport/football/match/zwolle-vs-excelsior",
+        "league": 5,
+        "home": "Zwolle",
+        "away": "Excelsior",
+        "start": 1797105600000,
+        "prices": [
+          2.56,
+          3.96,
+          2.8,
+          1.69,
+          1.78,
+          1.26
+        ],
+        "probabilities": [
+          39,
+          25,
+          36,
+          59,
+          56,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/zwolle-vs-excelsior",
+        "rezultati": {
+          "event": "jReCrOP1",
+          "home": "r1L5w2EB",
+          "away": "nNlLsRUr"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T11:15:00+00:00:/sport/football/match/psv-eindhoven-vs-telstar",
+        "league": 5,
+        "home": "PSV Eindhoven",
+        "away": "Telstar",
+        "start": 1797160500000,
+        "prices": [
+          1.14,
+          12.45,
+          24.75,
+          1.62,
+          1.27,
+          1.08
+        ],
+        "probabilities": [
+          88,
+          8,
+          4,
+          62,
+          79,
+          92
+        ],
+        "source": "https://fairxg.com/sport/football/match/psv-eindhoven-vs-telstar",
+        "rezultati": {
+          "event": "IXmb6RH8",
+          "home": "M9UEHJWi",
+          "away": "Aw0qTPat"
+        },
+        "scoreboard": {
+          "league": "ned.1",
+          "date": "20261213",
+          "event": "401875514"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T11:30:00+00:00:/sport/football/match/lazio-vs-roma",
+        "league": 3,
+        "home": "Lazio",
+        "away": "Roma",
+        "start": 1797161400000,
+        "prices": [
+          3.77,
+          3.92,
+          2.08,
+          1.72,
+          1.83,
+          1.27
+        ],
+        "probabilities": [
+          27,
+          26,
+          48,
+          58,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/lazio-vs-roma",
+        "rezultati": {
+          "event": "GUvxXahB",
+          "home": "URcSl02h",
+          "away": "zVqqL0ma"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261213",
+          "event": "401875007"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T13:00:00+00:00:/sport/football/match/ath-madrid-vs-valencia",
+        "league": 1,
+        "home": "Ath Madrid",
+        "away": "Valencia",
+        "start": 1797166800000,
+        "prices": [
+          1.32,
+          6.35,
+          11.67,
+          1.99,
+          1.72,
+          1.24
+        ],
+        "probabilities": [
+          76,
+          16,
+          9,
+          50,
+          58,
+          81
+        ],
+        "source": "https://fairxg.com/sport/football/match/ath-madrid-vs-valencia",
+        "rezultati": {
+          "event": "QextR53S",
+          "home": "jaarqpLQ",
+          "away": "CQeaytrD"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20261213",
+          "event": "401882776"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T13:30:00+00:00:/sport/football/match/groningen-vs-feyenoord",
+        "league": 5,
+        "home": "Groningen",
+        "away": "Feyenoord",
+        "start": 1797168600000,
+        "prices": [
+          4.8,
+          4.78,
+          1.72,
+          1.49,
+          1.52,
+          1.17
+        ],
+        "probabilities": [
+          21,
+          21,
+          58,
+          67,
+          66,
+          86
+        ],
+        "source": "https://fairxg.com/sport/football/match/groningen-vs-feyenoord",
+        "rezultati": {
+          "event": "6HSO4Et4",
+          "home": "MBUGcjb9",
+          "away": "8zjySeoN"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T13:30:00+00:00:/sport/football/match/willem-ii-vs-den-haag",
+        "league": 5,
+        "home": "Willem II",
+        "away": "Den Haag",
+        "start": 1797168600000,
+        "prices": [
+          3.35,
+          4.08,
+          2.19,
+          1.71,
+          1.81,
+          1.27
+        ],
+        "probabilities": [
+          30,
+          24,
+          46,
+          58,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/willem-ii-vs-den-haag",
+        "rezultati": {
+          "event": "nVnyaqAr",
+          "home": "6u3qag0G",
+          "away": "lAgLCkT3"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T14:00:00+00:00:/sport/football/match/arsenal-vs-bournemouth",
+        "league": 0,
+        "home": "Arsenal",
+        "away": "Bournemouth",
+        "start": 1797170400000,
+        "prices": [
+          1.62,
+          4.46,
+          6.36,
+          2.06,
+          2.23,
+          1.4
+        ],
+        "probabilities": [
+          62,
+          22,
+          16,
+          49,
+          45,
+          71
+        ],
+        "source": "https://fairxg.com/sport/football/match/arsenal-vs-bournemouth",
+        "rezultati": {
+          "event": "Op5wFtYI",
+          "home": "hA1Zm19f",
+          "away": "OtpNdwrc"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261213",
+          "event": "401878746"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T14:00:00+00:00:/sport/football/match/brighton-vs-everton",
+        "league": 0,
+        "home": "Brighton",
+        "away": "Everton",
+        "start": 1797170400000,
+        "prices": [
+          1.65,
+          4.57,
+          5.74,
+          2.01,
+          1.94,
+          1.31
+        ],
+        "probabilities": [
+          61,
+          22,
+          17,
+          50,
+          52,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/brighton-vs-everton",
+        "rezultati": {
+          "event": "lOdPxpQP",
+          "home": "2XrRecc3",
+          "away": "KluSTr9s"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261213",
+          "event": "401878745"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T14:00:00+00:00:/sport/football/match/sunderland-vs-nott-m-forest",
+        "league": 0,
+        "home": "Sunderland",
+        "away": "Nott'm Forest",
+        "start": 1797170400000,
+        "prices": [
+          3.3,
+          3.49,
+          2.43,
+          2.09,
+          2.44,
+          1.47
+        ],
+        "probabilities": [
+          30,
+          29,
+          41,
+          48,
+          41,
+          68
+        ],
+        "source": "https://fairxg.com/sport/football/match/sunderland-vs-nott-m-forest",
+        "rezultati": {
+          "event": "jHSjtJWH",
+          "home": "WSzc94ws",
+          "away": "UsushcZr"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261213",
+          "event": "401878741"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T14:00:00+00:00:/sport/football/match/inter-vs-torino",
+        "league": 3,
+        "home": "Inter",
+        "away": "Torino",
+        "start": 1797170400000,
+        "prices": [
+          1.29,
+          7.29,
+          11.35,
+          1.85,
+          1.48,
+          1.16
+        ],
+        "probabilities": [
+          77,
+          14,
+          9,
+          54,
+          67,
+          86
+        ],
+        "source": "https://fairxg.com/sport/football/match/inter-vs-torino",
+        "rezultati": {
+          "event": "27YLzrgn",
+          "home": "Iw7eKK25",
+          "away": "MZFZnvX4"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T14:00:00+00:00:/sport/football/match/lorient-vs-lille",
+        "league": 4,
+        "home": "Lorient",
+        "away": "Lille",
+        "start": 1797170400000,
+        "prices": [
+          3.52,
+          3.41,
+          2.37,
+          2.07,
+          2.4,
+          1.46
+        ],
+        "probabilities": [
+          28,
+          29,
+          42,
+          48,
+          42,
+          69
+        ],
+        "source": "https://fairxg.com/sport/football/match/lorient-vs-lille",
+        "rezultati": {
+          "event": "Ig9SDlEN",
+          "home": "jgNAYRGi",
+          "away": "pfDZL71o"
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20261213",
+          "event": "401876372"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T14:30:00+00:00:/sport/football/match/mainz-vs-freiburg",
+        "league": 2,
+        "home": "Mainz",
+        "away": "Freiburg",
+        "start": 1797172200000,
+        "prices": [
+          2.6,
+          3.96,
+          2.76,
+          1.73,
+          1.87,
+          1.28
+        ],
+        "probabilities": [
+          39,
+          25,
+          36,
+          58,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/mainz-vs-freiburg",
+        "rezultati": {
+          "event": "M73K8ZtT",
+          "home": "EuakNmc1",
+          "away": "fiEQZ7C7"
+        },
+        "scoreboard": {
+          "league": "ger.1",
+          "date": "20261213",
+          "event": "401884706"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T15:15:00+00:00:/sport/football/match/la-coruna-vs-ath-bilbao",
+        "league": 1,
+        "home": "La Coruna",
+        "away": "Ath Bilbao",
+        "start": 1797174900000,
+        "prices": [
+          3.48,
+          3.66,
+          2.28,
+          1.88,
+          2.09,
+          1.36
+        ],
+        "probabilities": [
+          29,
+          27,
+          44,
+          53,
+          48,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/la-coruna-vs-ath-bilbao",
+        "rezultati": {
+          "event": "SOQJJNe2",
+          "home": "Q51ZzMS6",
+          "away": "IP5zl0cJ"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T15:45:00+00:00:/sport/football/match/az-alkmaar-vs-nijmegen",
+        "league": 5,
+        "home": "AZ Alkmaar",
+        "away": "Nijmegen",
+        "start": 1797176700000,
+        "prices": [
+          1.53,
+          5.46,
+          6.12,
+          1.64,
+          1.64,
+          1.21
+        ],
+        "probabilities": [
+          65,
+          18,
+          16,
+          61,
+          61,
+          83
+        ],
+        "source": "https://fairxg.com/sport/football/match/az-alkmaar-vs-nijmegen",
+        "rezultati": {
+          "event": "biPG6zCi",
+          "home": "2RxOow1i",
+          "away": "nRluRF0T"
+        },
+        "scoreboard": {
+          "league": "ned.1",
+          "date": "20261213",
+          "event": "401875519"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T16:15:00+00:00:/sport/football/match/rennes-vs-monaco",
+        "league": 4,
+        "home": "Rennes",
+        "away": "Monaco",
+        "start": 1797178500000,
+        "prices": [
+          2.41,
+          3.98,
+          3.0,
+          1.56,
+          1.59,
+          1.19
+        ],
+        "probabilities": [
+          41,
+          25,
+          33,
+          64,
+          63,
+          84
+        ],
+        "source": "https://fairxg.com/sport/football/match/rennes-vs-monaco",
+        "rezultati": {
+          "event": "fgg0SmTG",
+          "home": "d2nnj1IE",
+          "away": "2PIvr8o4"
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20261213",
+          "event": "401876369"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T16:30:00+00:00:/sport/football/match/coventry-vs-aston-villa",
+        "league": 0,
+        "home": "Coventry",
+        "away": "Aston Villa",
+        "start": 1797179400000,
+        "prices": [
+          4.05,
+          4.2,
+          1.94,
+          1.7,
+          1.81,
+          1.26
+        ],
+        "probabilities": [
+          25,
+          24,
+          52,
+          59,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/coventry-vs-aston-villa",
+        "rezultati": {
+          "event": "pfreXNmm",
+          "home": "GOvB22xg",
+          "away": "W00wmLO0"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261213",
+          "event": "401879208"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T16:30:00+00:00:/sport/football/match/hoffenheim-vs-bayern-munich",
+        "league": 2,
+        "home": "Hoffenheim",
+        "away": "Bayern Munich",
+        "start": 1797179400000,
+        "prices": [
+          6.32,
+          6.05,
+          1.48,
+          1.54,
+          1.47,
+          1.15
+        ],
+        "probabilities": [
+          16,
+          17,
+          68,
+          65,
+          68,
+          87
+        ],
+        "source": "https://fairxg.com/sport/football/match/hoffenheim-vs-bayern-munich",
+        "rezultati": {
+          "event": "Es0CAeCG",
+          "home": "hQAtP9Sl",
+          "away": "nVp0wiqd"
+        },
+        "scoreboard": {
+          "league": "ger.1",
+          "date": "20261213",
+          "event": "401884707"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T17:00:00+00:00:/sport/football/match/parma-vs-fiorentina",
+        "league": 3,
+        "home": "Parma",
+        "away": "Fiorentina",
+        "start": 1797181200000,
+        "prices": [
+          5.18,
+          4.37,
+          1.73,
+          1.83,
+          1.99,
+          1.32
+        ],
+        "probabilities": [
+          19,
+          23,
+          58,
+          55,
+          50,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/parma-vs-fiorentina",
+        "rezultati": {
+          "event": "Mmc3zZb3",
+          "home": "6DxlaxHN",
+          "away": "Q3A3IbXH"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261213",
+          "event": "401874761"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T17:30:00+00:00:/sport/football/match/sociedad-vs-getafe",
+        "league": 1,
+        "home": "Sociedad",
+        "away": "Getafe",
+        "start": 1797183000000,
+        "prices": [
+          1.58,
+          4.67,
+          6.48,
+          1.96,
+          2.06,
+          1.35
+        ],
+        "probabilities": [
+          63,
+          21,
+          15,
+          51,
+          49,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/sociedad-vs-getafe",
+        "rezultati": {
+          "event": "nVrqvDbE",
+          "home": "jNvak2f3",
+          "away": "dboeiWOt"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20261213",
+          "event": "401882768"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T18:30:00+00:00:/sport/football/match/werder-bremen-vs-leverkusen",
+        "league": 2,
+        "home": "Werder Bremen",
+        "away": "Leverkusen",
+        "start": 1797186600000,
+        "prices": [
+          3.66,
+          4.35,
+          2.01,
+          1.53,
+          1.57,
+          1.19
+        ],
+        "probabilities": [
+          27,
+          23,
+          50,
+          65,
+          64,
+          84
+        ],
+        "source": "https://fairxg.com/sport/football/match/werder-bremen-vs-leverkusen",
+        "rezultati": {
+          "event": "b7mhNYeM",
+          "home": "Ig1f1fy3",
+          "away": "4jcj2zMd"
+        },
+        "scoreboard": {
+          "league": "ger.1",
+          "date": "20261213",
+          "event": "401884702"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T19:00:00+00:00:/sport/football/match/crystal-palace-vs-man-united",
+        "league": 0,
+        "home": "Crystal Palace",
+        "away": "Man United",
+        "start": 1797188400000,
+        "prices": [
+          3.5,
+          4.14,
+          2.12,
+          1.6,
+          1.65,
+          1.21
+        ],
+        "probabilities": [
+          29,
+          24,
+          47,
+          63,
+          61,
+          82
+        ],
+        "source": "https://fairxg.com/sport/football/match/crystal-palace-vs-man-united",
+        "rezultati": {
+          "event": "hKo3V1Ia",
+          "home": "AovF1Mia",
+          "away": "ppjDR086"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261213",
+          "event": "401879207"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T19:00:00+00:00:/sport/football/match/ajax-vs-cambuur",
+        "league": 5,
+        "home": "Ajax",
+        "away": "Cambuur",
+        "start": 1797188400000,
+        "prices": [
+          1.22,
+          9.06,
+          13.87,
+          1.68,
+          1.4,
+          1.13
+        ],
+        "probabilities": [
+          82,
+          11,
+          7,
+          60,
+          72,
+          89
+        ],
+        "source": "https://fairxg.com/sport/football/match/ajax-vs-cambuur",
+        "rezultati": {
+          "event": "4UkXbOho",
+          "home": "8UOvIwnb",
+          "away": "QRyYgO7J"
+        },
+        "scoreboard": {
+          "league": "ned.1",
+          "date": "20261213",
+          "event": "401875520"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T19:45:00+00:00:/sport/football/match/napoli-vs-milan",
+        "league": 3,
+        "home": "Napoli",
+        "away": "Milan",
+        "start": 1797191100000,
+        "prices": [
+          2.39,
+          3.66,
+          3.24,
+          1.88,
+          2.04,
+          1.34
+        ],
+        "probabilities": [
+          42,
+          27,
+          31,
+          53,
+          49,
+          75
+        ],
+        "source": "https://fairxg.com/sport/football/match/napoli-vs-milan",
+        "rezultati": {
+          "event": "fs5HCV6d",
+          "home": "69Dxbc61",
+          "away": "8Sa8HInO"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261213",
+          "event": "401875028"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T19:45:00+00:00:/sport/football/match/lyon-vs-marseille",
+        "league": 4,
+        "home": "Lyon",
+        "away": "Marseille",
+        "start": 1797191100000,
+        "prices": [
+          2.16,
+          3.91,
+          3.55,
+          1.62,
+          1.68,
+          1.22
+        ],
+        "probabilities": [
+          46,
+          26,
+          28,
+          62,
+          60,
+          82
+        ],
+        "source": "https://fairxg.com/sport/football/match/lyon-vs-marseille",
+        "rezultati": {
+          "event": "n9ab8Syo",
+          "home": "2akflumR",
+          "away": "SblU3Hee"
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20261213",
+          "event": "401876368"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-13T20:00:00+00:00:/sport/football/match/real-madrid-vs-osasuna",
+        "league": 1,
+        "home": "Real Madrid",
+        "away": "Osasuna",
+        "start": 1797192000000,
+        "prices": [
+          1.16,
+          11.11,
+          20.88,
+          1.96,
+          1.54,
+          1.17
+        ],
+        "probabilities": [
+          86,
+          9,
+          5,
+          51,
+          65,
+          85
+        ],
+        "source": "https://fairxg.com/sport/football/match/real-madrid-vs-osasuna",
+        "rezultati": {
+          "event": "fydcG967",
+          "home": "W8mj7MDD",
+          "away": "ETdxjU8a"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20261213",
+          "event": "401882769"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-14T17:30:00+00:00:/sport/football/match/atalanta-vs-genoa",
+        "league": 3,
+        "home": "Atalanta",
+        "away": "Genoa",
+        "start": 1797269400000,
+        "prices": [
+          1.83,
+          4.18,
+          4.64,
+          1.81,
+          1.82,
+          1.27
+        ],
+        "probabilities": [
+          55,
+          24,
+          22,
+          55,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/atalanta-vs-genoa",
+        "rezultati": {
+          "event": "63scKM85",
+          "home": "8C9JjMXu",
+          "away": "d0PJxeie"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261214",
+          "event": "401875032"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-14T19:45:00+00:00:/sport/football/match/juventus-vs-monza",
+        "league": 3,
+        "home": "Juventus",
+        "away": "Monza",
+        "start": 1797277500000,
+        "prices": [
+          1.36,
+          6.05,
+          10.28,
+          1.9,
+          1.69,
+          1.23
+        ],
+        "probabilities": [
+          74,
+          17,
+          10,
+          53,
+          59,
+          82
+        ],
+        "source": "https://fairxg.com/sport/football/match/juventus-vs-monza",
+        "rezultati": {
+          "event": "AXyUYLNb",
+          "home": "C06aJvIB",
+          "away": "4YSMlwj7"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20261214",
+          "event": "401874783"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-14T20:00:00+00:00:/sport/football/match/hull-vs-tottenham",
+        "league": 0,
+        "home": "Hull",
+        "away": "Tottenham",
+        "start": 1797278400000,
+        "prices": [
+          5.53,
+          4.52,
+          1.67,
+          1.89,
+          2.06,
+          1.35
+        ],
+        "probabilities": [
+          18,
+          22,
+          60,
+          53,
+          49,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/hull-vs-tottenham",
+        "rezultati": {
+          "event": "YcmJRJHO",
+          "home": "S66R0t75",
+          "away": "UDg08Ohm"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20261214",
+          "event": "401879205"
+        }
+      },
+      {
+        "id": "fairxg:2026-12-14T20:00:00+00:00:/sport/football/match/espanol-vs-celta",
+        "league": 1,
+        "home": "Espanol",
+        "away": "Celta",
+        "start": 1797278400000,
+        "prices": [
+          2.7,
+          3.43,
+          2.96,
+          1.94,
+          2.19,
+          1.39
+        ],
+        "probabilities": [
+          37,
+          29,
+          34,
+          52,
+          46,
+          72
+        ],
+        "source": "https://fairxg.com/sport/football/match/espanol-vs-celta",
+        "rezultati": {
+          "event": "4O8BPDqL",
+          "home": "QFfPdh1J",
+          "away": "8pvUZFhf"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20261214",
+          "event": "401882772"
+        }
+      }
+    ],
+    "source": "FairXG",
+    "generated_at": "2026-12-08T13:30:05.677782+00:00"
+  }
+]
