@@ -1,5 +1,286 @@
 {
-  "date": "2026-12-08",
-  "fixtures": [],
-  "fixture_count": 0
+  "schema_version": "listasix-fixed-window-v1",
+  "date": "2026-12-09",
+  "window_start_utc": "2026-12-09T09:00:00+00:00",
+  "window_end_utc": "2026-12-10T08:00:00+00:00",
+  "fixture_count": 7,
+  "fixtures": [
+    {
+      "id": "espn:football:uefa.champions:401915367",
+      "provider": "espn-public-unofficial",
+      "sport": "football",
+      "league": "uefa.champions",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "start_sarajevo": "2026-12-09T21:00:00+01:00",
+      "status": "pre"
+    },
+    {
+      "id": "espn:football:uefa.champions:401915368",
+      "provider": "espn-public-unofficial",
+      "sport": "football",
+      "league": "uefa.champions",
+      "home": "Borussia Dortmund",
+      "away": "Internazionale",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "start_sarajevo": "2026-12-09T21:00:00+01:00",
+      "status": "pre"
+    },
+    {
+      "id": "espn:football:uefa.champions:401915281",
+      "provider": "espn-public-unofficial",
+      "sport": "football",
+      "league": "uefa.champions",
+      "home": "LASK Linz",
+      "away": "Fenerbahce",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "start_sarajevo": "2026-12-09T21:00:00+01:00",
+      "status": "pre"
+    },
+    {
+      "id": "espn:football:uefa.champions:401915370",
+      "provider": "espn-public-unofficial",
+      "sport": "football",
+      "league": "uefa.champions",
+      "home": "Lens",
+      "away": "Bodo/Glimt",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "start_sarajevo": "2026-12-09T21:00:00+01:00",
+      "status": "pre"
+    },
+    {
+      "id": "espn:football:uefa.champions:401915369",
+      "provider": "espn-public-unofficial",
+      "sport": "football",
+      "league": "uefa.champions",
+      "home": "Liverpool",
+      "away": "FC Porto",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "start_sarajevo": "2026-12-09T21:00:00+01:00",
+      "status": "pre"
+    },
+    {
+      "id": "espn:football:uefa.champions:401915366",
+      "provider": "espn-public-unofficial",
+      "sport": "football",
+      "league": "uefa.champions",
+      "home": "PSV Eindhoven",
+      "away": "Atlético Madrid",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "start_sarajevo": "2026-12-09T21:00:00+01:00",
+      "status": "pre"
+    },
+    {
+      "id": "espn:football:uefa.champions:401915365",
+      "provider": "espn-public-unofficial",
+      "sport": "football",
+      "league": "uefa.champions",
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "start_sarajevo": "2026-12-09T21:00:00+01:00",
+      "status": "pre"
+    }
+  ],
+  "sources": [
+    {
+      "league": "eng.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "ned.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "ned.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "por.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "por.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "bel.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "bel.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "tur.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "tur.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "sco.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "sco.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261209",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "uefa.europa",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "uefa.europa",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "uefa.europa.conf",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "uefa.europa.conf",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "usa.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "usa.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "bra.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "bra.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "arg.1",
+      "date": "20261209",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "league": "arg.1",
+      "date": "20261210",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "errors": [],
+  "status": "ok",
+  "publication_allowed": false,
+  "window_start_local": "2026-12-09T10:00:00+01:00",
+  "window_end_local": "2026-12-10T09:00:00+01:00",
+  "data_expires_at_utc": "2026-12-10T08:00:00+00:00"
 }

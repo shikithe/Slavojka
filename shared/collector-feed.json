@@ -1,5 +1,68 @@
 {
-  "date": "2026-12-08",
-  "football_candidates": [],
+  "date": "2026-12-09",
+  "generated_at_utc": "2026-12-09T18:43:05.440562+00:00",
+  "window_start_utc": "2026-12-09T09:00:00+00:00",
+  "window_end_utc": "2026-12-10T08:00:00+00:00",
+  "expires_at_utc": "2026-12-10T08:00:00+00:00",
+  "football_candidates": [
+    {
+      "fixture_id": "espn:football:uefa.champions:401915367",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:uefa.champions:401915368",
+      "home": "Borussia Dortmund",
+      "away": "Internazionale",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:uefa.champions:401915281",
+      "home": "LASK Linz",
+      "away": "Fenerbahce",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:uefa.champions:401915370",
+      "home": "Lens",
+      "away": "Bodo/Glimt",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:uefa.champions:401915369",
+      "home": "Liverpool",
+      "away": "FC Porto",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:uefa.champions:401915366",
+      "home": "PSV Eindhoven",
+      "away": "Atlético Madrid",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:uefa.champions:401915365",
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "league": "uefa.champions",
+      "start_utc": "2026-12-09T20:00:00Z",
+      "sport": "football"
+    }
+  ],
+  "nba_games": [],
+  "errors": [],
   "publication_allowed": false
 }
