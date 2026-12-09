@@ -29,7 +29,8 @@ def retain_started(current, previous, cutoff):
                 if key in latest and latest[key]['start'] != kickoff:
                     continue
                 backup = (match.get('backup') or {}).get('prices')
-                if any(match.get('prices') or []) or any(backup or []):
+                double_chance = (match.get('double_chance') or {}).get('prices')
+                if any(match.get('prices') or []) or any(backup or []) or any(double_chance or []):
                     retained.setdefault(key, (group, match))
 
     for group in GROUPS:

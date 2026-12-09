@@ -78,6 +78,7 @@ SPORTBET_NAMES = {
     'as monaco':'monaco', 'egnatia rrogozhine':'egnatia', 'arca corum fk':'corum',
     'amed sk':'amedspor', 'erzurumspor fk':'erzurumspor', 'caykur rizespor':'rizespor',
     'istanbul basaksehir':'basaksehir', 'gaziantep fk':'gaziantep',
+    'athletic club':'athletic bilbao', 'bayer 04 leverkusen':'bayer leverkusen',
 }
 
 
@@ -190,12 +191,12 @@ def fetch_sportbet_event(url):
         return None
 
 
-def link_sportbet(schedule, now, end):
+def link_sportbet(offer_matches, now, end):
     first, last = milliseconds(now), milliseconds(end)
     with ThreadPoolExecutor(max_workers=4) as pool:
         for code, path in sportbet.LEAGUE_PATHS.items():
             index = LEAGUES.index(code)
-            fixtures = [match for match in schedule if match['league'] == index and first <= match['start'] < last]
+            fixtures = [match for match in offer_matches if match['league'] == index and first <= match['start'] < last]
             if not fixtures:
                 continue
             try:
@@ -210,10 +211,14 @@ def link_sportbet(schedule, now, end):
                     odds.setdefault(sportbet_key(quote), []).append(quote)
 
             for match in fixtures:
-                candidates = odds.get(fixture_key(match), [])
+                candidates = odds.get(sportbet_key(match), [])
                 if len(candidates) != 1:
                     continue
                 quote = candidates[0]
+                if any(price is not None for price in quote['double_chance']):
+                    match['double_chance'] = dict(source=quote['source'], prices=quote['double_chance'])
+                if 'probabilities' in match:
+                    continue
                 existing = match.get('prices', [None]*6)
                 prices = [price if primary is None else None for primary, price in zip(existing, quote['prices'])]
                 if any(price is not None for price in prices):
@@ -343,7 +348,7 @@ def main():
         clock.sleep(0.5)
     schedule = link_rezultati(fixtures, milliseconds(start), milliseconds(end))
     link_bet365(schedule, milliseconds(end))
-    link_sportbet(schedule, now, end)
+    link_sportbet(fixtures + schedule, now, end)
     link_scores(fixtures)
     fixtures.sort(key=lambda fixture:(fixture['start'],fixture['league'],fixture['id']))
     schedule.sort(key=lambda fixture:(fixture['start'],fixture['league'],fixture['id']))
@@ -357,6 +362,7 @@ def main():
     print(f'{start.isoformat()} → {end.isoformat()}: {len(fixtures)} matches; {sum("rezultati" in m for m in fixtures)} Rezultati.com, {sum("scoreboard" in m for m in fixtures)} ESPN')
     print(f'New league schedule: {len(schedule)} fixtures, {sum("prices" in match for match in schedule)} with bet365 odds, '
           f'{sum("backup" in match for match in schedule)} with Sportbet.one odds')
+    print(f'Double chance: {sum("double_chance" in match for match in fixtures + schedule)} fixtures')
 
 
 if __name__ == '__main__':

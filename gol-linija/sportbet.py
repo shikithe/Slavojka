@@ -6,6 +6,15 @@ import re
 
 ROOT = 'https://sportbet.one'
 LEAGUE_PATHS = {
+    'E0':'/sports/soccer/england/premier-league',
+    'SP1':'/sports/soccer/spain/laliga',
+    'D1':'/sports/soccer/germany/bundesliga',
+    'I1':'/sports/soccer/italy/serie-a',
+    'F1':'/sports/soccer/france/ligue-1',
+    'N1':'/sports/soccer/netherlands/eredivisie',
+    'B1':'/sports/soccer/belgium/pro-league',
+    'SC0':'/sports/soccer/scotland/premiership',
+    'POL':'/sports/soccer/poland/ekstraklasa',
     'CL':'/sports/soccer/uefa-champions-league',
     'EL':'/sports/soccer/uefa-europa-league',
     'ECL':'/sports/soccer/uefa-conference-league',
@@ -60,6 +69,16 @@ def over_goals(html):
     return prices
 
 
+def double_chance(html, home, away):
+    choices = selections(market(html, 'Double Chance'))
+    prices = []
+    for team in (home, away):
+        matches = [price for name, price in choices
+                   if frozenset(name.split(' | ')) == {team, 'Draw'}]
+        prices.append(matches[0] if len(matches) == 1 else None)
+    return prices
+
+
 def event_details(html):
     pattern = r'<script\b[^>]*\btype=["\']application/ld\+json["\'][^>]*>(.*?)</script>'
     for raw in re.findall(pattern, html, re.S):
@@ -87,4 +106,5 @@ def fixture(html, url):
     gg = both[0][1] if [name for name,_ in both] == ['Yes','No'] else None
     totals = over_goals(html)
     return dict(start=int(start.timestamp()*1000), home=home, away=away, source=url,
-                prices=full_time+[gg, totals.get('2.5'), totals.get('1.5')])
+                prices=full_time+[gg, totals.get('2.5'), totals.get('1.5')],
+                double_chance=double_chance(html, home, away))
