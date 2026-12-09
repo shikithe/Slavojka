@@ -29,6 +29,13 @@
         "league": "esp.1",
         "date": "20261209",
         "event": "401882849"
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/spain/laliga/rayo-vallecano-athletic-bilbao-19537849",
+        "prices": [
+          1.48,
+          1.36
+        ]
       }
     }
   ],
@@ -351,6 +358,13 @@
           1.63,
           1.19
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/slovan-bratislava-shakhtar-donetsk-19335660",
+        "prices": [
+          2.22,
+          1.09
+        ]
       }
     },
     {
@@ -382,6 +396,13 @@
           1.44,
           1.48,
           1.13
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/betis-como-19335661",
+        "prices": [
+          1.51,
+          1.45
         ]
       }
     },
@@ -415,6 +436,13 @@
           1.57,
           1.17
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/arsenal-fc-real-madrid-19337898",
+        "prices": [
+          1.38,
+          1.63
+        ]
       }
     },
     {
@@ -446,6 +474,13 @@
           1.38,
           1.42,
           1.11
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/borussia-dortmund-inter-milan-19337901",
+        "prices": [
+          1.55,
+          1.41
         ]
       }
     },
@@ -479,6 +514,13 @@
           1.45,
           1.12
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/vfb-stuttgart-lille-19337897",
+        "prices": [
+          1.29,
+          1.73
+        ]
       }
     },
     {
@@ -510,6 +552,13 @@
           1.63,
           1.48,
           1.13
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/liverpool-fc-porto-19337899",
+        "prices": [
+          1.1,
+          2.47
         ]
       }
     },
@@ -543,6 +592,13 @@
           1.39,
           1.1
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/lens-bodo-glimt-19337903",
+        "prices": [
+          1.43,
+          1.52
+        ]
       }
     },
     {
@@ -574,6 +630,13 @@
           1.42,
           1.43,
           1.11
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/psv-atletico-madrid-19337902",
+        "prices": [
+          1.96,
+          1.21
         ]
       }
     },
@@ -607,6 +670,13 @@
           1.4,
           1.1
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-champions-league/league-phase/lask-linz-fenerbahce-19337900",
+        "prices": [
+          1.62,
+          1.38
+        ]
       }
     },
     {
@@ -638,6 +708,13 @@
           1.79,
           2.06,
           1.34
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/kairat-almaty-cs-universitatea-craiova-19155689",
+        "prices": [
+          1.54,
+          1.33
         ]
       }
     },
@@ -671,6 +748,13 @@
           1.6,
           1.18
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/rennes-dinamo-zagreb-19747947",
+        "prices": [
+          1.18,
+          2.08
+        ]
       }
     },
     {
@@ -702,6 +786,13 @@
           1.69,
           1.46,
           1.12
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/az-alkmaar-sturm-graz-19747944",
+        "prices": [
+          1.06,
+          2.96
         ]
       }
     },
@@ -735,6 +826,13 @@
           1.76,
           1.24
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/marseille-celta-19747951",
+        "prices": [
+          1.34,
+          1.64
+        ]
       }
     },
     {
@@ -766,6 +864,13 @@
           1.77,
           1.64,
           1.2
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/nk-celje-olympiacos-piraeus-19747954",
+        "prices": [
+          2.52,
+          1.09
         ]
       }
     },
@@ -831,6 +936,13 @@
           1.38,
           1.1
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/fc-ararat-armenia-nec-nijmegen-19747952",
+        "prices": [
+          2.82,
+          1.08
+        ]
       }
     },
     {
@@ -862,6 +974,13 @@
           1.59,
           1.54,
           1.16
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/jagiellonia-bialystok-crystal-palace-19747948",
+        "prices": [
+          2.14,
+          1.17
         ]
       }
     },
@@ -895,6 +1014,13 @@
           1.5,
           1.15
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/anderlecht-tsg-hoffenheim-19747945",
+        "prices": [
+          1.49,
+          1.46
+        ]
       }
     },
     {
@@ -926,6 +1052,13 @@
           1.49,
           1.56,
           1.17
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/omonia-nicosia-celtic-19747949",
+        "prices": [
+          1.65,
+          1.34
         ]
       }
     },
@@ -959,6 +1092,13 @@
           1.51,
           1.15
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/riga-fc-atalanta-19157516",
+        "prices": [
+          2.27,
+          1.12
+        ]
       }
     },
     {
@@ -990,6 +1130,13 @@
           1.71,
           1.6,
           1.18
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/iberia-1999-crvena-zvezda-19157512",
+        "prices": [
+          2.5,
+          1.09
         ]
       }
     },
@@ -1055,6 +1202,13 @@
           1.69,
           1.22
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/kups-cska-sofia-19157509",
+        "prices": [
+          1.98,
+          1.19
+        ]
       }
     },
     {
@@ -1086,6 +1240,13 @@
           1.71,
           1.43,
           1.11
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/lincoln-red-imps-fc-fc-midtjylland-19157518",
+        "prices": [
+          3.38,
+          1.02
         ]
       }
     },
@@ -1119,6 +1280,13 @@
           1.67,
           1.21
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/brann-sporting-braga-19157513",
+        "prices": [
+          1.96,
+          1.2
+        ]
       }
     },
     {
@@ -1150,6 +1318,13 @@
           1.66,
           1.5,
           1.15
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/trabzonspor-jablonec-19157517",
+        "prices": [
+          1.09,
+          2.62
         ]
       }
     },
@@ -1183,6 +1358,13 @@
           1.73,
           1.23
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/fc-copenhagen-lugano-19157510",
+        "prices": [
+          1.2,
+          1.95
+        ]
       }
     },
     {
@@ -1214,6 +1396,13 @@
           1.75,
           1.8,
           1.25
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/sc-freiburg-panathinaikos-19157514",
+        "prices": [
+          1.19,
+          1.99
         ]
       }
     },
@@ -1279,6 +1468,13 @@
           1.51,
           1.15
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/rb-salzburg-sparta-prague-19750116",
+        "prices": [
+          1.29,
+          1.8
+        ]
       }
     },
     {
@@ -1311,6 +1507,13 @@
           1.84,
           1.27
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/levski-lillestrom-19750114",
+        "prices": [
+          1.15,
+          2.11
+        ]
       }
     },
     {
@@ -1342,6 +1545,13 @@
           1.67,
           1.81,
           1.26
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/lyon-union-saint-gilloise-19750111",
+        "prices": [
+          1.36,
+          1.57
         ]
       }
     },
@@ -1407,6 +1617,13 @@
           1.38,
           1.1
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/bayer-leverkusen-besiktas-19750119",
+        "prices": [
+          1.08,
+          2.6
+        ]
       }
     },
     {
@@ -1438,6 +1655,13 @@
           1.84,
           1.87,
           1.28
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/ac-milan-sunderland-19750109",
+        "prices": [
+          1.15,
+          2.08
         ]
       }
     },
@@ -1503,6 +1727,13 @@
           1.68,
           1.21
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-europa-league/league-phase/lech-poznan-ferencvaros-19750115",
+        "prices": [
+          1.51,
+          1.42
+        ]
       }
     },
     {
@@ -1534,6 +1765,13 @@
           1.49,
           1.54,
           1.16
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/sint-truiden-ajax-19159596",
+        "prices": [
+          1.8,
+          1.27
         ]
       }
     },
@@ -1567,6 +1805,13 @@
           1.88,
           1.28
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/mjallby-aif-pafos-19159594",
+        "prices": [
+          1.4,
+          1.5
+        ]
       }
     },
     {
@@ -1598,6 +1843,13 @@
           1.62,
           1.67,
           1.21
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/fc-thun-kaa-gent-19159600",
+        "prices": [
+          1.84,
+          1.26
         ]
       }
     },
@@ -1631,6 +1883,13 @@
           1.72,
           1.23
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/hajduk-split-fc-nordsjaelland-19159598",
+        "prices": [
+          1.35,
+          1.59
+        ]
       }
     },
     {
@@ -1662,6 +1921,13 @@
           1.67,
           1.57,
           1.17
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/brighton-as-monaco-19159597",
+        "prices": [
+          1.09,
+          2.56
         ]
       }
     },
@@ -1695,6 +1961,13 @@
           1.76,
           1.24
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/egnatia-rrogozhine-fk-kauno-zalgiris-19159601",
+        "prices": [
+          1.16,
+          2.04
+        ]
       }
     },
     {
@@ -1726,6 +1999,13 @@
           1.56,
           1.65,
           1.2
+        ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/agf-aarhus-twente-19159603",
+        "prices": [
+          1.78,
+          1.25
         ]
       }
     },
@@ -1759,9 +2039,16 @@
           1.46,
           1.12
         ]
+      },
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/hearts-borac-banja-luka-19159602",
+        "prices": [
+          1.07,
+          2.73
+        ]
       }
     }
   ],
   "source": "FairXG",
-  "generated_at": "2026-12-08T21:56:15.395441+00:00"
+  "generated_at": "2026-12-09T15:35:18.894730+00:00"
 }
