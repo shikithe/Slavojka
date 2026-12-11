@@ -10,15 +10,15 @@
         "away": "Schalke 04",
         "start": 1797017400000,
         "prices": [
-          2.3,
-          3.84,
-          3.27,
+          2.36,
+          3.81,
+          3.19,
           1.85,
           1.84,
           1.28
         ],
         "probabilities": [
-          43,
+          42,
           26,
           31,
           54,
@@ -30,6 +30,13 @@
           "event": "rHtxRGdc",
           "home": "v9k3aY5F",
           "away": "0Ija0Ej9"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/germany/bundesliga/hamburg-schalke-04-19580014",
+          "prices": [
+            1.35,
+            1.6
+          ]
         },
         "scoreboard": {
           "league": "ger.1",
@@ -44,17 +51,17 @@
         "away": "Frosinone",
         "start": 1797018300000,
         "prices": [
-          3.0,
-          4.17,
-          2.34,
+          3.32,
+          4.12,
+          2.19,
           1.56,
           1.62,
           1.2
         ],
         "probabilities": [
-          33,
+          30,
           24,
-          43,
+          46,
           64,
           62,
           83
@@ -64,6 +71,13 @@
           "event": "f1eBYCTF",
           "home": "rXw8YKDE",
           "away": "pfo9H1Wp"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/udinese-frosinone-19580328",
+          "prices": [
+            1.65,
+            1.36
+          ]
         },
         "scoreboard": {
           "league": "ita.1",
@@ -78,17 +92,17 @@
         "away": "Toulouse",
         "start": 1797018300000,
         "prices": [
-          3.88,
-          3.94,
-          2.05,
+          4.55,
+          4.06,
+          1.87,
           1.85,
           2.04,
           1.34
         ],
         "probabilities": [
-          26,
+          22,
           25,
-          49,
+          53,
           54,
           49,
           75
@@ -98,6 +112,13 @@
           "event": "Uk44Jhpn",
           "home": "MTLr36WA",
           "away": "MLmY2yB1"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/auxerre-toulouse-19580330",
+          "prices": [
+            1.91,
+            1.22
+          ]
         },
         "scoreboard": {
           "league": "fra.1",
@@ -112,17 +133,17 @@
         "away": "Sevilla",
         "start": 1797019200000,
         "prices": [
-          3.76,
-          3.68,
-          2.16,
+          4.3,
+          3.82,
+          1.98,
           1.79,
           1.95,
           1.31
         ],
         "probabilities": [
-          27,
-          27,
-          46,
+          23,
+          26,
+          51,
           56,
           51,
           76
@@ -146,17 +167,17 @@
         "away": "Alaves",
         "start": 1797080400000,
         "prices": [
-          2.71,
+          2.81,
           3.61,
-          2.82,
+          2.73,
           1.8,
           1.97,
           1.32
         ],
         "probabilities": [
-          37,
+          36,
           28,
-          35,
+          37,
           55,
           51,
           76
@@ -166,6 +187,13 @@
           "event": "0ffsKi7r",
           "home": "G8FL0ShI",
           "away": "hxt57t2q"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/levante-alaves-19604950",
+          "prices": [
+            1.46,
+            1.44
+          ]
         },
         "scoreboard": {
           "league": "esp.1",
@@ -180,9 +208,9 @@
         "away": "Venezia",
         "start": 1797084000000,
         "prices": [
-          2.7,
-          3.45,
-          2.94,
+          2.73,
+          3.5,
+          2.87,
           1.84,
           1.98,
           1.32
@@ -190,7 +218,7 @@
         "probabilities": [
           37,
           29,
-          34,
+          35,
           54,
           50,
           76
@@ -200,6 +228,13 @@
           "event": "vVf4I0wI",
           "home": "SCGVmKHb",
           "away": "MkPmVv50"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/cagliari-venezia-19596354",
+          "prices": [
+            1.43,
+            1.45
+          ]
         },
         "scoreboard": {
           "league": "ita.1",
@@ -214,17 +249,17 @@
         "away": "Augsburg",
         "start": 1797085800000,
         "prices": [
-          1.43,
-          6.11,
-          7.3,
+          1.48,
+          5.71,
+          6.63,
           1.64,
           1.68,
           1.22
         ],
         "probabilities": [
-          70,
-          16,
-          14,
+          67,
+          18,
+          15,
           61,
           60,
           82
@@ -234,6 +269,13 @@
           "event": "Y3bdEwDi",
           "home": "nP1i5US1",
           "away": "fTVNku3I"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/germany/bundesliga/borussia-dortmund-augsburg-19596944",
+          "prices": [
+            1.12,
+            2.46
+          ]
         },
         "scoreboard": {
           "league": "ger.1",
@@ -248,17 +290,17 @@
         "away": "RB Leipzig",
         "start": 1797085800000,
         "prices": [
-          4.15,
-          4.25,
-          1.91,
+          3.96,
+          4.58,
+          1.89,
           1.54,
           1.59,
           1.19
         ],
         "probabilities": [
-          24,
-          24,
-          52,
+          25,
+          22,
+          53,
           65,
           63,
           84
@@ -277,17 +319,17 @@
         "away": "Elversberg",
         "start": 1797085800000,
         "prices": [
-          2.25,
-          4.16,
-          3.17,
+          2.36,
+          4.11,
+          3.0,
           1.68,
           1.77,
           1.25
         ],
         "probabilities": [
-          44,
+          42,
           24,
-          32,
+          33,
           59,
           56,
           80
@@ -311,17 +353,17 @@
         "away": "Union Berlin",
         "start": 1797085800000,
         "prices": [
-          1.34,
-          6.9,
-          9.34,
+          1.37,
+          6.51,
+          8.65,
           1.67,
           1.54,
           1.18
         ],
         "probabilities": [
-          75,
-          14,
-          11,
+          73,
+          15,
+          12,
           60,
           65,
           85
@@ -331,6 +373,13 @@
           "event": "tU14CHs4",
           "home": "nJQmYp1B",
           "away": "pzHW4oaE"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/germany/bundesliga/vfb-stuttgart-union-berlin-19596939",
+          "prices": [
+            1.07,
+            2.95
+          ]
         },
         "scoreboard": {
           "league": "ger.1",
@@ -365,6 +414,13 @@
           "event": "0pkBTumC",
           "home": "69ZiU2Om",
           "away": "xYe7DwID"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/fulham-brentford-19597420",
+          "prices": [
+            1.6,
+            1.35
+          ]
         },
         "scoreboard": {
           "league": "eng.1",
@@ -434,6 +490,13 @@
           "home": "lId4TMwf",
           "away": "tUxUbLR2"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/liverpool-leeds-19597423",
+          "prices": [
+            1.18,
+            1.96
+          ]
+        },
         "scoreboard": {
           "league": "eng.1",
           "date": "20261212",
@@ -447,19 +510,19 @@
         "away": "Vallecano",
         "start": 1797088500000,
         "prices": [
-          1.65,
-          4.72,
-          5.48,
-          1.75,
-          1.78,
-          1.26
+          1.64,
+          4.76,
+          5.51,
+          1.74,
+          1.74,
+          1.24
         ],
         "probabilities": [
           61,
           21,
           18,
           57,
-          56,
+          57,
           80
         ],
         "source": "https://fairxg.com/sport/football/match/villarreal-vs-vallecano",
@@ -467,6 +530,13 @@
           "event": "fenixiTQ",
           "home": "lUatW5jE",
           "away": "8bcjFy6O"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/villarreal-rayo-vallecano-19604954",
+          "prices": [
+            1.16,
+            2.22
+          ]
         },
         "scoreboard": {
           "league": "esp.1",
@@ -510,17 +580,17 @@
         "away": "Paris FC",
         "start": 1797092100000,
         "prices": [
-          1.51,
-          5.41,
-          6.58,
+          1.43,
+          5.96,
+          7.62,
           1.78,
           1.76,
           1.25
         ],
         "probabilities": [
-          66,
-          18,
-          15,
+          70,
+          17,
+          13,
           56,
           57,
           80
@@ -530,6 +600,13 @@
           "event": "nTkhU9b4",
           "home": "CjhkPw0k",
           "away": "0OEHEprs"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/psg-paris-fc-19598524",
+          "prices": [
+            1.07,
+            2.79
+          ]
         }
       },
       {
@@ -539,17 +616,17 @@
         "away": "Sassuolo",
         "start": 1797094800000,
         "prices": [
-          2.84,
-          3.75,
-          2.63,
+          2.7,
+          3.7,
+          2.78,
           1.81,
           1.86,
           1.28
         ],
         "probabilities": [
-          35,
+          37,
           27,
-          38,
+          36,
           55,
           54,
           78
@@ -559,6 +636,13 @@
           "event": "nH19Eixp",
           "home": "G8lYsMgU",
           "away": "QDdvI0zl"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/lecce-sassuolo-19599117",
+          "prices": [
+            1.44,
+            1.46
+          ]
         },
         "scoreboard": {
           "league": "ita.1",
@@ -594,6 +678,13 @@
           "home": "Wtn9Stg0",
           "away": "4fGZN2oK"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/man-city-chelsea-19599516",
+          "prices": [
+            1.15,
+            2.32
+          ]
+        },
         "scoreboard": {
           "league": "eng.1",
           "date": "20261212",
@@ -607,17 +698,17 @@
         "away": "Barcelona",
         "start": 1797096600000,
         "prices": [
-          19.31,
-          11.57,
-          1.16,
+          22.42,
+          12.8,
+          1.14,
           1.81,
           1.25,
           1.08
         ],
         "probabilities": [
-          5,
-          9,
-          86,
+          4,
+          8,
+          88,
           55,
           80,
           93
@@ -641,17 +732,17 @@
         "away": "Ein Frankfurt",
         "start": 1797096600000,
         "prices": [
-          2.87,
-          4.19,
-          2.42,
+          2.99,
+          4.27,
+          2.32,
           1.49,
           1.51,
           1.16
         ],
         "probabilities": [
-          35,
-          24,
-          41,
+          33,
+          23,
+          43,
           67,
           66,
           86
@@ -704,17 +795,17 @@
         "away": "Bologna",
         "start": 1797104700000,
         "prices": [
-          1.54,
-          4.84,
-          6.91,
+          1.58,
+          4.55,
+          6.83,
           2.04,
           2.11,
           1.36
         ],
         "probabilities": [
-          65,
-          21,
-          14,
+          63,
+          22,
+          15,
           49,
           47,
           73
@@ -724,6 +815,13 @@
           "event": "nebCGv8U",
           "home": "ttyLthOA",
           "away": "0M9xNN8N"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/como-bologna-19601407",
+          "prices": [
+            1.1,
+            2.32
+          ]
         },
         "scoreboard": {
           "league": "ita.1",
@@ -738,8 +836,8 @@
         "away": "Strasbourg",
         "start": 1797104700000,
         "prices": [
-          4.43,
-          4.15,
+          4.35,
+          4.19,
           1.88,
           1.76,
           1.77,
@@ -759,6 +857,13 @@
           "home": "SAlF91iL",
           "away": "nP6UzIU1"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/angers-strasbourg-19601409",
+          "prices": [
+            1.87,
+            1.23
+          ]
+        },
         "scoreboard": {
           "league": "fra.1",
           "date": "20261212",
@@ -772,17 +877,17 @@
         "away": "Troyes",
         "start": 1797104700000,
         "prices": [
-          1.86,
-          4.07,
-          4.6,
+          1.79,
+          4.16,
+          4.99,
           1.87,
           1.87,
           1.29
         ],
         "probabilities": [
-          54,
-          25,
-          22,
+          56,
+          24,
+          20,
           54,
           53,
           78
@@ -792,6 +897,13 @@
           "event": "xG7CHWEb",
           "home": "Cr4VGaUl",
           "away": "fsfAHubD"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/brest-troyes-19601413",
+          "prices": [
+            1.18,
+            2.03
+          ]
         },
         "scoreboard": {
           "league": "fra.1",
@@ -806,17 +918,17 @@
         "away": "Le Mans",
         "start": 1797104700000,
         "prices": [
-          2.78,
-          3.74,
-          2.68,
+          2.88,
+          3.7,
+          2.62,
           1.85,
           2.04,
           1.34
         ],
         "probabilities": [
-          36,
+          35,
           27,
-          37,
+          38,
           54,
           49,
           75
@@ -826,6 +938,13 @@
           "event": "AT5KFAqB",
           "home": "CIEe04GT",
           "away": "ER0NeOOp"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/le-havre-le-mans-19601412",
+          "prices": [
+            1.49,
+            1.42
+          ]
         }
       },
       {
@@ -835,17 +954,17 @@
         "away": "Lens",
         "start": 1797104700000,
         "prices": [
-          2.47,
-          3.94,
-          2.93,
+          2.42,
+          3.92,
+          3.02,
           1.68,
           1.8,
           1.26
         ],
         "probabilities": [
           41,
-          25,
-          34,
+          26,
+          33,
           59,
           56,
           79
@@ -855,6 +974,13 @@
           "event": "v3npWVTi",
           "home": "YagoQJpq",
           "away": "IBmris38"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/nice-lens-19601410",
+          "prices": [
+            1.39,
+            1.57
+          ]
         },
         "scoreboard": {
           "league": "fra.1",
@@ -869,18 +995,18 @@
         "away": "Santander",
         "start": 1797105600000,
         "prices": [
-          1.54,
-          5.33,
-          6.16,
-          1.58,
+          1.55,
+          5.29,
+          6.06,
+          1.57,
           1.43,
           1.14
         ],
         "probabilities": [
           65,
           19,
-          16,
-          63,
+          17,
+          64,
           70,
           88
         ],
@@ -961,7 +1087,7 @@
         "away": "Roma",
         "start": 1797161400000,
         "prices": [
-          3.77,
+          3.8,
           3.92,
           2.08,
           1.72,
@@ -969,7 +1095,7 @@
           1.27
         ],
         "probabilities": [
-          27,
+          26,
           26,
           48,
           58,
@@ -981,6 +1107,13 @@
           "event": "GUvxXahB",
           "home": "URcSl02h",
           "away": "zVqqL0ma"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/lazio-roma-19614656",
+          "prices": [
+            1.77,
+            1.27
+          ]
         },
         "scoreboard": {
           "league": "ita.1",
@@ -996,9 +1129,9 @@
         "start": 1797166800000,
         "prices": [
           1.32,
-          6.35,
-          11.67,
-          1.99,
+          6.41,
+          11.66,
+          1.98,
           1.72,
           1.24
         ],
@@ -1015,6 +1148,13 @@
           "event": "QextR53S",
           "home": "jaarqpLQ",
           "away": "CQeaytrD"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/atletico-madrid-valencia-19604946",
+          "prices": [
+            1.01,
+            3.38
+          ]
         },
         "scoreboard": {
           "league": "esp.1",
@@ -1063,7 +1203,7 @@
           2.19,
           1.71,
           1.81,
-          1.27
+          1.26
         ],
         "probabilities": [
           30,
@@ -1108,6 +1248,13 @@
           "home": "hA1Zm19f",
           "away": "OtpNdwrc"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/arsenal-fc-bournemouth-19616879",
+          "prices": [
+            1.11,
+            2.28
+          ]
+        },
         "scoreboard": {
           "league": "eng.1",
           "date": "20261213",
@@ -1141,6 +1288,13 @@
           "event": "lOdPxpQP",
           "home": "2XrRecc3",
           "away": "KluSTr9s"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/brighton-everton-19616880",
+          "prices": [
+            1.16,
+            2.11
+          ]
         },
         "scoreboard": {
           "league": "eng.1",
@@ -1189,17 +1343,17 @@
         "away": "Torino",
         "start": 1797170400000,
         "prices": [
-          1.29,
-          7.29,
-          11.35,
+          1.24,
+          8.25,
+          13.97,
           1.85,
           1.48,
           1.16
         ],
         "probabilities": [
-          77,
-          14,
-          9,
+          81,
+          12,
+          7,
           54,
           67,
           86
@@ -1218,17 +1372,17 @@
         "away": "Lille",
         "start": 1797170400000,
         "prices": [
-          3.52,
-          3.41,
-          2.37,
+          3.23,
+          3.34,
+          2.56,
           2.07,
           2.4,
           1.46
         ],
         "probabilities": [
-          28,
-          29,
-          42,
+          31,
+          30,
+          39,
           48,
           42,
           69
@@ -1238,6 +1392,13 @@
           "event": "Ig9SDlEN",
           "home": "jgNAYRGi",
           "away": "pfDZL71o"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/lorient-lille-19616883",
+          "prices": [
+            1.5,
+            1.36
+          ]
         },
         "scoreboard": {
           "league": "fra.1",
@@ -1252,17 +1413,17 @@
         "away": "Freiburg",
         "start": 1797172200000,
         "prices": [
-          2.6,
-          3.96,
-          2.76,
+          2.51,
+          3.9,
+          2.9,
           1.73,
           1.87,
           1.28
         ],
         "probabilities": [
-          39,
-          25,
-          36,
+          40,
+          26,
+          35,
           58,
           54,
           78
@@ -1286,19 +1447,19 @@
         "away": "Ath Bilbao",
         "start": 1797174900000,
         "prices": [
-          3.48,
-          3.66,
-          2.28,
-          1.88,
-          2.09,
-          1.36
+          3.54,
+          3.67,
+          2.25,
+          1.87,
+          2.05,
+          1.34
         ],
         "probabilities": [
-          29,
+          28,
           27,
           44,
           53,
-          48,
+          49,
           74
         ],
         "source": "https://fairxg.com/sport/football/match/la-coruna-vs-ath-bilbao",
@@ -1336,6 +1497,13 @@
           "home": "2RxOow1i",
           "away": "nRluRF0T"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/netherlands/eredivisie/az-alkmaar-nec-nijmegen-19831694",
+          "prices": [
+            1.17,
+            2.2
+          ]
+        },
         "scoreboard": {
           "league": "ned.1",
           "date": "20261213",
@@ -1349,17 +1517,17 @@
         "away": "Monaco",
         "start": 1797178500000,
         "prices": [
-          2.41,
-          3.98,
-          3.0,
+          2.51,
+          3.92,
+          2.89,
           1.56,
           1.59,
           1.19
         ],
         "probabilities": [
-          41,
+          40,
           25,
-          33,
+          35,
           64,
           63,
           84
@@ -1369,6 +1537,13 @@
           "event": "fgg0SmTG",
           "home": "d2nnj1IE",
           "away": "2PIvr8o4"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/rennes-as-monaco-19619759",
+          "prices": [
+            1.4,
+            1.54
+          ]
         },
         "scoreboard": {
           "league": "fra.1",
@@ -1404,6 +1579,13 @@
           "home": "GOvB22xg",
           "away": "W00wmLO0"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/coventry-aston-villa-19619979",
+          "prices": [
+            1.76,
+            1.23
+          ]
+        },
         "scoreboard": {
           "league": "eng.1",
           "date": "20261213",
@@ -1417,17 +1599,17 @@
         "away": "Bayern Munich",
         "start": 1797179400000,
         "prices": [
-          6.32,
-          6.05,
-          1.48,
+          4.98,
+          5.34,
+          1.63,
           1.54,
           1.47,
           1.15
         ],
         "probabilities": [
-          16,
-          17,
-          68,
+          20,
+          19,
+          61,
           65,
           68,
           87
@@ -1437,6 +1619,13 @@
           "event": "Es0CAeCG",
           "home": "hQAtP9Sl",
           "away": "nVp0wiqd"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/germany/bundesliga/tsg-hoffenheim-bayern-munchen-19619980",
+          "prices": [
+            2.13,
+            1.21
+          ]
         },
         "scoreboard": {
           "league": "ger.1",
@@ -1451,17 +1640,17 @@
         "away": "Fiorentina",
         "start": 1797181200000,
         "prices": [
-          5.18,
-          4.37,
-          1.73,
+          6.41,
+          4.67,
+          1.59,
           1.83,
           1.99,
           1.32
         ],
         "probabilities": [
-          19,
-          23,
-          58,
+          16,
+          21,
+          63,
           55,
           50,
           76
@@ -1471,6 +1660,13 @@
           "event": "Mmc3zZb3",
           "home": "6DxlaxHN",
           "away": "Q3A3IbXH"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/parma-fiorentina-19620394",
+          "prices": [
+            2.37,
+            1.1
+          ]
         },
         "scoreboard": {
           "league": "ita.1",
@@ -1485,15 +1681,15 @@
         "away": "Getafe",
         "start": 1797183000000,
         "prices": [
-          1.58,
-          4.67,
-          6.48,
+          1.56,
+          4.72,
+          6.75,
           1.96,
           2.06,
           1.35
         ],
         "probabilities": [
-          63,
+          64,
           21,
           15,
           51,
@@ -1505,6 +1701,13 @@
           "event": "nVrqvDbE",
           "home": "jNvak2f3",
           "away": "dboeiWOt"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/real-sociedad-getafe-19604949",
+          "prices": [
+            1.09,
+            2.44
+          ]
         },
         "scoreboard": {
           "league": "esp.1",
@@ -1519,17 +1722,17 @@
         "away": "Leverkusen",
         "start": 1797186600000,
         "prices": [
-          3.66,
-          4.35,
-          2.01,
+          4.1,
+          4.65,
+          1.85,
           1.53,
           1.57,
           1.19
         ],
         "probabilities": [
-          27,
-          23,
-          50,
+          24,
+          22,
+          54,
           65,
           64,
           84
@@ -1539,6 +1742,13 @@
           "event": "b7mhNYeM",
           "home": "Ig1f1fy3",
           "away": "4jcj2zMd"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/germany/bundesliga/werder-bremen-bayer-leverkusen-19621712",
+          "prices": [
+            1.93,
+            1.25
+          ]
         },
         "scoreboard": {
           "league": "ger.1",
@@ -1574,6 +1784,13 @@
           "home": "AovF1Mia",
           "away": "ppjDR086"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/crystal-palace-man-utd-19622139",
+          "prices": [
+            1.72,
+            1.29
+          ]
+        },
         "scoreboard": {
           "league": "eng.1",
           "date": "20261213",
@@ -1599,7 +1816,7 @@
           11,
           7,
           60,
-          72,
+          71,
           89
         ],
         "source": "https://fairxg.com/sport/football/match/ajax-vs-cambuur",
@@ -1621,9 +1838,9 @@
         "away": "Milan",
         "start": 1797191100000,
         "prices": [
-          2.39,
-          3.66,
-          3.24,
+          2.35,
+          3.69,
+          3.29,
           1.88,
           2.04,
           1.34
@@ -1631,7 +1848,7 @@
         "probabilities": [
           42,
           27,
-          31,
+          30,
           53,
           49,
           75
@@ -1641,6 +1858,13 @@
           "event": "fs5HCV6d",
           "home": "69Dxbc61",
           "away": "8Sa8HInO"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/napoli-ac-milan-19622893",
+          "prices": [
+            1.33,
+            1.61
+          ]
         },
         "scoreboard": {
           "league": "ita.1",
@@ -1655,17 +1879,17 @@
         "away": "Marseille",
         "start": 1797191100000,
         "prices": [
-          2.16,
+          2.22,
           3.91,
-          3.55,
+          3.4,
           1.62,
           1.68,
           1.22
         ],
         "probabilities": [
-          46,
+          45,
           26,
-          28,
+          29,
           62,
           60,
           82
@@ -1675,6 +1899,13 @@
           "event": "n9ab8Syo",
           "home": "2akflumR",
           "away": "SblU3Hee"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/lyon-marseille-19835293",
+          "prices": [
+            1.33,
+            1.65
+          ]
         },
         "scoreboard": {
           "league": "fra.1",
@@ -1689,15 +1920,15 @@
         "away": "Osasuna",
         "start": 1797192000000,
         "prices": [
-          1.16,
-          11.11,
-          20.88,
+          1.15,
+          11.38,
+          21.98,
           1.96,
           1.54,
-          1.17
+          1.18
         ],
         "probabilities": [
-          86,
+          87,
           9,
           5,
           51,
@@ -1724,7 +1955,7 @@
         "start": 1797269400000,
         "prices": [
           1.83,
-          4.18,
+          4.22,
           4.64,
           1.81,
           1.82,
@@ -1744,6 +1975,13 @@
           "home": "8C9JjMXu",
           "away": "d0PJxeie"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/atalanta-genoa-19642155",
+          "prices": [
+            1.2,
+            1.98
+          ]
+        },
         "scoreboard": {
           "league": "ita.1",
           "date": "20261214",
@@ -1757,17 +1995,17 @@
         "away": "Monza",
         "start": 1797277500000,
         "prices": [
-          1.36,
-          6.05,
-          10.28,
+          1.41,
+          5.59,
+          8.99,
           1.9,
           1.69,
           1.23
         ],
         "probabilities": [
-          74,
-          17,
-          10,
+          71,
+          18,
+          11,
           53,
           59,
           82
@@ -1777,6 +2015,13 @@
           "event": "AXyUYLNb",
           "home": "C06aJvIB",
           "away": "4YSMlwj7"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/juventus-monza-19644477",
+          "prices": [
+            1.05,
+            2.94
+          ]
         },
         "scoreboard": {
           "league": "ita.1",
@@ -1812,6 +2057,13 @@
           "home": "S66R0t75",
           "away": "UDg08Ohm"
         },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/hull-tottenham-19644680",
+          "prices": [
+            2.05,
+            1.16
+          ]
+        },
         "scoreboard": {
           "league": "eng.1",
           "date": "20261214",
@@ -1825,9 +2077,9 @@
         "away": "Celta",
         "start": 1797278400000,
         "prices": [
-          2.7,
-          3.43,
-          2.96,
+          2.68,
+          3.4,
+          3.0,
           1.94,
           2.19,
           1.39
@@ -1835,8 +2087,8 @@
         "probabilities": [
           37,
           29,
-          34,
-          52,
+          33,
+          51,
           46,
           72
         ],
@@ -1845,6 +2097,13 @@
           "event": "4O8BPDqL",
           "home": "QFfPdh1J",
           "away": "8pvUZFhf"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/espanyol-celta-19604945",
+          "prices": [
+            1.37,
+            1.47
+          ]
         },
         "scoreboard": {
           "league": "esp.1",
@@ -1865,14 +2124,21 @@
           "away": "EHdgkFvm"
         },
         "league": 12,
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/arca-corum-fk-amed-sk-19790017",
+          "prices": [
+            1.46,
+            1.46
+          ]
+        },
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/arca-corum-fk-amed-sk-19790017",
           "prices": [
+            2.57,
+            3.42,
             2.58,
-            3.45,
-            2.55,
-            1.62,
-            1.75,
+            1.64,
+            1.77,
             1.24
           ]
         }
@@ -1888,13 +2154,20 @@
           "away": "dOlaIG4l"
         },
         "league": 12,
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/erzurumspor-fk-kasimpasa-19805388",
+          "prices": [
+            1.4,
+            1.48
+          ]
+        },
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/erzurumspor-fk-kasimpasa-19805388",
           "prices": [
-            2.48,
-            3.27,
+            2.5,
+            3.25,
             2.77,
-            1.8,
+            1.79,
             2.01,
             1.33
           ]
@@ -1911,15 +2184,22 @@
           "away": "pSc6z7bf"
         },
         "league": 12,
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/alanyaspor-samsunspor-19808131",
+          "prices": [
+            1.38,
+            1.54
+          ]
+        },
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/alanyaspor-samsunspor-19808131",
           "prices": [
             2.35,
-            3.37,
+            3.39,
             2.87,
-            1.72,
-            1.89,
-            1.28
+            1.68,
+            1.84,
+            1.26
           ]
         }
       },
@@ -1937,11 +2217,11 @@
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/eyupspor-galatasaray-19810826",
           "prices": [
-            18.11,
-            7.56,
+            20.06,
+            7.32,
             1.11,
-            1.98,
-            1.33,
+            1.97,
+            1.34,
             1.08
           ]
         }
@@ -1957,12 +2237,19 @@
           "away": "GOPqBIRK"
         },
         "league": 12,
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/kocaelispor-genclerbirligi-19826577",
+          "prices": [
+            1.18,
+            1.99
+          ]
+        },
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/kocaelispor-genclerbirligi-19826577",
           "prices": [
             1.76,
-            3.66,
-            4.36,
+            3.67,
+            4.37,
             1.84,
             1.9,
             1.29
@@ -1980,15 +2267,22 @@
           "away": "YqP5NmC1"
         },
         "league": 12,
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/caykur-rizespor-istanbul-basaksehir-19829064",
+          "prices": [
+            1.37,
+            1.65
+          ]
+        },
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/caykur-rizespor-istanbul-basaksehir-19829064",
           "prices": [
-            2.18,
-            3.8,
-            2.87,
+            2.15,
+            3.83,
+            2.9,
+            1.4,
             1.43,
-            1.46,
-            1.12
+            1.11
           ]
         }
       },
@@ -2003,15 +2297,22 @@
           "away": "YazuCbCE"
         },
         "league": 12,
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/goztepe-konyaspor-19829062",
+          "prices": [
+            1.22,
+            1.84
+          ]
+        },
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/goztepe-konyaspor-19829062",
           "prices": [
-            1.92,
-            3.56,
-            3.71,
-            1.73,
-            1.83,
-            1.26
+            1.9,
+            3.52,
+            3.85,
+            1.78,
+            1.89,
+            1.28
           ]
         }
       },
@@ -2026,15 +2327,22 @@
           "away": "MmsYDc03"
         },
         "league": 12,
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/fenerbahce-trabzonspor-19831859",
+          "prices": [
+            1.22,
+            1.99
+          ]
+        },
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/fenerbahce-trabzonspor-19831859",
           "prices": [
-            1.74,
-            4.15,
-            3.92,
+            1.76,
+            4.12,
+            3.85,
             1.43,
-            1.4,
-            1.1
+            1.41,
+            1.11
           ]
         }
       },
@@ -2049,13 +2357,20 @@
           "away": "IDmErJCR"
         },
         "league": 12,
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/turkey/super-league/gaziantep-fk-besiktas-19853541",
+          "prices": [
+            2.52,
+            1.1
+          ]
+        },
         "backup": {
           "source": "https://sportbet.one/sports/soccer/turkey/super-league/gaziantep-fk-besiktas-19853541",
           "prices": [
-            5.47,
-            4.61,
+            5.61,
+            4.54,
             1.48,
-            1.61,
+            1.62,
             1.48,
             1.14
           ]
@@ -2063,6 +2378,6 @@
       }
     ],
     "source": "FairXG",
-    "generated_at": "2026-12-08T15:03:23.515079+00:00"
+    "generated_at": "2026-12-11T00:11:00.412189+00:00"
   }
 ]
