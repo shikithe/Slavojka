@@ -1,1 +1,32 @@
-Dnevna ponuda je prazna — čeka ESPN preuzimanje poslije 09:00 Sarajevo.
+FAIRXG DAILY LIST | 2026-12-12
+Covered ESPN matches: 29/40
+FIXTURE | 1 | X | 2 | 3+ | GG | NG | RANKED MARKET | EV %
+Málaga - Barcelona | 4.0 | 7.0 | 88.0 | 80.0 | 55.0 | 45.0 | 2 | 0.32
+Eyupspor - Galatasaray | 5.0 | 10.0 | 85.0 | 63.0 | 54.0 | 46.0 | 2 | -3.95
+VfB Stuttgart - 1. FC Union Berlin | 71.0 | 16.0 | 12.0 | 65.0 | 60.0 | 40.0 | 1 | 2.24
+Paris Saint-Germain - Paris FC | 69.0 | 17.0 | 13.0 | 57.0 | 56.0 | 44.0 | 1 | 1.43
+Borussia Dortmund - FC Augsburg | 65.0 | 18.0 | 17.0 | 60.0 | 61.0 | 39.0 | 1 | 3.35
+Vancouver Whitecaps - St. Louis CITY SC | 63.0 | 20.0 | 17.0 | 64.0 | 58.0 | 42.0 | 3+ | -0.16
+Manchester City - Chelsea | 62.0 | 20.0 | 18.0 | 60.0 | 59.0 | 41.0 | 1 | 1.68
+Como - Bologna | 62.0 | 22.0 | 15.0 | 47.0 | 49.0 | 51.0 | 1 | 1.06
+Heerenveen - Go Ahead Eagles | 58.0 | 21.0 | 21.0 | 68.0 | 64.0 | 36.0 | 3+ | -5.48
+Dundee United - St Mirren | 60.0 | 20.0 | 19.0 | 57.0 | 56.0 | 44.0 | NG | 15.72
+Brest - Troyes | 56.0 | 24.0 | 20.0 | 53.0 | 54.0 | 46.0 | 1 | 3.6
+Liverpool - Leeds United | 53.0 | 24.0 | 22.0 | 50.0 | 54.0 | 46.0 | 1 | 5.47
+Cagliari - Venezia | 37.0 | 29.0 | 34.0 | 50.0 | 54.0 | 46.0 | 3+ | 8.0
+Maritimo - Rio Ave | 46.0 | 27.0 | 26.0 | 52.0 | 56.0 | 44.0 | 3+ | 5.56
+Borussia Mönchengladbach - Eintracht Frankfurt | 32.0 | 23.0 | 44.0 | 66.0 | 67.0 | 33.0 | 3+ | -8.26
+RAAL La Louvière - Antwerp | 41.0 | 27.0 | 32.0 | 54.0 | 58.0 | 42.0 | 3+ | 3.14
+Angers - Strasbourg | 24.0 | 24.0 | 52.0 | 56.0 | 57.0 | 43.0 | 2 | 2.44
+Kilmarnock - Dundee | 51.0 | 24.0 | 25.0 | 61.0 | 61.0 | 39.0 | 3+ | -6.67
+Lecce - Sassuolo | 37.0 | 27.0 | 36.0 | 54.0 | 55.0 | 45.0 | 3+ | -0.1
+Levante - Alavés | 36.0 | 28.0 | 36.0 | 51.0 | 55.0 | 45.0 | 3+ | 0.98
+SC Paderborn 07 - SV Elversberg | 42.0 | 24.0 | 34.0 | 56.0 | 59.0 | 41.0 | NG | 10.29
+Falkirk - Aberdeen | 40.0 | 26.0 | 33.0 | 53.0 | 56.0 | 44.0 | 3+ | -3.54
+Nice - Lens | 41.0 | 25.0 | 33.0 | 56.0 | 59.0 | 41.0 | 3+ | -6.48
+Alanyaspor - Samsunspor | 41.0 | 27.0 | 32.0 | 51.0 | 54.0 | 46.0 | 3+ | -3.61
+Fulham - Brentford | 31.0 | 26.0 | 43.0 | 49.0 | 54.0 | 46.0 | NG | -0.18
+Le Havre AC - Le Mans | 34.0 | 27.0 | 39.0 | 49.0 | 54.0 | 46.0 | NG | -1.1
+Ipswich Town - Newcastle United | 26.0 | 25.0 | 49.0 | 54.0 | 58.0 | 42.0 | None | None
+Estoril - Santa Clara | 33.0 | 29.0 | 38.0 | 44.0 | 49.0 | 51.0 | None | None
+New England Revolution - Charlotte FC | 47.0 | 26.0 | 28.0 | 57.0 | 60.0 | 40.0 | None | None

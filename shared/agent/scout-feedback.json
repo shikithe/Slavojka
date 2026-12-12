@@ -1,5 +1,36 @@
 {
-  "date": "2026-12-08",
-  "feedback": "WAIT_ESPN",
-  "status": "waiting"
+  "date": "2026-12-12",
+  "model": "FairXG",
+  "source_fingerprint": "4c86533413b468b0677a8419c15cdf7a805db0c2f1828138eca62b0a5314a458",
+  "generated_at_utc": "2026-12-12T08:29:20.060452+00:00",
+  "coverage": {
+    "espn_total": 40,
+    "matched": 29,
+    "unmatched": 11,
+    "competition_errors": {
+      "arg.1": "competition_not_mapped"
+    },
+    "full": false
+  },
+  "identity_checks": {
+    "status": "SECOND_PASS_COMPLETE",
+    "first_pass_checked": 40,
+    "first_pass_matched": 0,
+    "second_pass_attempted": 39,
+    "second_pass_matched": 0,
+    "unmatched_after_second_pass": 11,
+    "third_pass_attempted": 39,
+    "third_pass_matched": 29,
+    "unmatched_after_third_pass": 11,
+    "registry_attempted": 10,
+    "registry_matched": 0,
+    "unmatched_after_registry": 11,
+    "checked_unique_source_urls": true,
+    "verification_basis": "league + UTC/local date + ordered teams + explicit or validated provider aliases",
+    "validation_complete": true
+  },
+  "feedback": "FAIRXG_LIST_READY",
+  "status": "partial",
+  "all_fixtures_evaluated": 29,
+  "market_probabilities": 174
 }
