@@ -1,5 +1,851 @@
 {
-  "date": "2026-12-08",
-  "fixtures": [],
-  "publication_allowed": false
+  "date": "2026-12-12",
+  "expires_at": "2026-12-13T08:59:00+01:00",
+  "publication_allowed": true,
+  "fixtures": [
+    {
+      "fixture_id": "espn:football:tur.1:401888221",
+      "datetime": "2026-12-12T10:30:00Z",
+      "match": "Erzurum BB - Kasimpasa",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/erzurumspor-kasimpasa-super-lig-turkiye-959571"
+      ],
+      "home_odds": 2.59,
+      "draw_odds": 3.44,
+      "away_odds": 2.83,
+      "over25_odds": 2.08,
+      "btts_yes_odds": 1.76,
+      "btts_no_odds": 1.96
+    },
+    {
+      "fixture_id": "espn:football:tur.1:401888226",
+      "datetime": "2026-12-12T13:00:00Z",
+      "match": "Alanyaspor - Samsunspor",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/alanyaspor-samsunspor-super-lig-turkiye-959572"
+      ],
+      "home_odds": 2.41,
+      "draw_odds": 3.61,
+      "away_odds": 2.95,
+      "over25_odds": 1.89,
+      "btts_yes_odds": 1.65,
+      "btts_no_odds": 2.11
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882771",
+      "datetime": "2026-12-12T13:00:00Z",
+      "match": "Levante - Alavés",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/levante-deportivo-alaves-primera-division-spain-959518"
+      ],
+      "home_odds": 2.81,
+      "draw_odds": 3.5,
+      "away_odds": 2.68,
+      "over25_odds": 1.98,
+      "btts_yes_odds": 1.69,
+      "btts_no_odds": 2.07
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874820",
+      "datetime": "2026-12-12T14:00:00Z",
+      "match": "Cagliari - Venezia",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/cagliari-venezia-serie-a-italy-959527"
+      ],
+      "home_odds": 2.96,
+      "draw_odds": 3.3,
+      "away_odds": 2.67,
+      "over25_odds": 2.16,
+      "btts_yes_odds": 1.78,
+      "btts_no_odds": 1.95
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884709",
+      "datetime": "2026-12-12T14:30:00Z",
+      "match": "Borussia Dortmund - FC Augsburg",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/borussia-dortmund-augsburg-bundesliga-germany-959522"
+      ],
+      "home_odds": 1.59,
+      "draw_odds": 4.93,
+      "away_odds": 5.49,
+      "over25_odds": 1.39,
+      "btts_yes_odds": 1.44,
+      "btts_no_odds": 2.61
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884703",
+      "datetime": "2026-12-12T14:30:00Z",
+      "match": "FC Cologne - RB Leipzig",
+      "bookmakers_by_field": {},
+      "source_urls": [],
+      "home_odds": null,
+      "draw_odds": null,
+      "away_odds": null,
+      "over25_odds": null,
+      "btts_yes_odds": null,
+      "btts_no_odds": null
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884701",
+      "datetime": "2026-12-12T14:30:00Z",
+      "match": "SC Paderborn 07 - SV Elversberg",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/paderborn-elversberg-bundesliga-germany-959524"
+      ],
+      "home_odds": 2.48,
+      "draw_odds": 3.9,
+      "away_odds": 2.82,
+      "over25_odds": 1.5,
+      "btts_yes_odds": 1.42,
+      "btts_no_odds": 2.69
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884708",
+      "datetime": "2026-12-12T14:30:00Z",
+      "match": "VfB Stuttgart - 1. FC Union Berlin",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/stuttgart-union-berlin-bundesliga-germany-959525"
+      ],
+      "home_odds": 1.44,
+      "draw_odds": 5.6,
+      "away_odds": 7.04,
+      "over25_odds": 1.39,
+      "btts_yes_odds": 1.55,
+      "btts_no_odds": 2.32
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878313",
+      "datetime": "2026-12-12T15:00:00Z",
+      "match": "Dundee United - St Mirren",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/dundee-united-saint-mirren-premiership-scotland-959584"
+      ],
+      "home_odds": 1.64,
+      "draw_odds": 4.33,
+      "away_odds": 4.4,
+      "over25_odds": 1.35,
+      "btts_yes_odds": 1.43,
+      "btts_no_odds": 2.63
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878312",
+      "datetime": "2026-12-12T15:00:00Z",
+      "match": "Falkirk - Aberdeen",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/falkirk-aberdeen-premiership-scotland-959585"
+      ],
+      "home_odds": 2.36,
+      "draw_odds": 3.32,
+      "away_odds": 2.9,
+      "over25_odds": 1.82,
+      "btts_yes_odds": 1.63,
+      "btts_no_odds": 2.14
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879206",
+      "datetime": "2026-12-12T15:00:00Z",
+      "match": "Fulham - Brentford",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/fulham-brentford-premier-league-england-959514"
+      ],
+      "home_odds": 3.29,
+      "draw_odds": 3.57,
+      "away_odds": 2.32,
+      "over25_odds": 1.88,
+      "btts_yes_odds": 1.63,
+      "btts_no_odds": 2.17
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878744",
+      "datetime": "2026-12-12T15:00:00Z",
+      "match": "Ipswich Town - Newcastle United",
+      "bookmakers_by_field": {},
+      "source_urls": [],
+      "home_odds": null,
+      "draw_odds": null,
+      "away_odds": null,
+      "over25_odds": null,
+      "btts_yes_odds": null,
+      "btts_no_odds": null
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878923",
+      "datetime": "2026-12-12T15:00:00Z",
+      "match": "KV Kortrijk - Lommel SK",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/kortrijk-lommel-pro-league-belgium-959580"
+      ],
+      "home_odds": 2.17,
+      "draw_odds": 3.69,
+      "away_odds": 3.18,
+      "over25_odds": 1.63,
+      "btts_yes_odds": 1.5,
+      "btts_no_odds": 2.42
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878310",
+      "datetime": "2026-12-12T15:00:00Z",
+      "match": "Kilmarnock - Dundee",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/kilmarnock-dundee-fc-premiership-scotland-959586"
+      ],
+      "home_odds": 1.89,
+      "draw_odds": 3.7,
+      "away_odds": 3.7,
+      "over25_odds": 1.53,
+      "btts_yes_odds": 1.52,
+      "btts_no_odds": 2.37
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878743",
+      "datetime": "2026-12-12T15:00:00Z",
+      "match": "Liverpool - Leeds United",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/liverpool-leeds-premier-league-england-959516"
+      ],
+      "home_odds": 1.99,
+      "draw_odds": 3.78,
+      "away_odds": 4.02,
+      "over25_odds": 1.81,
+      "btts_yes_odds": 1.63,
+      "btts_no_odds": 2.17
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882767",
+      "datetime": "2026-12-12T15:15:00Z",
+      "match": "Villarreal - Rayo Vallecano",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/villarreal-rayo-vallecano-primera-division-spain-959519"
+      ],
+      "home_odds": 1.71,
+      "draw_odds": 4.42,
+      "away_odds": 4.93,
+      "over25_odds": 1.53,
+      "btts_yes_odds": 1.53,
+      "btts_no_odds": 2.36
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885373",
+      "datetime": "2026-12-12T15:30:00Z",
+      "match": "Estoril - Santa Clara",
+      "bookmakers_by_field": {},
+      "source_urls": [],
+      "home_odds": null,
+      "draw_odds": null,
+      "away_odds": null,
+      "over25_odds": null,
+      "btts_yes_odds": null,
+      "btts_no_odds": null
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875516",
+      "datetime": "2026-12-12T15:30:00Z",
+      "match": "FC Utrecht - Fortuna Sittard",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/fc-utrecht-fortuna-sittard-eredivisie-netherlands-959535"
+      ],
+      "home_odds": 1.7,
+      "draw_odds": 4.18,
+      "away_odds": 4.65,
+      "over25_odds": 1.54,
+      "btts_yes_odds": 1.53,
+      "btts_no_odds": 2.35
+    },
+    {
+      "fixture_id": "espn:football:tur.1:401888227",
+      "datetime": "2026-12-12T16:00:00Z",
+      "match": "Eyupspor - Galatasaray",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/eyupspor-galatasaray-super-lig-turkiye-959573"
+      ],
+      "home_odds": 20.0,
+      "draw_odds": 10.0,
+      "away_odds": 1.13,
+      "over25_odds": 1.33,
+      "btts_yes_odds": 1.94,
+      "btts_no_odds": 1.77
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876370",
+      "datetime": "2026-12-12T16:15:00Z",
+      "match": "Paris Saint-Germain - Paris FC",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/paris-saint-germain-paris-fc-ligue-1-france-959530"
+      ],
+      "home_odds": 1.47,
+      "draw_odds": 5.28,
+      "away_odds": 6.76,
+      "over25_odds": 1.47,
+      "btts_yes_odds": 1.6,
+      "btts_no_odds": 2.22
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874982",
+      "datetime": "2026-12-12T17:00:00Z",
+      "match": "Lecce - Sassuolo",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/lecce-sassuolo-serie-a-italy-959528"
+      ],
+      "home_odds": 2.65,
+      "draw_odds": 3.65,
+      "away_odds": 2.75,
+      "over25_odds": 1.85,
+      "btts_yes_odds": 1.6,
+      "btts_no_odds": 2.22
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878922",
+      "datetime": "2026-12-12T17:15:00Z",
+      "match": "RAAL La Louvière - Antwerp",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/raal-la-louviere-royal-antwerp-pro-league-belgium-959581"
+      ],
+      "home_odds": 2.4,
+      "draw_odds": 3.41,
+      "away_odds": 2.96,
+      "over25_odds": 1.91,
+      "btts_yes_odds": 1.67,
+      "btts_no_odds": 2.08
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884705",
+      "datetime": "2026-12-12T17:30:00Z",
+      "match": "Borussia Mönchengladbach - Eintracht Frankfurt",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/borussia-m-gladbach-eintracht-frankfurt-bundesliga-germany-959526"
+      ],
+      "home_odds": 3.02,
+      "draw_odds": 4.03,
+      "away_odds": 2.29,
+      "over25_odds": 1.39,
+      "btts_yes_odds": 1.34,
+      "btts_no_odds": 3.04
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878742",
+      "datetime": "2026-12-12T17:30:00Z",
+      "match": "Manchester City - Chelsea",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/manchester-city-chelsea-premier-league-england-959517"
+      ],
+      "home_odds": 1.64,
+      "draw_odds": 4.62,
+      "away_odds": 5.28,
+      "over25_odds": 1.45,
+      "btts_yes_odds": 1.49,
+      "btts_no_odds": 2.48
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882770",
+      "datetime": "2026-12-12T17:30:00Z",
+      "match": "Málaga - Barcelona",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/malaga-barcelona-primera-division-spain-959520"
+      ],
+      "home_odds": 20.0,
+      "draw_odds": 10.7,
+      "away_odds": 1.14,
+      "over25_odds": 1.21,
+      "btts_yes_odds": 1.8,
+      "btts_no_odds": 1.92
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875513",
+      "datetime": "2026-12-12T17:45:00Z",
+      "match": "Heerenveen - Go Ahead Eagles",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/heerenveen-go-ahead-eagles-eredivisie-netherlands-959536"
+      ],
+      "home_odds": 1.66,
+      "draw_odds": 4.38,
+      "away_odds": 4.74,
+      "over25_odds": 1.39,
+      "btts_yes_odds": 1.42,
+      "btts_no_odds": 2.66
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885371",
+      "datetime": "2026-12-12T18:00:00Z",
+      "match": "Maritimo - Rio Ave",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/maritimo-rio-ave-primeira-liga-portugal-959575"
+      ],
+      "home_odds": 2.1,
+      "draw_odds": 3.59,
+      "away_odds": 3.63,
+      "over25_odds": 2.03,
+      "btts_yes_odds": 1.77,
+      "btts_no_odds": 1.95
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876376",
+      "datetime": "2026-12-12T19:45:00Z",
+      "match": "Angers - Strasbourg",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/angers-strasbourg-ligue-1-france-959531"
+      ],
+      "home_odds": 3.96,
+      "draw_odds": 3.91,
+      "away_odds": 1.97,
+      "over25_odds": 1.74,
+      "btts_yes_odds": 1.59,
+      "btts_no_odds": 2.24
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876374",
+      "datetime": "2026-12-12T19:45:00Z",
+      "match": "Brest - Troyes",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/brest-troyes-ligue-1-france-959532"
+      ],
+      "home_odds": 1.85,
+      "draw_odds": 3.92,
+      "away_odds": 4.57,
+      "over25_odds": 1.89,
+      "btts_yes_odds": 1.73,
+      "btts_no_odds": 2.02
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874821",
+      "datetime": "2026-12-12T19:45:00Z",
+      "match": "Como - Bologna",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/como-bologna-serie-a-italy-959529"
+      ],
+      "home_odds": 1.63,
+      "draw_odds": 4.22,
+      "away_odds": 6.14,
+      "over25_odds": 1.84,
+      "btts_yes_odds": 1.8,
+      "btts_no_odds": 1.92
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876373",
+      "datetime": "2026-12-12T19:45:00Z",
+      "match": "Le Havre AC - Le Mans",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/le-havre-le-mans-ligue-1-france-959533"
+      ],
+      "home_odds": 2.94,
+      "draw_odds": 3.41,
+      "away_odds": 2.62,
+      "over25_odds": 1.94,
+      "btts_yes_odds": 1.64,
+      "btts_no_odds": 2.15
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876371",
+      "datetime": "2026-12-12T19:45:00Z",
+      "match": "Nice - Lens",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/nice-lens-ligue-1-france-959534"
+      ],
+      "home_odds": 2.42,
+      "draw_odds": 3.75,
+      "away_odds": 2.99,
+      "over25_odds": 1.67,
+      "btts_yes_odds": 1.49,
+      "btts_no_odds": 2.48
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878921",
+      "datetime": "2026-12-12T19:45:00Z",
+      "match": "Waasland-Beveren - Cercle Brugge KSV",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/sk-beveren-cercle-brugge-pro-league-belgium-959582"
+      ],
+      "home_odds": 2.4,
+      "draw_odds": 3.57,
+      "away_odds": 2.85,
+      "over25_odds": 1.74,
+      "btts_yes_odds": 1.56,
+      "btts_no_odds": 2.28
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878920",
+      "datetime": "2026-12-12T19:45:00Z",
+      "match": "Zulte-Waregem - Standard Liege",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/zulte-waregem-standard-liege-pro-league-belgium-959583"
+      ],
+      "home_odds": 2.61,
+      "draw_odds": 3.49,
+      "away_odds": 2.65,
+      "over25_odds": 1.76,
+      "btts_yes_odds": 1.56,
+      "btts_no_odds": 2.28
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875515",
+      "datetime": "2026-12-12T20:00:00Z",
+      "match": "PEC Zwolle - Excelsior",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/fc-zwolle-excelsior-eredivisie-netherlands-959537"
+      ],
+      "home_odds": 2.24,
+      "draw_odds": 3.53,
+      "away_odds": 3.2,
+      "over25_odds": 1.74,
+      "btts_yes_odds": 1.56,
+      "btts_no_odds": 2.28
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882775",
+      "datetime": "2026-12-12T20:00:00Z",
+      "match": "Real Betis - Racing Santander",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/real-betis-racing-santander-primera-division-spain-959521"
+      ],
+      "home_odds": 1.5,
+      "draw_odds": 5.29,
+      "away_odds": 6.26,
+      "over25_odds": 1.3,
+      "btts_yes_odds": 1.39,
+      "btts_no_odds": 2.81
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885372",
+      "datetime": "2026-12-12T20:30:00Z",
+      "match": "Gil Vicente - Sporting CP",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/gil-vicente-sporting-cp-primeira-liga-portugal-959576"
+      ],
+      "home_odds": 4.79,
+      "draw_odds": 3.88,
+      "away_odds": 1.77,
+      "over25_odds": 1.96,
+      "btts_yes_odds": 1.83,
+      "btts_no_odds": 1.87
+    },
+    {
+      "fixture_id": "espn:football:arg.1:401938808",
+      "datetime": "2026-12-12T22:00:00Z",
+      "match": "Rosario Central - River Plate",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/rosario-central-river-plate-playoff-argentina-960067"
+      ],
+      "home_odds": 4.18,
+      "draw_odds": 3.39,
+      "away_odds": 1.93,
+      "over25_odds": 2.33,
+      "btts_yes_odds": 2.03,
+      "btts_no_odds": 1.7
+    },
+    {
+      "fixture_id": "espn:football:usa.1:401938766",
+      "datetime": "2026-12-12T23:30:00Z",
+      "match": "New England Revolution - Charlotte FC",
+      "bookmakers_by_field": {},
+      "source_urls": [],
+      "home_odds": null,
+      "draw_odds": null,
+      "away_odds": null,
+      "over25_odds": null,
+      "btts_yes_odds": null,
+      "btts_no_odds": null
+    },
+    {
+      "fixture_id": "espn:football:usa.1:401938810",
+      "datetime": "2026-12-13T02:00:00Z",
+      "match": "Vancouver Whitecaps - St. Louis CITY SC",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/vancouver-whitecaps-st-louis-city-playoff-usa-959873"
+      ],
+      "home_odds": 1.6,
+      "draw_odds": 4.49,
+      "away_odds": 5.47,
+      "over25_odds": 1.56,
+      "btts_yes_odds": 1.64,
+      "btts_no_odds": 2.13
+    }
+  ]
 }
