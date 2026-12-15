@@ -34,18 +34,20 @@ def market(html, title):
     return sections[0] if len(sections) == 1 else ''
 
 
-def span_text(html, class_name):
-    match = re.search(r'<span class="[^"]*\b' + class_name + r'\b[^"]*">([^<]+)', html)
+def span_text(html, slot, legacy_class):
+    match = re.search(r'<span\b[^>]*\bdata-slot="' + slot + r'"[^>]*>([^<]+)', html)
+    if not match:
+        match = re.search(r'<span\b[^>]*\bclass="[^"]*\b' + legacy_class + r'\b[^"]*"[^>]*>([^<]+)', html)
     return unescape(match[1]).strip() if match else ''
 
 
 def selections(html):
     choices = []
     for attributes, content in re.findall(r'<button\b([^>]*)>(.*?)</button>', html, re.S):
-        if 'class="bet-button ' not in attributes:
+        if 'data-slot="odds-button"' not in attributes and 'class="bet-button ' not in attributes:
             continue
-        name = span_text(content, 'text-bet-name')
-        raw = span_text(content, 'bet-odd-text')
+        name = span_text(content, 'odds-button-label', 'text-bet-name')
+        raw = span_text(content, 'odds-button-price', 'bet-odd-text')
         price = float(raw) if re.fullmatch(r'\d{1,6}(?:\.\d{1,3})?', raw) else None
         disabled = re.search(r'\s(?:disabled(?:\s|=|$)|aria-disabled="true")', attributes)
         choices.append((name, price if not disabled and price is not None and price > 1 else None))
