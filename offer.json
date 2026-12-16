@@ -314,8 +314,8 @@
       "double_chance": {
         "source": "https://sportbet.one/sports/soccer/uefa-conference-league/league-phase/inter-club-de-escaldes-agf-aarhus-19298047",
         "prices": [
-          2.31,
-          1.15
+          2.43,
+          1.12
         ]
       },
       "backup": {
@@ -324,8 +324,8 @@
           null,
           null,
           null,
-          1.65,
-          1.57,
+          1.67,
+          1.56,
           1.17
         ]
       }
@@ -452,7 +452,7 @@
       },
       "league": 11,
       "prices": [
-        1.03,
+        1.036,
         17.0,
         41.0,
         null,
@@ -733,5 +733,5 @@
     }
   ],
   "source": "FairXG",
-  "generated_at": "2026-12-15T22:59:38.449651+00:00"
+  "generated_at": "2026-12-16T03:30:18.579370+00:00"
 }
