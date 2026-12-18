@@ -1,152 +1,72 @@
 {
-  "date": "2026-12-17",
-  "generated_at_utc": "2026-12-17T13:41:18.177502+00:00",
-  "window_start_utc": "2026-12-17T09:00:00+00:00",
-  "window_end_utc": "2026-12-18T08:00:00+00:00",
-  "expires_at_utc": "2026-12-18T08:00:00+00:00",
+  "date": "2026-12-18",
+  "generated_at_utc": "2026-12-18T14:44:33.340028+00:00",
+  "window_start_utc": "2026-12-18T09:00:00+00:00",
+  "window_end_utc": "2026-12-19T08:00:00+00:00",
+  "expires_at_utc": "2026-12-19T08:00:00+00:00",
   "football_candidates": [
     {
-      "fixture_id": "espn:football:uefa.europa.conf:401915731",
-      "home": "Ajax Amsterdam",
-      "away": "Getafe",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
+      "fixture_id": "espn:football:tur.1:401888363",
+      "home": "Amed SFK",
+      "away": "Goztepe",
+      "league": "tur.1",
+      "start_utc": "2026-12-18T17:00:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:uefa.europa.conf:401915627",
-      "home": "AS Monaco",
-      "away": "Lincoln Red Imps",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
+      "fixture_id": "espn:football:tur.1:401888219",
+      "home": "Kasimpasa",
+      "away": "Fenerbahce",
+      "league": "tur.1",
+      "start_utc": "2026-12-18T17:00:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:uefa.europa.conf:401915626",
-      "home": "Atalanta",
-      "away": "Mjällby AIF",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
+      "fixture_id": "espn:football:ita.1:401875016",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "league": "ita.1",
+      "start_utc": "2026-12-18T17:30:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:uefa.europa.conf:401915623",
-      "home": "Borac Banja Luka",
-      "away": "Riga FC",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
+      "fixture_id": "espn:football:ned.1:401875503",
+      "home": "Telstar",
+      "away": "Willem II",
+      "league": "ned.1",
+      "start_utc": "2026-12-18T19:00:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:uefa.europa.conf:401915614",
-      "home": "Braga",
-      "away": "Egnatia",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
+      "fixture_id": "espn:football:ger.1:401884700",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "league": "ger.1",
+      "start_utc": "2026-12-18T19:30:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:uefa.europa.conf:401915615",
-      "home": "CSKA Sofia",
-      "away": "FC Thun",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
+      "fixture_id": "espn:football:ita.1:401874996",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "league": "ita.1",
+      "start_utc": "2026-12-18T19:45:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:uefa.europa.conf:401915625",
-      "home": "FC Lugano",
-      "away": "Sint-Truidense",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
+      "fixture_id": "espn:football:bel.1:401878914",
+      "home": "Antwerp",
+      "away": "OH Leuven",
+      "league": "bel.1",
+      "start_utc": "2026-12-18T19:45:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:uefa.europa.conf:401915730",
-      "home": "FC Midtjylland",
-      "away": "Hajduk Split",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915729",
-      "home": "FC Nordsjælland",
-      "away": "KuPS Kuopio",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915624",
-      "home": "FC Twente",
-      "away": "Kairat Almaty",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915619",
-      "home": "Inter D'Escaldes",
-      "away": "AGF",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915621",
-      "home": "Jablonec",
-      "away": "Iberia 1999",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915618",
-      "home": "KAA Gent",
-      "away": "SK Brann",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915620",
-      "home": "Kauno Zalgiris",
-      "away": "SC Freiburg",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915617",
-      "home": "Pafos",
-      "away": "Heart of Midlothian",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915616",
-      "home": "Panathinaikos",
-      "away": "Brighton & Hove Albion",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915622",
-      "home": "Red Star Belgrade",
-      "away": "Trabzonspor",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:uefa.europa.conf:401915613",
-      "home": "Universitatea Craiova",
-      "away": "F.C. København",
-      "league": "uefa.europa.conf",
-      "start_utc": "2026-12-17T20:00:00Z",
+      "fixture_id": "espn:football:usa.1:401938809",
+      "home": "Vancouver Whitecaps",
+      "away": "New England Revolution",
+      "league": "usa.1",
+      "start_utc": "2026-12-19T02:00:00Z",
       "sport": "football"
     }
   ],
