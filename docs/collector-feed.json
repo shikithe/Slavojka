@@ -1,72 +1,240 @@
 {
-  "date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T14:44:33.340028+00:00",
-  "window_start_utc": "2026-12-18T09:00:00+00:00",
-  "window_end_utc": "2026-12-19T08:00:00+00:00",
-  "expires_at_utc": "2026-12-19T08:00:00+00:00",
+  "date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T13:37:42.119501+00:00",
+  "window_start_utc": "2026-12-19T09:00:00+00:00",
+  "window_end_utc": "2026-12-20T08:00:00+00:00",
+  "expires_at_utc": "2026-12-20T08:00:00+00:00",
   "football_candidates": [
     {
-      "fixture_id": "espn:football:tur.1:401888363",
-      "home": "Amed SFK",
-      "away": "Goztepe",
-      "league": "tur.1",
-      "start_utc": "2026-12-18T17:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:tur.1:401888219",
-      "home": "Kasimpasa",
-      "away": "Fenerbahce",
-      "league": "tur.1",
-      "start_utc": "2026-12-18T17:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:ita.1:401875016",
-      "home": "Frosinone",
-      "away": "Lazio",
+      "fixture_id": "espn:football:ita.1:401874973",
+      "home": "Sassuolo",
+      "away": "Parma",
       "league": "ita.1",
-      "start_utc": "2026-12-18T17:30:00Z",
+      "start_utc": "2026-12-19T14:00:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:ned.1:401875503",
-      "home": "Telstar",
-      "away": "Willem II",
-      "league": "ned.1",
-      "start_utc": "2026-12-18T19:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:ger.1:401884700",
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
+      "fixture_id": "espn:football:ger.1:401884698",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
       "league": "ger.1",
-      "start_utc": "2026-12-18T19:30:00Z",
+      "start_utc": "2026-12-19T14:30:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:ita.1:401874996",
-      "home": "Lecce",
-      "away": "Internazionale",
-      "league": "ita.1",
-      "start_utc": "2026-12-18T19:45:00Z",
+      "fixture_id": "espn:football:ger.1:401884696",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "league": "ger.1",
+      "start_utc": "2026-12-19T14:30:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:bel.1:401878914",
-      "home": "Antwerp",
-      "away": "OH Leuven",
+      "fixture_id": "espn:football:ger.1:401884695",
+      "home": "Mainz",
+      "away": "FC Cologne",
+      "league": "ger.1",
+      "start_utc": "2026-12-19T14:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884692",
+      "home": "SV Elversberg",
+      "away": "Hamburg SV",
+      "league": "ger.1",
+      "start_utc": "2026-12-19T14:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878740",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "league": "eng.1",
+      "start_utc": "2026-12-19T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879201",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "league": "eng.1",
+      "start_utc": "2026-12-19T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879199",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "league": "eng.1",
+      "start_utc": "2026-12-19T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878915",
+      "home": "Waasland-Beveren",
+      "away": "KV Mechelen",
       "league": "bel.1",
-      "start_utc": "2026-12-18T19:45:00Z",
+      "start_utc": "2026-12-19T15:00:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:usa.1:401938809",
-      "home": "Vancouver Whitecaps",
-      "away": "New England Revolution",
-      "league": "usa.1",
-      "start_utc": "2026-12-19T02:00:00Z",
+      "fixture_id": "espn:football:sco.1:401878307",
+      "home": "Dundee United",
+      "away": "Kilmarnock",
+      "league": "sco.1",
+      "start_utc": "2026-12-19T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878306",
+      "home": "Hibernian",
+      "away": "St Johnstone",
+      "league": "sco.1",
+      "start_utc": "2026-12-19T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878305",
+      "home": "Motherwell",
+      "away": "Dundee",
+      "league": "sco.1",
+      "start_utc": "2026-12-19T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878303",
+      "home": "St Mirren",
+      "away": "Falkirk",
+      "league": "sco.1",
+      "start_utc": "2026-12-19T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882757",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "league": "esp.1",
+      "start_utc": "2026-12-19T15:15:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875511",
+      "home": "Excelsior",
+      "away": "AZ Alkmaar",
+      "league": "ned.1",
+      "start_utc": "2026-12-19T15:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:tur.1:401888216",
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "league": "tur.1",
+      "start_utc": "2026-12-19T16:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875044",
+      "home": "AC Milan",
+      "away": "Como",
+      "league": "ita.1",
+      "start_utc": "2026-12-19T17:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878913",
+      "home": "Cercle Brugge KSV",
+      "away": "Zulte-Waregem",
+      "league": "bel.1",
+      "start_utc": "2026-12-19T17:15:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879200",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "league": "eng.1",
+      "start_utc": "2026-12-19T17:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882760",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "league": "esp.1",
+      "start_utc": "2026-12-19T17:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884699",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "league": "ger.1",
+      "start_utc": "2026-12-19T17:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875508",
+      "home": "Fortuna Sittard",
+      "away": "Sparta Rotterdam",
+      "league": "ned.1",
+      "start_utc": "2026-12-19T17:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885366",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "league": "por.1",
+      "start_utc": "2026-12-19T18:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874813",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "league": "ita.1",
+      "start_utc": "2026-12-19T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878911",
+      "home": "Lommel SK",
+      "away": "RAAL La Louvière",
+      "league": "bel.1",
+      "start_utc": "2026-12-19T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878912",
+      "home": "Royal Charleroi SC",
+      "away": "Racing Genk",
+      "league": "bel.1",
+      "start_utc": "2026-12-19T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882762",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "league": "esp.1",
+      "start_utc": "2026-12-19T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875510",
+      "home": "FC Utrecht",
+      "away": "Heerenveen",
+      "league": "ned.1",
+      "start_utc": "2026-12-19T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885364",
+      "home": "Arouca",
+      "away": "Casa Pia",
+      "league": "por.1",
+      "start_utc": "2026-12-19T20:30:00Z",
       "sport": "football"
     }
   ],
