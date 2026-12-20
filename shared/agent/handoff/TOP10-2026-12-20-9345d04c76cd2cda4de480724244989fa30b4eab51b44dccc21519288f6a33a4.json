@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "feedback": "TOP10_READY",
+  "feedback_id": "TOP10-2026-12-20-9345d04c76cd2cda4de480724244989fa30b4eab51b44dccc21519288f6a33a4",
+  "identity_matching": "SECOND_PASS_COMPLETE",
+  "source_fingerprint": "9345d04c76cd2cda4de480724244989fa30b4eab51b44dccc21519288f6a33a4",
+  "fixture_ids": [
+    "espn:football:eng.1:401879204",
+    "espn:football:ita.1:401875045",
+    "espn:football:esp.1:401882764",
+    "espn:football:ita.1:401874777",
+    "espn:football:ned.1:401875507",
+    "espn:football:esp.1:401882766",
+    "espn:football:ger.1:401884694",
+    "espn:football:ger.1:401884693",
+    "espn:football:bel.1:401878908",
+    "espn:football:esp.1:401882761"
+  ],
+  "count": 10,
+  "source_commit": "0c6a0ede5efff97ab3772e3d23cc872bc4e2bbc4",
+  "model": "FairXG",
+  "test": false,
+  "publication_allowed": false,
+  "report": "shared/agent/top10-feedback.json",
+  "scout_report": "shared/agent/scout-six-markets.json"
+}
