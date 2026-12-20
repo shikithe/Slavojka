@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-20",
   "feedback": "ALIASES_RESEARCH_REQUIRED",
-  "source_fingerprint": "bbc2cfc7c5cdd2bdfd5aba5b44a0b826da6c65e237643454e26a5cc653a07206",
+  "source_fingerprint": "10404316126ad41fa584fc5fc50be89f204c003295ce8ea29c75e36f07fa0eb8",
   "count": 11,
   "unmatched": [
     {
-      "fixture_id": "espn:football:tur.1:401888221",
-      "match": "Erzurum BB - Kasimpasa",
-      "league": "tur.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:ger.1:401884703",
-      "match": "FC Cologne - RB Leipzig",
-      "league": "ger.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:bel.1:401878923",
-      "match": "KV Kortrijk - Lommel SK",
-      "league": "bel.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:esp.1:401882767",
-      "match": "Villarreal - Rayo Vallecano",
-      "league": "esp.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:ned.1:401875516",
-      "match": "FC Utrecht - Fortuna Sittard",
+      "fixture_id": "espn:football:ned.1:401875506",
+      "match": "NEC Nijmegen - ADO Den Haag",
       "league": "ned.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:bel.1:401878921",
-      "match": "Waasland-Beveren - Cercle Brugge KSV",
+      "fixture_id": "espn:football:bel.1:401878910",
+      "match": "Standard Liege - Anderlecht",
       "league": "bel.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:bel.1:401878920",
-      "match": "Zulte-Waregem - Standard Liege",
-      "league": "bel.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:esp.1:401882775",
-      "match": "Real Betis - Racing Santander",
+      "fixture_id": "espn:football:esp.1:401882759",
+      "match": "Rayo Vallecano - Málaga",
       "league": "esp.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:ned.1:401875515",
-      "match": "PEC Zwolle - Excelsior",
+      "fixture_id": "espn:football:ned.1:401875509",
+      "match": "Feyenoord Rotterdam - FC Twente",
       "league": "ned.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:por.1:401885372",
-      "match": "Gil Vicente - Sporting CP",
+      "fixture_id": "espn:football:bel.1:401878909",
+      "match": "Sint-Truidense - KV Kortrijk",
+      "league": "bel.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885361",
+      "match": "C.D. Nacional - Moreirense",
       "league": "por.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
     },
     {
-      "fixture_id": "espn:football:arg.1:401938808",
-      "match": "Rosario Central - River Plate",
-      "league": "arg.1",
+      "fixture_id": "espn:football:tur.1:401888215",
+      "match": "Besiktas - Caykur Rizespor",
+      "league": "tur.1",
       "status": "unavailable",
-      "reason": "competition_not_mapped",
-      "matching_pass": "competition_unavailable"
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878907",
+      "match": "KVC Westerlo - KAA Gent",
+      "league": "bel.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875505",
+      "match": "PSV Eindhoven - PEC Zwolle",
+      "league": "ned.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882763",
+      "match": "Deportivo - Real Madrid",
+      "league": "esp.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885359",
+      "match": "Santa Clara - Vitória de Guimaraes",
+      "league": "por.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
     }
   ],
   "instructions": "Research provider presence and team aliases independently; require source URLs and ordered home/away, same league and date. Never invent probabilities."

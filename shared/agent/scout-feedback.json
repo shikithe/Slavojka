@@ -1,28 +1,26 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-20",
   "model": "FairXG",
-  "source_fingerprint": "bbc2cfc7c5cdd2bdfd5aba5b44a0b826da6c65e237643454e26a5cc653a07206",
-  "generated_at_utc": "2026-12-12T22:58:16.154911+00:00",
+  "source_fingerprint": "10404316126ad41fa584fc5fc50be89f204c003295ce8ea29c75e36f07fa0eb8",
+  "generated_at_utc": "2026-12-20T09:58:32.604983+00:00",
   "coverage": {
-    "espn_total": 40,
-    "matched": 29,
+    "espn_total": 34,
+    "matched": 23,
     "unmatched": 11,
-    "competition_errors": {
-      "arg.1": "competition_not_mapped"
-    },
+    "competition_errors": {},
     "full": false
   },
   "identity_checks": {
     "status": "SECOND_PASS_COMPLETE",
-    "first_pass_checked": 40,
+    "first_pass_checked": 34,
     "first_pass_matched": 0,
-    "second_pass_attempted": 39,
+    "second_pass_attempted": 34,
     "second_pass_matched": 0,
     "unmatched_after_second_pass": 11,
-    "third_pass_attempted": 39,
-    "third_pass_matched": 29,
+    "third_pass_attempted": 34,
+    "third_pass_matched": 23,
     "unmatched_after_third_pass": 11,
-    "registry_attempted": 10,
+    "registry_attempted": 11,
     "registry_matched": 0,
     "unmatched_after_registry": 11,
     "checked_unique_source_urls": true,
@@ -31,6 +29,6 @@
   },
   "feedback": "FAIRXG_LIST_READY",
   "status": "partial",
-  "all_fixtures_evaluated": 29,
-  "market_probabilities": 174
+  "all_fixtures_evaluated": 23,
+  "market_probabilities": 138
 }
