@@ -1,0 +1,1831 @@
+{
+  "date": "2026-12-20",
+  "feed_generated_at_utc": "2026-12-20T09:56:59.750727+00:00",
+  "source": "AI or TipsterArea verified public prices",
+  "fixtures": [
+    {
+      "fixture_id": "espn:football:tur.1:401888362",
+      "league": "tur.1",
+      "home": "Genclerbirligi",
+      "away": "Çorum FK",
+      "start_utc": "2026-12-20T10:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.72,
+          "draw": 3.52,
+          "away": 2.64
+        },
+        "3+": {
+          "over": 1.91
+        },
+        "BTTS": {
+          "yes": 1.65,
+          "no": 2.11
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/genclerbirligi-corum-super-lig-turkiye-960687"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/genclerbirligi-corum-super-lig-turkiye-960687",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/genclerbirligi-corum-super-lig-turkiye-960687",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/genclerbirligi-corum-super-lig-turkiye-960687",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/genclerbirligi-corum-super-lig-turkiye-960687",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/genclerbirligi-corum-super-lig-turkiye-960687",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/genclerbirligi-corum-super-lig-turkiye-960687",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875506",
+      "league": "ned.1",
+      "home": "NEC Nijmegen",
+      "away": "ADO Den Haag",
+      "start_utc": "2026-12-20T11:15:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.5,
+          "draw": 4.95,
+          "away": 5.83
+        },
+        "3+": {
+          "over": 1.38
+        },
+        "BTTS": {
+          "yes": 1.48,
+          "no": 2.47
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/nec-nijmegen-ado-den-haag-eredivisie-netherlands-960678"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/nec-nijmegen-ado-den-haag-eredivisie-netherlands-960678",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/nec-nijmegen-ado-den-haag-eredivisie-netherlands-960678",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/nec-nijmegen-ado-den-haag-eredivisie-netherlands-960678",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/nec-nijmegen-ado-den-haag-eredivisie-netherlands-960678",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/nec-nijmegen-ado-den-haag-eredivisie-netherlands-960678",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/nec-nijmegen-ado-den-haag-eredivisie-netherlands-960678",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874836",
+      "league": "ita.1",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "start_utc": "2026-12-20T11:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.24,
+          "draw": 3.52,
+          "away": 3.52
+        },
+        "3+": {
+          "over": 1.97
+        },
+        "BTTS": {
+          "yes": 1.69,
+          "no": 2.07
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/fiorentina-bologna-serie-a-italy-960669",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878308",
+      "league": "sco.1",
+      "home": "Aberdeen",
+      "away": "Celtic",
+      "start_utc": "2026-12-20T12:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 5.91,
+          "draw": 4.75,
+          "away": 1.45
+        },
+        "3+": {
+          "over": 1.39
+        },
+        "BTTS": {
+          "yes": 1.55,
+          "no": 2.3
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/aberdeen-celtic-premiership-scotland-960698"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/aberdeen-celtic-premiership-scotland-960698",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/aberdeen-celtic-premiership-scotland-960698",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/aberdeen-celtic-premiership-scotland-960698",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/aberdeen-celtic-premiership-scotland-960698",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/aberdeen-celtic-premiership-scotland-960698",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/aberdeen-celtic-premiership-scotland-960698",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878910",
+      "league": "bel.1",
+      "home": "Standard Liege",
+      "away": "Anderlecht",
+      "start_utc": "2026-12-20T12:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 3.51,
+          "draw": 3.63,
+          "away": 2.05
+        },
+        "3+": {
+          "over": 1.69
+        },
+        "BTTS": {
+          "yes": 1.55,
+          "no": 2.3
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/standard-liege-anderlecht-pro-league-belgium-960694"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/standard-liege-anderlecht-pro-league-belgium-960694",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/standard-liege-anderlecht-pro-league-belgium-960694",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/standard-liege-anderlecht-pro-league-belgium-960694",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/standard-liege-anderlecht-pro-league-belgium-960694",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/standard-liege-anderlecht-pro-league-belgium-960694",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/standard-liege-anderlecht-pro-league-belgium-960694",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882759",
+      "league": "esp.1",
+      "home": "Rayo Vallecano",
+      "away": "Málaga",
+      "start_utc": "2026-12-20T13:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.6,
+          "draw": 4.47,
+          "away": 5.96
+        },
+        "3+": {
+          "over": 1.69
+        },
+        "BTTS": {
+          "yes": 1.68,
+          "no": 2.08
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-malaga-primera-division-spain-960661",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:tur.1:401888214",
+      "league": "tur.1",
+      "home": "Samsunspor",
+      "away": "Gaziantep FK",
+      "start_utc": "2026-12-20T13:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.09,
+          "draw": 3.78,
+          "away": 3.49
+        },
+        "3+": {
+          "over": 1.76
+        },
+        "BTTS": {
+          "yes": 1.59,
+          "no": 2.21
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/samsunspor-gaziantep-fk-super-lig-turkiye-960688"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/samsunspor-gaziantep-fk-super-lig-turkiye-960688",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/samsunspor-gaziantep-fk-super-lig-turkiye-960688",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/samsunspor-gaziantep-fk-super-lig-turkiye-960688",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/samsunspor-gaziantep-fk-super-lig-turkiye-960688",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/samsunspor-gaziantep-fk-super-lig-turkiye-960688",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/samsunspor-gaziantep-fk-super-lig-turkiye-960688",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875509",
+      "league": "ned.1",
+      "home": "Feyenoord Rotterdam",
+      "away": "FC Twente",
+      "start_utc": "2026-12-20T13:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.09,
+          "draw": 4.01,
+          "away": 3.2
+        },
+        "3+": {
+          "over": 1.38
+        },
+        "BTTS": {
+          "yes": 1.35,
+          "no": 2.94
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/feyenoord-twente-eredivisie-netherlands-960680"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/feyenoord-twente-eredivisie-netherlands-960680",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/feyenoord-twente-eredivisie-netherlands-960680",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/feyenoord-twente-eredivisie-netherlands-960680",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/feyenoord-twente-eredivisie-netherlands-960680",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/feyenoord-twente-eredivisie-netherlands-960680",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/feyenoord-twente-eredivisie-netherlands-960680",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875504",
+      "league": "ned.1",
+      "home": "SC Cambuur",
+      "away": "FC Groningen",
+      "start_utc": "2026-12-20T13:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.65,
+          "draw": 3.86,
+          "away": 2.47
+        },
+        "3+": {
+          "over": 1.41
+        },
+        "BTTS": {
+          "yes": 1.35,
+          "no": 2.94
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/sc-cambuur-fc-groningen-eredivisie-netherlands-960679",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879198",
+      "league": "eng.1",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "start_utc": "2026-12-20T14:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.22,
+          "draw": 3.49,
+          "away": 3.6
+        },
+        "3+": {
+          "over": 2.13
+        },
+        "BTTS": {
+          "yes": 1.81,
+          "no": 1.91
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/nottingham-everton-premier-league-england-960658",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878738",
+      "league": "eng.1",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "start_utc": "2026-12-20T14:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.45,
+          "draw": 3.47,
+          "away": 3.13
+        },
+        "3+": {
+          "over": 2.07
+        },
+        "BTTS": {
+          "yes": 1.74,
+          "no": 2.0
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/sunderland-crystal-palace-premier-league-england-960659",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874785",
+      "league": "ita.1",
+      "home": "Torino",
+      "away": "Cagliari",
+      "start_utc": "2026-12-20T14:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.11,
+          "draw": 3.35,
+          "away": 4.12
+        },
+        "3+": {
+          "over": 2.17
+        },
+        "BTTS": {
+          "yes": 1.85,
+          "no": 1.87
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/torino-cagliari-serie-a-italy-960670",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875118",
+      "league": "ita.1",
+      "home": "Venezia",
+      "away": "Monza",
+      "start_utc": "2026-12-20T14:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.39,
+          "draw": 3.46,
+          "away": 3.25
+        },
+        "3+": {
+          "over": 1.94
+        },
+        "BTTS": {
+          "yes": 1.67,
+          "no": 2.11
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/venezia-monza-serie-a-italy-960671",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884697",
+      "league": "ger.1",
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "start_utc": "2026-12-20T14:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.08,
+          "draw": 3.78,
+          "away": 3.7
+        },
+        "3+": {
+          "over": 1.64
+        },
+        "BTTS": {
+          "yes": 1.49,
+          "no": 2.48
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/freiburg-stuttgart-bundesliga-germany-960666",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878304",
+      "league": "sco.1",
+      "home": "Rangers",
+      "away": "Heart of Midlothian",
+      "start_utc": "2026-12-20T14:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.57,
+          "draw": 4.35,
+          "away": 4.93
+        },
+        "3+": {
+          "over": 1.46
+        },
+        "BTTS": {
+          "yes": 1.56,
+          "no": 2.28
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/rangers-hearts-premiership-scotland-960699"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/rangers-hearts-premiership-scotland-960699",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/rangers-hearts-premiership-scotland-960699",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/rangers-hearts-premiership-scotland-960699",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/rangers-hearts-premiership-scotland-960699",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/rangers-hearts-premiership-scotland-960699",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/rangers-hearts-premiership-scotland-960699",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878909",
+      "league": "bel.1",
+      "home": "Sint-Truidense",
+      "away": "KV Kortrijk",
+      "start_utc": "2026-12-20T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.43,
+          "draw": 5.03,
+          "away": 6.77
+        },
+        "3+": {
+          "over": 1.43
+        },
+        "BTTS": {
+          "yes": 1.58,
+          "no": 2.23
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/saint-truiden-kortrijk-pro-league-belgium-960695"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/saint-truiden-kortrijk-pro-league-belgium-960695",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/saint-truiden-kortrijk-pro-league-belgium-960695",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/saint-truiden-kortrijk-pro-league-belgium-960695",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/saint-truiden-kortrijk-pro-league-belgium-960695",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/saint-truiden-kortrijk-pro-league-belgium-960695",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/saint-truiden-kortrijk-pro-league-belgium-960695",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882764",
+      "league": "esp.1",
+      "home": "Celta Vigo",
+      "away": "Atlético Madrid",
+      "start_utc": "2026-12-20T15:15:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 3.88,
+          "draw": 3.61,
+          "away": 2.08
+        },
+        "3+": {
+          "over": 2.03
+        },
+        "BTTS": {
+          "yes": 1.77,
+          "no": 1.96
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/celta-vigo-atletico-madrid-primera-division-spain-960662",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885361",
+      "league": "por.1",
+      "home": "C.D. Nacional",
+      "away": "Moreirense",
+      "start_utc": "2026-12-20T15:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.61,
+          "draw": 3.09,
+          "away": 3.09
+        },
+        "3+": {
+          "over": 2.48
+        },
+        "BTTS": {
+          "yes": 1.97,
+          "no": 1.75
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/nacional-moreirense-primeira-liga-portugal-960690"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/nacional-moreirense-primeira-liga-portugal-960690",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/nacional-moreirense-primeira-liga-portugal-960690",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/nacional-moreirense-primeira-liga-portugal-960690",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/nacional-moreirense-primeira-liga-portugal-960690",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/nacional-moreirense-primeira-liga-portugal-960690",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/nacional-moreirense-primeira-liga-portugal-960690",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875507",
+      "league": "ned.1",
+      "home": "Go Ahead Eagles",
+      "away": "Ajax Amsterdam",
+      "start_utc": "2026-12-20T15:45:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 4.7,
+          "draw": 4.64,
+          "away": 1.63
+        },
+        "3+": {
+          "over": 1.35
+        },
+        "BTTS": {
+          "yes": 1.38,
+          "no": 2.81
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/go-ahead-eagles-ajax-amsterdam-eredivisie-netherlands-960681"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/go-ahead-eagles-ajax-amsterdam-eredivisie-netherlands-960681",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/go-ahead-eagles-ajax-amsterdam-eredivisie-netherlands-960681",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/go-ahead-eagles-ajax-amsterdam-eredivisie-netherlands-960681",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/go-ahead-eagles-ajax-amsterdam-eredivisie-netherlands-960681",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/go-ahead-eagles-ajax-amsterdam-eredivisie-netherlands-960681",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/go-ahead-eagles-ajax-amsterdam-eredivisie-netherlands-960681",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:tur.1:401888215",
+      "league": "tur.1",
+      "home": "Besiktas",
+      "away": "Caykur Rizespor",
+      "start_utc": "2026-12-20T16:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.39,
+          "draw": 5.53,
+          "away": 7.8
+        },
+        "3+": {
+          "over": 1.37
+        },
+        "BTTS": {
+          "yes": 1.53,
+          "no": 2.35
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/besiktas-caykur-rizespor-super-lig-turkiye-960689"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/besiktas-caykur-rizespor-super-lig-turkiye-960689",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/besiktas-caykur-rizespor-super-lig-turkiye-960689",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/besiktas-caykur-rizespor-super-lig-turkiye-960689",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/besiktas-caykur-rizespor-super-lig-turkiye-960689",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/besiktas-caykur-rizespor-super-lig-turkiye-960689",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/besiktas-caykur-rizespor-super-lig-turkiye-960689",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879204",
+      "league": "eng.1",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "start_utc": "2026-12-20T16:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.41,
+          "draw": 5.58,
+          "away": 7.8
+        },
+        "3+": {
+          "over": 1.46
+        },
+        "BTTS": {
+          "yes": 1.65,
+          "no": 2.13
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/arsenal-manchester-united-premier-league-england-960660",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884694",
+      "league": "ger.1",
+      "home": "1. FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "start_utc": "2026-12-20T16:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 4.07,
+          "draw": 4.42,
+          "away": 1.84
+        },
+        "3+": {
+          "over": 1.46
+        },
+        "BTTS": {
+          "yes": 1.44,
+          "no": 2.62
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/union-berlin-hoffenheim-bundesliga-germany-960667",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875045",
+      "league": "ita.1",
+      "home": "Genoa",
+      "away": "Udinese",
+      "start_utc": "2026-12-20T17:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.32,
+          "draw": 3.32,
+          "away": 3.54
+        },
+        "3+": {
+          "over": 2.4
+        },
+        "BTTS": {
+          "yes": 1.95,
+          "no": 1.78
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/genoa-udinese-serie-a-italy-960672",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882766",
+      "league": "esp.1",
+      "home": "Alavés",
+      "away": "Elche",
+      "start_utc": "2026-12-20T17:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.84,
+          "draw": 3.95,
+          "away": 4.58
+        },
+        "3+": {
+          "over": 1.93
+        },
+        "BTTS": {
+          "yes": 1.77,
+          "no": 1.96
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/deportivo-alaves-elche-primera-division-spain-960663",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882761",
+      "league": "esp.1",
+      "home": "Getafe",
+      "away": "Levante",
+      "start_utc": "2026-12-20T17:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.44,
+          "draw": 3.39,
+          "away": 3.23
+        },
+        "3+": {
+          "over": 2.28
+        },
+        "BTTS": {
+          "yes": 1.86,
+          "no": 1.86
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/getafe-levante-primera-division-spain-960664"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/getafe-levante-primera-division-spain-960664",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/getafe-levante-primera-division-spain-960664",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/getafe-levante-primera-division-spain-960664",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/getafe-levante-primera-division-spain-960664",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/getafe-levante-primera-division-spain-960664",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/getafe-levante-primera-division-spain-960664",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878908",
+      "league": "bel.1",
+      "home": "Union St.-Gilloise",
+      "away": "Club Brugge",
+      "start_utc": "2026-12-20T17:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.22,
+          "draw": 3.82,
+          "away": 2.99
+        },
+        "3+": {
+          "over": 1.51
+        },
+        "BTTS": {
+          "yes": 1.44,
+          "no": 2.6
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/union-saint-gilloise-club-brugge-pro-league-belgium-960696"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/union-saint-gilloise-club-brugge-pro-league-belgium-960696",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/union-saint-gilloise-club-brugge-pro-league-belgium-960696",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/union-saint-gilloise-club-brugge-pro-league-belgium-960696",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/union-saint-gilloise-club-brugge-pro-league-belgium-960696",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/union-saint-gilloise-club-brugge-pro-league-belgium-960696",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/union-saint-gilloise-club-brugge-pro-league-belgium-960696",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878907",
+      "league": "bel.1",
+      "home": "KVC Westerlo",
+      "away": "KAA Gent",
+      "start_utc": "2026-12-20T18:15:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 3.0,
+          "draw": 3.53,
+          "away": 2.32
+        },
+        "3+": {
+          "over": 1.73
+        },
+        "BTTS": {
+          "yes": 1.55,
+          "no": 2.3
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/westerlo-kaa-gent-pro-league-belgium-960697",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ger.1:401884693",
+      "league": "ger.1",
+      "home": "Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "start_utc": "2026-12-20T18:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.21,
+          "draw": 3.95,
+          "away": 3.24
+        },
+        "3+": {
+          "over": 1.66
+        },
+        "BTTS": {
+          "yes": 1.51,
+          "no": 2.42
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/schalke-04-borussia-m-gladbach-bundesliga-germany-960668",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ned.1:401875505",
+      "league": "ned.1",
+      "home": "PSV Eindhoven",
+      "away": "PEC Zwolle",
+      "start_utc": "2026-12-20T19:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.12,
+          "draw": 10.8,
+          "away": 18.5
+        },
+        "3+": {
+          "over": 1.17
+        },
+        "BTTS": {
+          "yes": 1.65,
+          "no": 2.11
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/psv-eindhoven-fc-zwolle-eredivisie-netherlands-960682",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874777",
+      "league": "ita.1",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "start_utc": "2026-12-20T19:45:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.54,
+          "draw": 4.02,
+          "away": 2.68
+        },
+        "3+": {
+          "over": 1.47
+        },
+        "BTTS": {
+          "yes": 1.39,
+          "no": 2.81
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/atalanta-napoli-serie-a-italy-960673",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882763",
+      "league": "esp.1",
+      "home": "Deportivo",
+      "away": "Real Madrid",
+      "start_utc": "2026-12-20T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 12.4,
+          "draw": 7.1,
+          "away": 1.26
+        },
+        "3+": {
+          "over": 1.33
+        },
+        "BTTS": {
+          "yes": 1.72,
+          "no": 2.03
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/deportivo-la-coruna-real-madrid-primera-division-spain-960665",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885359",
+      "league": "por.1",
+      "home": "Santa Clara",
+      "away": "Vitória de Guimaraes",
+      "start_utc": "2026-12-20T20:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.56,
+          "draw": 3.27,
+          "away": 2.98
+        },
+        "3+": {
+          "over": 2.22
+        },
+        "BTTS": {
+          "yes": 1.84,
+          "no": 1.86
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/santa-clara-vitoria-guimaraes-primeira-liga-portugal-960692"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/santa-clara-vitoria-guimaraes-primeira-liga-portugal-960692",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/santa-clara-vitoria-guimaraes-primeira-liga-portugal-960692",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/santa-clara-vitoria-guimaraes-primeira-liga-portugal-960692",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/santa-clara-vitoria-guimaraes-primeira-liga-portugal-960692",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/santa-clara-vitoria-guimaraes-primeira-liga-portugal-960692",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/santa-clara-vitoria-guimaraes-primeira-liga-portugal-960692",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    }
+  ]
+}

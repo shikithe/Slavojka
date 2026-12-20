@@ -1,38 +1,24 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-20",
   "status": "ready_for_scout",
   "feedback": "ODDS_READY",
-  "espn_total": 40,
-  "with_at_least_one_quote": 36,
-  "without_quote": 4,
+  "espn_total": 34,
+  "with_at_least_one_quote": 32,
+  "without_quote": 2,
   "missing_fixtures": [
     {
-      "fixture_id": "espn:football:ger.1:401884703",
-      "league": "ger.1",
-      "home": "FC Cologne",
-      "away": "RB Leipzig",
-      "start_utc": "2026-12-12T14:30:00Z"
-    },
-    {
-      "fixture_id": "espn:football:eng.1:401878744",
+      "fixture_id": "espn:football:eng.1:401878739",
       "league": "eng.1",
-      "home": "Ipswich Town",
-      "away": "Newcastle United",
-      "start_utc": "2026-12-12T15:00:00Z"
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "start_utc": "2026-12-20T14:00:00Z"
     },
     {
-      "fixture_id": "espn:football:por.1:401885373",
+      "fixture_id": "espn:football:por.1:401885365",
       "league": "por.1",
-      "home": "Estoril",
-      "away": "Santa Clara",
-      "start_utc": "2026-12-12T15:30:00Z"
-    },
-    {
-      "fixture_id": "espn:football:usa.1:401938766",
-      "league": "usa.1",
-      "home": "New England Revolution",
-      "away": "Charlotte FC",
-      "start_utc": "2026-12-12T23:30:00Z"
+      "home": "Estrela",
+      "away": "Maritimo",
+      "start_utc": "2026-12-20T18:00:00Z"
     }
   ],
   "ai_prompt": "prompts/tipster-unmatched-ai-review.md",
@@ -42,38 +28,24 @@
   "sensor_action_required": true,
   "sensor_missing_fixtures": [
     {
-      "fixture_id": "espn:football:ger.1:401884703",
-      "league": "ger.1",
-      "home": "FC Cologne",
-      "away": "RB Leipzig",
-      "start_utc": "2026-12-12T14:30:00Z"
-    },
-    {
-      "fixture_id": "espn:football:eng.1:401878744",
+      "fixture_id": "espn:football:eng.1:401878739",
       "league": "eng.1",
-      "home": "Ipswich Town",
-      "away": "Newcastle United",
-      "start_utc": "2026-12-12T15:00:00Z"
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "start_utc": "2026-12-20T14:00:00Z"
     },
     {
-      "fixture_id": "espn:football:por.1:401885373",
+      "fixture_id": "espn:football:por.1:401885365",
       "league": "por.1",
-      "home": "Estoril",
-      "away": "Santa Clara",
-      "start_utc": "2026-12-12T15:30:00Z"
-    },
-    {
-      "fixture_id": "espn:football:usa.1:401938766",
-      "league": "usa.1",
-      "home": "New England Revolution",
-      "away": "Charlotte FC",
-      "start_utc": "2026-12-12T23:30:00Z"
+      "home": "Estrela",
+      "away": "Maritimo",
+      "start_utc": "2026-12-20T18:00:00Z"
     }
   ],
   "final": true,
   "retry_attempted": true,
-  "matched_with_quotes": 36,
-  "skipped_unmatched": 4,
+  "matched_with_quotes": 32,
+  "skipped_unmatched": 2,
   "incomplete_markets_allowed": true,
-  "finished_at_utc": "2026-12-12T08:28:53.074923+00:00"
+  "finished_at_utc": "2026-12-20T09:58:01.162632+00:00"
 }
