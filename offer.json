@@ -2467,17 +2467,17 @@
       "away": "Kocaelispor",
       "start": 1797872400000,
       "prices": [
-        1.47,
-        5.37,
-        7.6,
+        1.49,
+        5.31,
+        7.2,
         1.93,
         2.0,
         1.33
       ],
       "probabilities": [
-        68,
+        67,
         19,
-        13,
+        14,
         52,
         50,
         75
@@ -2491,8 +2491,8 @@
       "double_chance": {
         "source": "https://sportbet.one/sports/soccer/turkey/super-league/trabzonspor-kocaelispor-20000539",
         "prices": [
-          1.09,
-          2.59
+          1.11,
+          2.33
         ]
       },
       "scoreboard": {
@@ -2509,14 +2509,14 @@
       "start": 1797883200000,
       "prices": [
         2.02,
-        4.19,
-        3.77,
+        4.2,
+        3.73,
         1.61,
         1.66,
         1.22
       ],
       "probabilities": [
-        50,
+        49,
         24,
         27,
         62,
@@ -2532,8 +2532,8 @@
       "double_chance": {
         "source": "https://sportbet.one/sports/soccer/england/premier-league/chelsea-aston-villa-19792997",
         "prices": [
-          1.28,
-          1.79
+          1.29,
+          1.73
         ]
       },
       "scoreboard": {
@@ -2549,9 +2549,9 @@
       "away": "Betis",
       "start": 1797883200000,
       "prices": [
-        1.97,
+        1.96,
         4.13,
-        3.99,
+        4.04,
         1.74,
         1.84,
         1.28
@@ -2573,8 +2573,8 @@
       "double_chance": {
         "source": "https://sportbet.one/sports/soccer/spain/laliga/athletic-bilbao-betis-19753196",
         "prices": [
-          1.25,
-          1.84
+          1.24,
+          1.88
         ]
       },
       "scoreboard": {
@@ -2616,6 +2616,138 @@
       }
     },
     {
+      "id": "rezultati:OMbLcME6",
+      "start": 1797615000000,
+      "home": "Nürnberg",
+      "away": "Osnabrück",
+      "rezultati": {
+        "event": "OMbLcME6",
+        "home": "6FDqshzF",
+        "away": "88Xgj1Y5"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:fPuoEsam",
+      "start": 1797615000000,
+      "home": "E. Cottbus",
+      "away": "Holstein Kiel",
+      "rezultati": {
+        "event": "fPuoEsam",
+        "home": "6g44VD52",
+        "away": "63WsD2ei"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:2mENqLPa",
+      "start": 1797624000000,
+      "home": "WBA",
+      "away": "Sheffield Utd",
+      "rezultati": {
+        "event": "2mENqLPa",
+        "home": "CCBWpzjj",
+        "away": "MeKPSerA"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:06GuoqV0",
+      "start": 1797681600000,
+      "home": "Wolfsburg",
+      "away": "Arminia Bielefeld",
+      "rezultati": {
+        "event": "06GuoqV0",
+        "home": "nwkTahLL",
+        "away": "pp38UXK8"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:OtkFJ3yQ",
+      "start": 1797681600000,
+      "home": "Karlsruher",
+      "away": "D. Dresden",
+      "rezultati": {
+        "event": "OtkFJ3yQ",
+        "home": "EB3q7jbk",
+        "away": "zL1YsOi1"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:nNEmqNaD",
+      "start": 1797681600000,
+      "home": "St. Pauli",
+      "away": "Hertha",
+      "rezultati": {
+        "event": "nNEmqNaD",
+        "home": "ILyJuN3g",
+        "away": "2y0u8Wrq"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:EkKjVLA6",
+      "start": 1797683400000,
+      "home": "Millwall",
+      "away": "Charlton",
+      "rezultati": {
+        "event": "EkKjVLA6",
+        "home": "6uz2cJBL",
+        "away": "fXf5mQ7t"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:Oblrq2EE",
+      "start": 1797683400000,
+      "home": "Swansea",
+      "away": "Preston",
+      "rezultati": {
+        "event": "Oblrq2EE",
+        "home": "K6xezbY7",
+        "away": "x8IDVcbi"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:UZFFosem",
+      "start": 1797683400000,
+      "home": "Watford",
+      "away": "Bolton",
+      "rezultati": {
+        "event": "UZFFosem",
+        "home": "UmMRoGzp",
+        "away": "Or1bBrWD"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:W41dLbM7",
+      "start": 1797683400000,
+      "home": "Bristol City",
+      "away": "Cardiff",
+      "rezultati": {
+        "event": "W41dLbM7",
+        "home": "MahqU27I",
+        "away": "hO8wh6aP"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:dWvJGMeD",
+      "start": 1797683400000,
+      "home": "Birmingham",
+      "away": "West Ham",
+      "rezultati": {
+        "event": "dWvJGMeD",
+        "home": "SWk4muv7",
+        "away": "Cxq57r8g"
+      },
+      "league": 16
+    },
+    {
       "id": "rezultati:Ik5fOD8d",
       "start": 1797685200000,
       "home": "Basaksehir",
@@ -2644,8 +2776,230 @@
           1.19
         ]
       }
+    },
+    {
+      "id": "rezultati:6PGrXstf",
+      "start": 1797692400000,
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "rezultati": {
+        "event": "6PGrXstf",
+        "home": "6F0lvLNC",
+        "away": "zckREQFJ"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:8lBFQgbm",
+      "start": 1797692400000,
+      "home": "Wrexham",
+      "away": "QPR",
+      "rezultati": {
+        "event": "8lBFQgbm",
+        "home": "IgO7K1ZA",
+        "away": "lrMHUHDc"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:E9Api3XP",
+      "start": 1797692400000,
+      "home": "Southampton",
+      "away": "Blackburn",
+      "rezultati": {
+        "event": "E9Api3XP",
+        "home": "WdKOwxDM",
+        "away": "6Nl8nagD"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:K8IzZ3Bs",
+      "start": 1797692400000,
+      "home": "Derby County",
+      "away": "Lincoln",
+      "rezultati": {
+        "event": "K8IzZ3Bs",
+        "home": "Iug0YO0Q",
+        "away": "hrHTRs5B"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:OxX4vQmK",
+      "start": 1797692400000,
+      "home": "Burnley",
+      "away": "Stoke",
+      "rezultati": {
+        "event": "OxX4vQmK",
+        "home": "z3dmTMMO",
+        "away": "hSUajdSS"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:n3IbTauJ",
+      "start": 1797692400000,
+      "home": "Norwich",
+      "away": "Wolves",
+      "rezultati": {
+        "event": "n3IbTauJ",
+        "home": "Qo6off6p",
+        "away": "j3Azpf5d"
+      },
+      "league": 16
+    },
+    {
+      "id": "rezultati:2BxiC5aS",
+      "start": 1797699600000,
+      "home": "Lausanne",
+      "away": "St. Gallen",
+      "rezultati": {
+        "event": "2BxiC5aS",
+        "home": "Wd10iFbk",
+        "away": "bkxMEx1T"
+      },
+      "league": 19
+    },
+    {
+      "id": "rezultati:foZrERUF",
+      "start": 1797699600000,
+      "home": "Grasshoppers",
+      "away": "Luzern",
+      "rezultati": {
+        "event": "foZrERUF",
+        "home": "6oCa40nb",
+        "away": "CUwhFbWG"
+      },
+      "league": 19
+    },
+    {
+      "id": "rezultati:dzcTe0qJ",
+      "start": 1797708600000,
+      "home": "Bochum",
+      "away": "Magdeburg",
+      "rezultati": {
+        "event": "dzcTe0qJ",
+        "home": "8Y2m6ADe",
+        "away": "YFuz2RLm"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:8UzyGm03",
+      "start": 1797708600000,
+      "home": "Basel",
+      "away": "Zurich",
+      "rezultati": {
+        "event": "8UzyGm03",
+        "home": "S8MBgwuo",
+        "away": "COCe5tXi"
+      },
+      "league": 19
+    },
+    {
+      "id": "rezultati:Aah514Fs",
+      "start": 1797769800000,
+      "home": "Hannover",
+      "away": "Kaiserslautern",
+      "rezultati": {
+        "event": "Aah514Fs",
+        "home": "dfNCCCzS",
+        "away": "naWckLmC"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:ET6Z6QiK",
+      "start": 1797769800000,
+      "home": "Heidenheim",
+      "away": "E. Braunschweig",
+      "rezultati": {
+        "event": "ET6Z6QiK",
+        "home": "KWixEVWi",
+        "away": "QqLCC3il"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:IPeDarpf",
+      "start": 1797769800000,
+      "home": "Darmstadt",
+      "away": "Greuther Fürth",
+      "rezultati": {
+        "event": "IPeDarpf",
+        "home": "S0hPB9rA",
+        "away": "CCQGbik8"
+      },
+      "league": 15
+    },
+    {
+      "id": "rezultati:SCUb2qlf",
+      "start": 1797771600000,
+      "home": "Vaduz",
+      "away": "Lugano",
+      "rezultati": {
+        "event": "SCUb2qlf",
+        "home": "G6Ih9GOj",
+        "away": "IHaUjgT1"
+      },
+      "league": 19
+    },
+    {
+      "id": "rezultati:67RU4Ni2",
+      "start": 1797780600000,
+      "home": "Thun",
+      "away": "Sion",
+      "rezultati": {
+        "event": "67RU4Ni2",
+        "home": "4WElAd9p",
+        "away": "KbwIFIoN"
+      },
+      "league": 19
+    },
+    {
+      "id": "rezultati:bsOM6qNk",
+      "start": 1797780600000,
+      "home": "Servette",
+      "away": "Young Boys",
+      "rezultati": {
+        "event": "bsOM6qNk",
+        "home": "Ov2LFx62",
+        "away": "YXDi6MHo"
+      },
+      "league": 19
+    },
+    {
+      "id": "rezultati:p6CHfhbB",
+      "start": 1797872400000,
+      "home": "HamKam",
+      "away": "Kongsvinger",
+      "rezultati": {
+        "event": "p6CHfhbB",
+        "home": "pp5f19Wp",
+        "away": "EcKec6pj"
+      },
+      "league": 14,
+      "double_chance": {
+        "source": "https://sportbet.one/sports/soccer/norway/eliteserien/hamarkameratene-kongsvinger-20347543",
+        "prices": [
+          1.11,
+          2.52
+        ]
+      },
+      "backup": {
+        "source": "https://sportbet.one/sports/soccer/norway/eliteserien/hamarkameratene-kongsvinger-20347543",
+        "prices": [
+          1.48,
+          4.68,
+          5.41,
+          1.53,
+          1.41,
+          1.11
+        ]
+      }
     }
   ],
   "source": "FairXG",
-  "generated_at": "2026-12-18T14:46:27.137305+00:00"
+  "generated_at": "2026-12-21T15:30:04.207843+00:00"
 }
