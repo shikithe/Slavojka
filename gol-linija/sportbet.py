@@ -19,6 +19,13 @@ LEAGUE_PATHS = {
     'EL':'/sports/soccer/uefa-europa-league',
     'ECL':'/sports/soccer/uefa-conference-league',
     'T1':'/sports/soccer/turkey/super-league',
+    'SWE':'/sports/soccer/sweden/allsvenskan',
+    'NOR':'/sports/soccer/norway/eliteserien',
+    'D2':'/sports/soccer/germany/bundesliga-2',
+    'E1':'/sports/soccer/england/championship',
+    'SRB':'/sports/soccer/serbia/super-liga',
+    'AUT':'/sports/soccer/austria/bundesliga',
+    'SWZ':'/sports/soccer/switzerland/super-league',
 }
 
 
