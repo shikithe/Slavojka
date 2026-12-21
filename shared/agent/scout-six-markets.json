@@ -2,7 +2,7 @@
   "schema_version": 3,
   "date": "2026-12-21",
   "model": "FairXG",
-  "generated_at_utc": "2026-12-21T16:43:45.832024+00:00",
+  "generated_at_utc": "2026-12-21T17:49:51.444640+00:00",
   "identity_checks": {
     "status": "SECOND_PASS_COMPLETE",
     "first_pass_checked": 5,
@@ -20,7 +20,7 @@
     "verification_basis": "league + UTC/local date + ordered teams + explicit or validated provider aliases",
     "validation_complete": true
   },
-  "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
+  "checked_at_utc": "2026-12-21T17:49:51.444640+00:00",
   "source_feed_generated_at_utc": "2026-12-21T08:29:57.983103+00:00",
   "source_feed_sha256": "f4f80bd88bb4db7305012d6fcb5d72ae454c4f8aac8cc2fd095738dc5ecb6532",
   "source_active_sha256": "fe2474078955bcd0e7d4dd2584e6a697fbb90f57ec6d164b23ec2e2f59f6eccf",
@@ -51,7 +51,7 @@
       "league": "por.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/rio-ave-vs-benfica",
-      "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
+      "checked_at_utc": "2026-12-21T17:49:51.444640+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -163,7 +163,7 @@
       "league": "tur.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/trabzonspor-vs-kocaelispor",
-      "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
+      "checked_at_utc": "2026-12-21T17:49:51.444640+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -275,7 +275,7 @@
       "league": "por.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/famalicao-vs-porto",
-      "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
+      "checked_at_utc": "2026-12-21T17:49:51.444640+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -387,7 +387,7 @@
       "league": "eng.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/chelsea-vs-aston-villa",
-      "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
+      "checked_at_utc": "2026-12-21T17:49:51.444640+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -514,7 +514,7 @@
         "league": "por.1",
         "model": "FairXG",
         "source_url": "https://fairxg.com/sport/football/match/rio-ave-vs-benfica",
-        "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
+        "checked_at_utc": "2026-12-21T17:49:51.444640+00:00",
         "model_basis": {
           "1X2": "FairXG published headline, may be bookmaker-based",
           "3+": "FairXG published goals model",
@@ -641,7 +641,7 @@
         "league": "por.1",
         "model": "FairXG",
         "source_url": "https://fairxg.com/sport/football/match/famalicao-vs-porto",
-        "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
+        "checked_at_utc": "2026-12-21T17:49:51.444640+00:00",
         "model_basis": {
           "1X2": "FairXG published headline, may be bookmaker-based",
           "3+": "FairXG published goals model",
@@ -768,7 +768,7 @@
         "league": "eng.1",
         "model": "FairXG",
         "source_url": "https://fairxg.com/sport/football/match/chelsea-vs-aston-villa",
-        "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
+        "checked_at_utc": "2026-12-21T17:49:51.444640+00:00",
         "model_basis": {
           "1X2": "FairXG published headline, may be bookmaker-based",
           "3+": "FairXG published goals model",
