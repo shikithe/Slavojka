@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "model": "FairXG",
-  "source_fingerprint": "b9fedad72b782d0b3320f1c49084feb9e07913afe54a040ab6b92168fe0da90e",
-  "generated_at_utc": "2026-12-21T08:30:57.720116+00:00",
+  "source_fingerprint": "302cd08896c7a57e9f89799e7fd0637f8b756371dde8f156bef1b8b875f0e473",
+  "generated_at_utc": "2026-12-21T16:43:45.832024+00:00",
   "coverage": {
     "espn_total": 5,
     "matched": 4,
@@ -29,10 +29,9 @@
   },
   "feedback": "TOP10_READY",
   "status": "ready",
-  "count": 4,
+  "count": 3,
   "fixture_ids": [
     "espn:football:por.1:401885360",
-    "espn:football:tur.1:401888220",
     "espn:football:por.1:401885362",
     "espn:football:eng.1:401879202"
   ],
@@ -44,7 +43,7 @@
       "league": "por.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/rio-ave-vs-benfica",
-      "checked_at_utc": "2026-12-21T08:30:57.720116+00:00",
+      "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -165,140 +164,13 @@
       "ai_review_status": "pending_independent_review"
     },
     {
-      "fixture_id": "espn:football:tur.1:401888220",
-      "match": "Trabzonspor - Kocaelispor",
-      "datetime": "2026-12-21T17:00:00Z",
-      "league": "tur.1",
-      "model": "FairXG",
-      "source_url": "https://fairxg.com/sport/football/match/trabzonspor-vs-kocaelispor",
-      "checked_at_utc": "2026-12-21T08:30:57.720116+00:00",
-      "model_basis": {
-        "1X2": "FairXG published headline, may be bookmaker-based",
-        "3+": "FairXG published goals model",
-        "GG": "FairXG published goals model",
-        "NG": "100 minus published GG"
-      },
-      "probability_pct": {
-        "1": 67.0,
-        "X": 19.0,
-        "2": 14.0,
-        "3+": 50.0,
-        "GG": 52.0,
-        "NG": 48.0
-      },
-      "odds": {
-        "1": 1.52,
-        "X": 4.59,
-        "2": 6.41,
-        "3+": 1.71,
-        "GG": 1.77,
-        "NG": 1.95
-      },
-      "market_value": {
-        "1": {
-          "raw_probability_pct": 67.0,
-          "adjusted_probability_pct": 67.0,
-          "odds": 1.52,
-          "raw_ev_pct": 1.84,
-          "ev_pct": 1.84,
-          "score": 28.9312,
-          "conservative_ev_pct": null
-        },
-        "X": {
-          "raw_probability_pct": 19.0,
-          "adjusted_probability_pct": 19.0,
-          "odds": 4.59,
-          "raw_ev_pct": -12.79,
-          "ev_pct": -12.79,
-          "score": 2.4803,
-          "conservative_ev_pct": null
-        },
-        "2": {
-          "raw_probability_pct": 14.0,
-          "adjusted_probability_pct": 14.0,
-          "odds": 6.41,
-          "raw_ev_pct": -10.26,
-          "ev_pct": -10.26,
-          "score": 1.4682,
-          "conservative_ev_pct": null
-        },
-        "3+": {
-          "raw_probability_pct": 50.0,
-          "adjusted_probability_pct": 50.0,
-          "odds": 1.71,
-          "raw_ev_pct": -14.5,
-          "ev_pct": -14.5,
-          "score": 14.765,
-          "conservative_ev_pct": null
-        },
-        "GG": {
-          "raw_probability_pct": 52.0,
-          "adjusted_probability_pct": 52.0,
-          "odds": 1.77,
-          "raw_ev_pct": -7.96,
-          "ev_pct": -7.96,
-          "score": 18.4172,
-          "conservative_ev_pct": null
-        },
-        "NG": {
-          "raw_probability_pct": 48.0,
-          "adjusted_probability_pct": 48.0,
-          "odds": 1.95,
-          "raw_ev_pct": -6.4,
-          "ev_pct": -6.4,
-          "score": 17.408,
-          "conservative_ev_pct": null
-        }
-      },
-      "strongest_market": "1",
-      "strongest_pct": 67.0,
-      "strongest_odds": 1.52,
-      "second_market": "GG",
-      "second_pct": 52.0,
-      "third_pct": 50.0,
-      "recommended_market": "1",
-      "recommended_pct": 67.0,
-      "recommended_odds": 1.52,
-      "recommended_score": 28.9312,
-      "recommended_adjusted_pct": 67.0,
-      "recommended_ev_pct": 1.84,
-      "data_quality_index_pct": null,
-      "candidate_A": true,
-      "candidate_B": true,
-      "b_market": "3+",
-      "b_odds": 1.71,
-      "b_probability_pct": 50.0,
-      "b_market_rank": 4,
-      "b_ev_pct": -14.5,
-      "b_value_warning": "Negative EV; independent review required",
-      "eligible_for_A": true,
-      "eligible_for_B": true,
-      "requires_independent_ai_review": true,
-      "matching_pass": "third_provider_discovery",
-      "rank": 2,
-      "research_only": false,
-      "all_six_probabilities_pct": {
-        "1": 67.0,
-        "X": 19.0,
-        "2": 14.0,
-        "3+": 50.0,
-        "GG": 52.0,
-        "NG": 48.0
-      },
-      "recommended_probability_pct": 67.0,
-      "top_market": "1",
-      "top_probability_pct": 67.0,
-      "b_market_probability_pct": 50.0,
-      "ai_review_status": "pending_independent_review"
-    },
-    {
       "fixture_id": "espn:football:por.1:401885362",
       "match": "FC Famalicao - FC Porto",
       "datetime": "2026-12-21T20:45:00Z",
       "league": "por.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/famalicao-vs-porto",
-      "checked_at_utc": "2026-12-21T08:30:57.720116+00:00",
+      "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -402,7 +274,7 @@
       "eligible_for_B": true,
       "requires_independent_ai_review": true,
       "matching_pass": "third_provider_discovery",
-      "rank": 3,
+      "rank": 2,
       "research_only": false,
       "all_six_probabilities_pct": {
         "1": 12.0,
@@ -425,7 +297,7 @@
       "league": "eng.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/chelsea-vs-aston-villa",
-      "checked_at_utc": "2026-12-21T08:30:57.720116+00:00",
+      "checked_at_utc": "2026-12-21T16:43:45.832024+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -529,7 +401,7 @@
       "eligible_for_B": true,
       "requires_independent_ai_review": true,
       "matching_pass": "third_provider_discovery",
-      "rank": 4,
+      "rank": 3,
       "research_only": false,
       "all_six_probabilities_pct": {
         "1": 49.0,
