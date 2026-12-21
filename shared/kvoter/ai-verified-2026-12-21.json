@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-21",
+  "feed_generated_at_utc": "2026-12-21T08:29:57.983103+00:00",
+  "source": "AI or TipsterArea verified public prices",
+  "fixtures": [
+    {
+      "fixture_id": "espn:football:tur.1:401888220",
+      "league": "tur.1",
+      "home": "Trabzonspor",
+      "away": "Kocaelispor",
+      "start_utc": "2026-12-21T17:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.52,
+          "draw": 4.59,
+          "away": 6.41
+        },
+        "3+": {
+          "over": 1.71
+        },
+        "BTTS": {
+          "yes": 1.77,
+          "no": 1.95
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/trabzonspor-kocaelispor-super-lig-turkiye-960850"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/trabzonspor-kocaelispor-super-lig-turkiye-960850",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/trabzonspor-kocaelispor-super-lig-turkiye-960850",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/trabzonspor-kocaelispor-super-lig-turkiye-960850",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/trabzonspor-kocaelispor-super-lig-turkiye-960850",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/trabzonspor-kocaelispor-super-lig-turkiye-960850",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/trabzonspor-kocaelispor-super-lig-turkiye-960850",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885360",
+      "league": "por.1",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "start_utc": "2026-12-21T18:45:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 23.0,
+          "draw": 11.3,
+          "away": 1.11
+        },
+        "3+": {
+          "over": 1.28
+        },
+        "BTTS": {
+          "yes": 1.93,
+          "no": 1.78
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/rio-ave-benfica-primeira-liga-portugal-960851",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879202",
+      "league": "eng.1",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "start_utc": "2026-12-21T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.14,
+          "draw": 3.96,
+          "away": 3.4
+        },
+        "3+": {
+          "over": 1.53
+        },
+        "BTTS": {
+          "yes": 1.45,
+          "no": 2.59
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/chelsea-aston-villa-premier-league-england-960848",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882765",
+      "league": "esp.1",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "start_utc": "2026-12-21T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.01,
+          "draw": 3.88,
+          "away": 3.84
+        },
+        "3+": {
+          "over": 1.77
+        },
+        "BTTS": {
+          "yes": 1.6,
+          "no": 2.22
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/athletic-bilbao-real-betis-primera-division-spain-960849",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885362",
+      "league": "por.1",
+      "home": "FC Famalicao",
+      "away": "FC Porto",
+      "start_utc": "2026-12-21T20:45:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 8.4,
+          "draw": 4.79,
+          "away": 1.42
+        },
+        "3+": {
+          "over": 1.88
+        },
+        "BTTS": {
+          "yes": 2.05,
+          "no": 1.69
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/famalicao-porto-primeira-liga-portugal-960852",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    }
+  ]
+}
