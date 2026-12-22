@@ -33,8 +33,8 @@
       "double_chance": {
         "source": "https://sportbet.one/sports/soccer/portugal/primeira-liga/sporting-braga-academico-viseu-19913468",
         "prices": [
-          1.07,
-          2.68
+          1.06,
+          2.81
         ]
       },
       "scoreboard": {
@@ -80,5 +80,5 @@
   ],
   "schedule": [],
   "source": "FairXG",
-  "generated_at": "2026-12-22T12:31:29.149325+00:00"
+  "generated_at": "2026-12-22T15:36:47.731591+00:00"
 }
