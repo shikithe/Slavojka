@@ -1,48 +1,24 @@
 {
-  "date": "2026-12-21",
-  "generated_at_utc": "2026-12-21T08:29:57.983103+00:00",
-  "window_start_utc": "2026-12-21T09:00:00+00:00",
-  "window_end_utc": "2026-12-22T08:00:00+00:00",
-  "expires_at_utc": "2026-12-22T08:00:00+00:00",
+  "date": "2026-12-22",
+  "generated_at_utc": "2026-12-22T14:59:53.131774+00:00",
+  "window_start_utc": "2026-12-22T09:00:00+00:00",
+  "window_end_utc": "2026-12-23T08:00:00+00:00",
+  "expires_at_utc": "2026-12-23T08:00:00+00:00",
   "football_candidates": [
     {
-      "fixture_id": "espn:football:tur.1:401888220",
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "league": "tur.1",
-      "start_utc": "2026-12-21T17:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:por.1:401885360",
-      "home": "Rio Ave",
-      "away": "Benfica",
+      "fixture_id": "espn:football:por.1:401885363",
+      "home": "Braga",
+      "away": "Académico de Viseu",
       "league": "por.1",
-      "start_utc": "2026-12-21T18:45:00Z",
+      "start_utc": "2026-12-22T18:45:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:eng.1:401879202",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "league": "eng.1",
-      "start_utc": "2026-12-21T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:esp.1:401882765",
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "league": "esp.1",
-      "start_utc": "2026-12-21T20:00:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:por.1:401885362",
-      "home": "FC Famalicao",
-      "away": "FC Porto",
+      "fixture_id": "espn:football:por.1:401885358",
+      "home": "Sporting CP",
+      "away": "Estoril",
       "league": "por.1",
-      "start_utc": "2026-12-21T20:45:00Z",
+      "start_utc": "2026-12-22T20:45:00Z",
       "sport": "football"
     }
   ],
