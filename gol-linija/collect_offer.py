@@ -16,14 +16,14 @@ import sportbet
 ZONE = ZoneInfo('Europe/Sarajevo')
 SOURCE = 'https://fairxg.com'
 LEAGUES = ('E0', 'SP1', 'D1', 'I1', 'F1', 'N1', 'B1', 'SC0', 'POL', 'CL', 'EL', 'ECL', 'T1',
-           'SWE', 'NOR', 'D2', 'E1', 'SRB', 'AUT', 'SWZ')
-SCHEDULE_COMPETITIONS = ('CL', 'EL', 'ECL', 'T1', 'SWE', 'NOR', 'D2', 'E1', 'SRB', 'AUT', 'SWZ')
+           'SWE', 'NOR', 'D2', 'E1', 'SRB', 'AUT', 'SWZ', 'P1')
+SCHEDULE_COMPETITIONS = ('CL', 'EL', 'ECL', 'T1', 'SWE', 'NOR', 'D2', 'E1', 'SRB', 'AUT', 'SWZ', 'P1')
 SCHEDULE_LEAGUES = tuple(LEAGUES.index(code) for code in SCHEDULE_COMPETITIONS)
 BET365_HUB = 'https://www.bet365.com/hub/en-gb/football/football-competitions/'
 BET365_PAGES = {'CL':'champions-league', 'EL':'europa-league', 'ECL':'conference-league-betting'}
 ESPN = ('eng.1', 'esp.1', 'ger.1', 'ita.1', 'fra.1', 'ned.1', 'bel.1', 'sco.1', None,
         'uefa.champions', 'uefa.europa', 'uefa.europa.conf', 'tur.1',
-        'swe.1', 'nor.1', 'ger.2', 'eng.2', None, 'aut.1', 'sui.1')
+        'swe.1', 'nor.1', 'ger.2', 'eng.2', None, 'aut.1', 'sui.1', 'por.1')
 ALIASES = {'roma':'as roma', 'standard':'standard liege', 'celta':'celta vigo',
            'st gilloise':'union st gilloise', 'gent':'kaa gent',
            'dortmund':'borussia dortmund', 'leverkusen':'bayer leverkusen',
@@ -32,7 +32,9 @@ ALIASES = {'roma':'as roma', 'standard':'standard liege', 'celta':'celta vigo',
            'hull':'hull city', 'nott m forest':'nottingham forest',
            'newcastle':'newcastle united', 'man united':'manchester united',
            'ath madrid':'atletico madrid', 'tottenham':'tottenham hotspur',
-           'vallecano':'rayo vallecano', 'ath bilbao':'athletic club'}
+           'vallecano':'rayo vallecano', 'ath bilbao':'athletic club',
+           'sp braga':'braga', 'sp lisbon':'sporting', 'academico viseu':'academico de viseu',
+           'fc porto':'porto'}
 
 
 RESULTS_LEAGUES = ('engleska/premier-league','spanjolska/laliga','njemacka/bundesliga',
@@ -41,7 +43,7 @@ RESULTS_LEAGUES = ('engleska/premier-league','spanjolska/laliga','njemacka/bunde
                    'europa/liga-prvaka','europa/europska-liga','europa/konferencijska-liga',
                    'turska/super-lig', 'svedska/allsvenskan', 'norveska/eliteserien',
                    'njemacka/2-bundesliga', 'engleska/championship', 'srbija/mozzart-bet-super-liga',
-                   'austrija/bundesliga', 'svicarska/super-league')
+                   'austrija/bundesliga', 'svicarska/super-league', 'portugal/liga-portugal')
 RESULTS_ALIASES = {'korona kielce':'korona','bayern munich':'bayern','ath madrid':'atletico madrid',
                    'man united':'manchester utd','manchester united':'manchester utd',
                    'nott m forest':'nottingham forest','ath bilbao':'athletic bilbao',
@@ -57,7 +59,9 @@ RESULTS_ALIASES = {'korona kielce':'korona','bayern munich':'bayern','ath madrid
                    'sheffield utd':'sheffield united', 'sheff utd':'sheffield united',
                    'wba':'west brom', 'derby county':'derby', 'lincoln city':'lincoln',
                    'wolverhampton':'wolves', 'hamarkameratene':'hamkam', 'kongsvinger il':'kongsvinger',
-                   'austria wien':'austria vienna', 'grazer ak':'grazer', 'scr altach':'altach'}
+                   'austria wien':'austria vienna', 'grazer ak':'grazer', 'scr altach':'altach',
+                   'sp braga':'braga', 'sp lisbon':'sporting', 'estoril praia':'estoril',
+                   'estrela amadora':'estrela', 'nacional madeira':'nacional'}
 BET365_NAMES = {
     'sabah':'sabah fc', 'viking fk':'viking', 'slavia prague':'slavia prag',
     'man utd':'manchester utd', 'aek athens':'aek', 'real betis':'betis',

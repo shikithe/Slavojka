@@ -26,6 +26,7 @@ LEAGUE_PATHS = {
     'SRB':'/sports/soccer/serbia/super-liga',
     'AUT':'/sports/soccer/austria/bundesliga',
     'SWZ':'/sports/soccer/switzerland/super-league',
+    'P1':'/sports/soccer/portugal/primeira-liga',
 }
 
 
