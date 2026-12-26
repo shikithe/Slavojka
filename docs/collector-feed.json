@@ -1,24 +1,128 @@
 {
-  "date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T14:59:53.131774+00:00",
-  "window_start_utc": "2026-12-22T09:00:00+00:00",
-  "window_end_utc": "2026-12-23T08:00:00+00:00",
-  "expires_at_utc": "2026-12-23T08:00:00+00:00",
+  "date": "2026-12-26",
+  "generated_at_utc": "2026-12-26T13:37:55.776989+00:00",
+  "window_start_utc": "2026-12-26T09:00:00+00:00",
+  "window_end_utc": "2026-12-27T08:00:00+00:00",
+  "expires_at_utc": "2026-12-27T08:00:00+00:00",
   "football_candidates": [
     {
-      "fixture_id": "espn:football:por.1:401885363",
-      "home": "Braga",
-      "away": "Académico de Viseu",
-      "league": "por.1",
-      "start_utc": "2026-12-22T18:45:00Z",
+      "fixture_id": "espn:football:eng.1:401879197",
+      "home": "Everton",
+      "away": "Sunderland",
+      "league": "eng.1",
+      "start_utc": "2026-12-26T15:00:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:por.1:401885358",
-      "home": "Sporting CP",
-      "away": "Estoril",
-      "league": "por.1",
-      "start_utc": "2026-12-22T20:45:00Z",
+      "fixture_id": "espn:football:eng.1:401878734",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "league": "eng.1",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879196",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "league": "eng.1",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878731",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "league": "eng.1",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878903",
+      "home": "KV Kortrijk",
+      "away": "Cercle Brugge KSV",
+      "league": "bel.1",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878302",
+      "home": "Celtic",
+      "away": "Motherwell",
+      "league": "sco.1",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878301",
+      "home": "Dundee",
+      "away": "St Mirren",
+      "league": "sco.1",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878300",
+      "home": "Falkirk",
+      "away": "Dundee United",
+      "league": "sco.1",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878297",
+      "home": "St Johnstone",
+      "away": "Aberdeen",
+      "league": "sco.1",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878902",
+      "home": "OH Leuven",
+      "away": "KVC Westerlo",
+      "league": "bel.1",
+      "start_utc": "2026-12-26T17:15:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878733",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "league": "eng.1",
+      "start_utc": "2026-12-26T17:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878298",
+      "home": "Kilmarnock",
+      "away": "Rangers",
+      "league": "sco.1",
+      "start_utc": "2026-12-26T17:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878899",
+      "home": "RAAL La Louvière",
+      "away": "Waasland-Beveren",
+      "league": "bel.1",
+      "start_utc": "2026-12-26T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878898",
+      "home": "Standard Liege",
+      "away": "Union St.-Gilloise",
+      "league": "bel.1",
+      "start_utc": "2026-12-26T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878732",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "league": "eng.1",
+      "start_utc": "2026-12-26T20:00:00Z",
       "sport": "football"
     }
   ],
