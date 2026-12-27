@@ -1,13 +1,22 @@
 {
-  "date": "2026-12-21",
-  "generated_at_utc": "2026-12-21T08:30:24.296331+00:00",
-  "matching_pass": "primary_fuzzy",
-  "espn": 5,
-  "daily_tipster_links": 48,
-  "paired": 5,
-  "pages_checked": 5,
-  "updated": 5,
-  "with_any_quotes": 5,
-  "unpaired": [],
+  "date": "2026-12-27",
+  "generated_at_utc": "2026-12-27T08:19:50.731525+00:00",
+  "matching_pass": "tertiary_alias_kickoff_league",
+  "espn": 9,
+  "daily_tipster_links": 67,
+  "paired": 1,
+  "pages_checked": 0,
+  "updated": 0,
+  "with_any_quotes": 8,
+  "unpaired": [
+    "Heart of Midlothian - Hibernian",
+    "Anderlecht - Sint-Truidense",
+    "Coventry City - Chelsea",
+    "Racing Genk - Lommel SK",
+    "Santa Clara - Estrela",
+    "Manchester United - Nottingham Forest",
+    "KAA Gent - Antwerp",
+    "KV Mechelen - Zulte-Waregem"
+  ],
   "failures": []
 }

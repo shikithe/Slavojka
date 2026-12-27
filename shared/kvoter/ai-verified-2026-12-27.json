@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-27",
+  "feed_generated_at_utc": "2026-12-27T08:19:22.842455+00:00",
+  "source": "AI or TipsterArea verified public prices",
+  "fixtures": [
+    {
+      "fixture_id": "espn:football:sco.1:401878299",
+      "league": "sco.1",
+      "home": "Heart of Midlothian",
+      "away": "Hibernian",
+      "start_utc": "2026-12-27T12:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.57,
+          "draw": 4.25,
+          "away": 5.07
+        },
+        "3+": {
+          "over": 1.51
+        },
+        "BTTS": {
+          "yes": 1.61,
+          "no": 2.18
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/hearts-hibernian-premiership-scotland-961206"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/hearts-hibernian-premiership-scotland-961206",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/hearts-hibernian-premiership-scotland-961206",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/hearts-hibernian-premiership-scotland-961206",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/hearts-hibernian-premiership-scotland-961206",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/hearts-hibernian-premiership-scotland-961206",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/hearts-hibernian-premiership-scotland-961206",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878901",
+      "league": "bel.1",
+      "home": "Anderlecht",
+      "away": "Sint-Truidense",
+      "start_utc": "2026-12-27T12:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.85,
+          "draw": 4.07,
+          "away": 3.84
+        },
+        "3+": {
+          "over": 1.51
+        },
+        "BTTS": {
+          "yes": 1.48,
+          "no": 2.47
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/anderlecht-saint-truiden-pro-league-belgium-961202"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/anderlecht-saint-truiden-pro-league-belgium-961202",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/anderlecht-saint-truiden-pro-league-belgium-961202",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/anderlecht-saint-truiden-pro-league-belgium-961202",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/anderlecht-saint-truiden-pro-league-belgium-961202",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/anderlecht-saint-truiden-pro-league-belgium-961202",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/anderlecht-saint-truiden-pro-league-belgium-961202",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878736",
+      "league": "eng.1",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 4.83,
+          "draw": 4.37,
+          "away": 1.73
+        },
+        "3+": {
+          "over": 1.64
+        },
+        "BTTS": {
+          "yes": 1.58,
+          "no": 2.26
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/coventry-chelsea-premier-league-england-961197"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/coventry-chelsea-premier-league-england-961197",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/coventry-chelsea-premier-league-england-961197",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/coventry-chelsea-premier-league-england-961197",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/coventry-chelsea-premier-league-england-961197",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/coventry-chelsea-premier-league-england-961197",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/coventry-chelsea-premier-league-england-961197",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878905",
+      "league": "bel.1",
+      "home": "Racing Genk",
+      "away": "Lommel SK",
+      "start_utc": "2026-12-27T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.35,
+          "draw": 5.56,
+          "away": 7.8
+        },
+        "3+": {
+          "over": 1.38
+        },
+        "BTTS": {
+          "yes": 1.59,
+          "no": 2.21
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/genk-lommel-pro-league-belgium-961203",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879195",
+      "league": "eng.1",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "start_utc": "2026-12-27T16:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.09,
+          "draw": 3.9,
+          "away": 3.56
+        },
+        "3+": {
+          "over": 1.66
+        },
+        "BTTS": {
+          "yes": 1.51,
+          "no": 2.42
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/manchester-united-nottingham-premier-league-england-961198",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878904",
+      "league": "bel.1",
+      "home": "KAA Gent",
+      "away": "Antwerp",
+      "start_utc": "2026-12-27T17:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.64,
+          "draw": 4.15,
+          "away": 5.07
+        },
+        "3+": {
+          "over": 1.73
+        },
+        "BTTS": {
+          "yes": 1.71,
+          "no": 2.02
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/kaa-gent-royal-antwerp-pro-league-belgium-961204",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878900",
+      "league": "bel.1",
+      "home": "KV Mechelen",
+      "away": "Zulte-Waregem",
+      "start_utc": "2026-12-27T18:15:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 3.05,
+          "draw": 3.47,
+          "away": 2.32
+        },
+        "3+": {
+          "over": 1.81
+        },
+        "BTTS": {
+          "yes": 1.6,
+          "no": 2.19
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/mechelen-zulte-waregem-pro-league-belgium-961205",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878735",
+      "league": "eng.1",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "start_utc": "2026-12-27T19:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 7.9,
+          "draw": 5.08,
+          "away": 1.44
+        },
+        "3+": {
+          "over": 1.64
+        },
+        "BTTS": {
+          "yes": 1.76,
+          "no": 1.97
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/crystal-palace-arsenal-premier-league-england-961199",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    }
+  ]
+}
