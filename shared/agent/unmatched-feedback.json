@@ -1,13 +1,21 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-27",
   "feedback": "ALIASES_RESEARCH_REQUIRED",
-  "source_fingerprint": "302cd08896c7a57e9f89799e7fd0637f8b756371dde8f156bef1b8b875f0e473",
-  "count": 1,
+  "source_fingerprint": "c1f0e4662be22ed58b3be71e8b30c3c4e4bbfd3f90517807eb0defe7a3e74c5d",
+  "count": 2,
   "unmatched": [
     {
-      "fixture_id": "espn:football:esp.1:401882765",
-      "match": "Athletic Club - Real Betis",
-      "league": "esp.1",
+      "fixture_id": "espn:football:bel.1:401878905",
+      "match": "Racing Genk - Lommel SK",
+      "league": "bel.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:bel.1:401878900",
+      "match": "KV Mechelen - Zulte-Waregem",
+      "league": "bel.1",
       "status": "unavailable",
       "reason": "not_in_verified_registry",
       "matching_pass": "third_checked"
