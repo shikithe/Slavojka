@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "model": "FairXG",
   "source_fingerprint": "3940e314f34d76f8ae1f5628f75f9d694075618d7a9205ceb072ba5fe32009fe",
-  "generated_at_utc": "2026-12-27T14:18:41.694629+00:00",
+  "generated_at_utc": "2026-12-27T15:15:24.897799+00:00",
   "coverage": {
     "espn_total": 9,
     "matched": 7,
@@ -43,7 +43,7 @@
       "league": "eng.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/crystal-palace-vs-arsenal",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -170,7 +170,7 @@
       "league": "bel.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/gent-vs-antwerp",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -297,7 +297,7 @@
       "league": "eng.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",

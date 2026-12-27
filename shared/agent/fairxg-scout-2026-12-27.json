@@ -2,7 +2,7 @@
   "schema_version": 3,
   "date": "2026-12-27",
   "model": "FairXG",
-  "generated_at_utc": "2026-12-27T14:18:41.694629+00:00",
+  "generated_at_utc": "2026-12-27T15:15:24.897799+00:00",
   "identity_checks": {
     "status": "SECOND_PASS_COMPLETE",
     "first_pass_checked": 9,
@@ -20,7 +20,7 @@
     "verification_basis": "league + UTC/local date + ordered teams + explicit or validated provider aliases",
     "validation_complete": true
   },
-  "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+  "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
   "source_feed_generated_at_utc": "2026-12-27T08:19:22.842455+00:00",
   "source_feed_sha256": "a4d8aea73cec884dcf2dd1b611c9cb0d997a328e66d6b9096d7b5a001309fb30",
   "source_active_sha256": "f25ea72fcb7dacdc5e71f52c6b0ff0d7812a4b3715481bea9cf5e80632eb24da",
@@ -51,7 +51,7 @@
       "league": "eng.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/crystal-palace-vs-arsenal",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -163,7 +163,7 @@
       "league": "eng.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/coventry-vs-chelsea",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -275,7 +275,7 @@
       "league": "sco.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/hearts-vs-hibernian",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -387,7 +387,7 @@
       "league": "bel.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/gent-vs-antwerp",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -499,7 +499,7 @@
       "league": "eng.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -611,7 +611,7 @@
       "league": "bel.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/anderlecht-vs-st-truiden",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -723,7 +723,7 @@
       "league": "por.1",
       "model": "FairXG",
       "source_url": "https://fairxg.com/sport/football/match/santa-clara-vs-estrela",
-      "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+      "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
       "model_basis": {
         "1X2": "FairXG published headline, may be bookmaker-based",
         "3+": "FairXG published goals model",
@@ -858,7 +858,7 @@
         "league": "eng.1",
         "model": "FairXG",
         "source_url": "https://fairxg.com/sport/football/match/crystal-palace-vs-arsenal",
-        "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+        "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
         "model_basis": {
           "1X2": "FairXG published headline, may be bookmaker-based",
           "3+": "FairXG published goals model",
@@ -985,7 +985,7 @@
         "league": "bel.1",
         "model": "FairXG",
         "source_url": "https://fairxg.com/sport/football/match/gent-vs-antwerp",
-        "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+        "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
         "model_basis": {
           "1X2": "FairXG published headline, may be bookmaker-based",
           "3+": "FairXG published goals model",
@@ -1112,7 +1112,7 @@
         "league": "eng.1",
         "model": "FairXG",
         "source_url": "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
-        "checked_at_utc": "2026-12-27T14:18:41.694629+00:00",
+        "checked_at_utc": "2026-12-27T15:15:24.897799+00:00",
         "model_basis": {
           "1X2": "FairXG published headline, may be bookmaker-based",
           "3+": "FairXG published goals model",
