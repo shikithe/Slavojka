@@ -1,32 +1,48 @@
 {
-  "date": "2026-12-28",
-  "generated_at_utc": "2026-12-28T14:17:58.680125+00:00",
-  "window_start_utc": "2026-12-28T09:00:00+00:00",
-  "window_end_utc": "2026-12-29T08:00:00+00:00",
-  "expires_at_utc": "2026-12-29T08:00:00+00:00",
+  "date": "2026-12-29",
+  "generated_at_utc": "2026-12-29T15:00:54.958556+00:00",
+  "window_start_utc": "2026-12-29T09:00:00+00:00",
+  "window_end_utc": "2026-12-30T08:00:00+00:00",
+  "expires_at_utc": "2026-12-30T08:00:00+00:00",
   "football_candidates": [
     {
-      "fixture_id": "espn:football:por.1:401885354",
-      "home": "Maritimo",
-      "away": "Braga",
+      "fixture_id": "espn:football:por.1:401885357",
+      "home": "Casa Pia",
+      "away": "FC Famalicao",
       "league": "por.1",
-      "start_utc": "2026-12-28T18:00:00Z",
+      "start_utc": "2026-12-29T18:45:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:por.1:401885355",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "league": "por.1",
-      "start_utc": "2026-12-28T18:45:00Z",
+      "fixture_id": "espn:football:eng.1:401879190",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "league": "eng.1",
+      "start_utc": "2026-12-29T19:30:00Z",
       "sport": "football"
     },
     {
-      "fixture_id": "espn:football:por.1:401885352",
-      "home": "FC Porto",
-      "away": "C.D. Nacional",
+      "fixture_id": "espn:football:eng.1:401879186",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "league": "eng.1",
+      "start_utc": "2026-12-29T19:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879192",
+      "home": "Everton",
+      "away": "Manchester City",
+      "league": "eng.1",
+      "start_utc": "2026-12-29T20:15:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885350",
+      "home": "Benfica",
+      "away": "Sporting CP",
       "league": "por.1",
-      "start_utc": "2026-12-28T20:45:00Z",
+      "start_utc": "2026-12-29T20:45:00Z",
       "sport": "football"
     }
   ],
