@@ -1,10 +1,15 @@
 Br. | Datum/sat | Utakmica | 1 | X | 2 | 3+ | GG | NG
-1 | 2026-12-27T12:00:00Z | Heart of Midlothian - Hibernian | 1.57 | 4.25 | 5.07 | 1.51 | 1.61 | 2.18
-2 | 2026-12-27T12:30:00Z | Anderlecht - Sint-Truidense | 1.85 | 4.07 | 3.84 | 1.51 | 1.48 | 2.47
-3 | 2026-12-27T14:00:00Z | Coventry City - Chelsea | 4.83 | 4.37 | 1.73 | 1.64 | 1.58 | 2.26
-4 | 2026-12-27T15:00:00Z | Racing Genk - Lommel SK | 1.35 | 5.56 | 7.8 | 1.38 | 1.59 | 2.21
-5 | 2026-12-27T15:30:00Z | Santa Clara - Estrela | - | - | - | - | - | -
-6 | 2026-12-27T16:30:00Z | Manchester United - Nottingham Forest | 2.09 | 3.9 | 3.56 | 1.66 | 1.51 | 2.42
-7 | 2026-12-27T17:30:00Z | KAA Gent - Antwerp | 1.64 | 4.15 | 5.07 | 1.73 | 1.71 | 2.02
-8 | 2026-12-27T18:15:00Z | KV Mechelen - Zulte-Waregem | 3.05 | 3.47 | 2.32 | 1.81 | 1.6 | 2.19
-9 | 2026-12-27T19:00:00Z | Crystal Palace - Arsenal | 7.9 | 5.08 | 1.44 | 1.64 | 1.76 | 1.97
+1 | 2026-12-30T19:30:00Z | Coventry City - Brentford | 4.62 | 4.26 | 1.77 | 1.66 | 1.58 | 2.26
+2 | 2026-12-30T19:30:00Z | Crystal Palace - AFC Bournemouth | 3.84 | 3.9 | 2.01 | 1.74 | 1.58 | 2.26
+3 | 2026-12-30T19:30:00Z | Fulham - Arsenal | 7.01 | 4.52 | 1.54 | 1.86 | 1.89 | 1.83
+4 | 2026-12-30T19:30:00Z | Manchester United - Sunderland | 1.6 | 4.57 | 5.89 | 1.69 | 1.69 | 2.07
+5 | 2026-12-30T19:30:00Z | Newcastle United - Nottingham Forest | 2.17 | 3.64 | 3.58 | 1.89 | 1.66 | 2.12
+6 | 2026-12-30T19:45:00Z | Aberdeen - Motherwell | 2.18 | 3.55 | 3.03 | 1.71 | 1.58 | 2.23
+7 | 2026-12-30T19:45:00Z | Dundee United - Celtic | 5.37 | 4.7 | 1.49 | 1.32 | 1.45 | 2.56
+8 | 2026-12-30T19:45:00Z | Hibernian - St Mirren | 1.71 | 3.86 | 4.42 | 1.68 | 1.66 | 2.09
+9 | 2026-12-30T19:45:00Z | Kilmarnock - Falkirk | 2.13 | 3.6 | 3.11 | 1.64 | 1.53 | 2.34
+10 | 2026-12-30T19:45:00Z | Rangers - Dundee | 1.11 | 8.6 | 19.0 | 1.27 | 1.99 | 1.73
+11 | 2026-12-30T19:45:00Z | St Johnstone - Heart of Midlothian | 4.88 | 4.3 | 1.58 | 1.46 | 1.56 | 2.28
+12 | 2026-12-30T20:15:00Z | Aston Villa - Liverpool | 2.64 | 4.06 | 2.56 | 1.43 | 1.36 | 2.93
+13 | 2026-12-30T20:15:00Z | Estoril - Alverca | - | - | - | - | - | -
+14 | 2026-12-30T20:15:00Z | Ipswich Town - Chelsea | - | - | - | - | - | -
