@@ -1,19 +1,24 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "feedback": "HISTORY_READY",
-  "espn_generated_at_utc": "2026-12-27T08:19:22.842455+00:00",
-  "history_generated_at_utc": "2026-12-27T08:20:23.889858+00:00",
+  "espn_generated_at_utc": "2026-12-30T09:46:38.180537+00:00",
+  "history_generated_at_utc": "2026-12-30T09:47:28.064247+00:00",
   "fixture_ids": [
-    "espn:football:sco.1:401878299",
-    "espn:football:bel.1:401878901",
-    "espn:football:eng.1:401878736",
-    "espn:football:bel.1:401878905",
-    "espn:football:por.1:401885351",
-    "espn:football:eng.1:401879195",
-    "espn:football:bel.1:401878904",
-    "espn:football:bel.1:401878900",
-    "espn:football:eng.1:401878735"
+    "espn:football:eng.1:401878730",
+    "espn:football:eng.1:401879193",
+    "espn:football:eng.1:401879191",
+    "espn:football:eng.1:401879188",
+    "espn:football:eng.1:401879187",
+    "espn:football:sco.1:401878296",
+    "espn:football:sco.1:401878295",
+    "espn:football:sco.1:401878294",
+    "espn:football:sco.1:401878293",
+    "espn:football:sco.1:401878292",
+    "espn:football:sco.1:401878291",
+    "espn:football:eng.1:401879194",
+    "espn:football:eng.1:401879189",
+    "espn:football:por.1:401885356"
   ],
-  "count": 9,
-  "checked_at_utc": "2026-12-27T15:15:09.053489+00:00"
+  "count": 14,
+  "checked_at_utc": "2026-12-30T09:47:29.479796+00:00"
 }
