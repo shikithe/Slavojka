@@ -1,25 +1,8 @@
 {
-  "date": "2026-12-27",
-  "feedback": "ALIASES_RESEARCH_REQUIRED",
-  "source_fingerprint": "3940e314f34d76f8ae1f5628f75f9d694075618d7a9205ceb072ba5fe32009fe",
-  "count": 2,
-  "unmatched": [
-    {
-      "fixture_id": "espn:football:bel.1:401878905",
-      "match": "Racing Genk - Lommel SK",
-      "league": "bel.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    },
-    {
-      "fixture_id": "espn:football:bel.1:401878900",
-      "match": "KV Mechelen - Zulte-Waregem",
-      "league": "bel.1",
-      "status": "unavailable",
-      "reason": "not_in_verified_registry",
-      "matching_pass": "third_checked"
-    }
-  ],
+  "date": "2026-12-30",
+  "feedback": "ALIASES_COMPLETE",
+  "source_fingerprint": "387751cb9f3baa1767f1b52b7df8093572b7087575afc2da1a3e4e8c6c948304",
+  "count": 0,
+  "unmatched": [],
   "instructions": "Research provider presence and team aliases independently; require source URLs and ordered home/away, same league and date. Never invent probabilities."
 }
