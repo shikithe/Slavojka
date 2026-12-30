@@ -1,48 +1,120 @@
 {
-  "date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T15:00:54.958556+00:00",
-  "window_start_utc": "2026-12-29T09:00:00+00:00",
-  "window_end_utc": "2026-12-30T08:00:00+00:00",
-  "expires_at_utc": "2026-12-30T08:00:00+00:00",
+  "date": "2026-12-30",
+  "generated_at_utc": "2026-12-30T09:46:38.180537+00:00",
+  "window_start_utc": "2026-12-30T09:00:00+00:00",
+  "window_end_utc": "2026-12-31T08:00:00+00:00",
+  "expires_at_utc": "2026-12-31T08:00:00+00:00",
   "football_candidates": [
     {
-      "fixture_id": "espn:football:por.1:401885357",
-      "home": "Casa Pia",
-      "away": "FC Famalicao",
+      "fixture_id": "espn:football:eng.1:401878730",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "league": "eng.1",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879193",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "league": "eng.1",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879191",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "league": "eng.1",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879188",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "league": "eng.1",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879187",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "league": "eng.1",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878296",
+      "home": "Aberdeen",
+      "away": "Motherwell",
+      "league": "sco.1",
+      "start_utc": "2026-12-30T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878295",
+      "home": "Dundee United",
+      "away": "Celtic",
+      "league": "sco.1",
+      "start_utc": "2026-12-30T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878294",
+      "home": "Hibernian",
+      "away": "St Mirren",
+      "league": "sco.1",
+      "start_utc": "2026-12-30T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878293",
+      "home": "Kilmarnock",
+      "away": "Falkirk",
+      "league": "sco.1",
+      "start_utc": "2026-12-30T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878292",
+      "home": "Rangers",
+      "away": "Dundee",
+      "league": "sco.1",
+      "start_utc": "2026-12-30T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878291",
+      "home": "St Johnstone",
+      "away": "Heart of Midlothian",
+      "league": "sco.1",
+      "start_utc": "2026-12-30T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879194",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "league": "eng.1",
+      "start_utc": "2026-12-30T20:15:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879189",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "league": "eng.1",
+      "start_utc": "2026-12-30T20:15:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885356",
+      "home": "Estoril",
+      "away": "Alverca",
       "league": "por.1",
-      "start_utc": "2026-12-29T18:45:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:eng.1:401879190",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "league": "eng.1",
-      "start_utc": "2026-12-29T19:30:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:eng.1:401879186",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "league": "eng.1",
-      "start_utc": "2026-12-29T19:30:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:eng.1:401879192",
-      "home": "Everton",
-      "away": "Manchester City",
-      "league": "eng.1",
-      "start_utc": "2026-12-29T20:15:00Z",
-      "sport": "football"
-    },
-    {
-      "fixture_id": "espn:football:por.1:401885350",
-      "home": "Benfica",
-      "away": "Sporting CP",
-      "league": "por.1",
-      "start_utc": "2026-12-29T20:45:00Z",
+      "start_utc": "2026-12-30T20:15:00Z",
       "sport": "football"
     }
   ],
