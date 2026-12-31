@@ -1,1544 +1,5 @@
 [
   {
-    "start": 1798185600000,
-    "end": 1798531200000,
-    "matches": [
-      {
-        "id": "fairxg:2026-12-26T12:30:00+00:00:/sport/football/match/aston-villa-vs-leeds",
-        "league": 0,
-        "home": "Aston Villa",
-        "away": "Leeds",
-        "start": 1798288200000,
-        "prices": [
-          2.36,
-          3.74,
-          3.24,
-          1.83,
-          2.0,
-          1.33
-        ],
-        "probabilities": [
-          42,
-          27,
-          31,
-          55,
-          50,
-          75
-        ],
-        "source": "https://fairxg.com/sport/football/match/aston-villa-vs-leeds",
-        "rezultati": {
-          "event": "trVrmRq2",
-          "home": "W00wmLO0",
-          "away": "tUxUbLR2"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/premier-league/aston-villa-leeds-19891159",
-          "prices": [
-            1.29,
-            1.66
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261226",
-          "event": "401878737"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T12:30:00+00:00:/sport/football/match/club-brugge-vs-charleroi",
-        "league": 6,
-        "home": "Club Brugge",
-        "away": "Charleroi",
-        "start": 1798288200000,
-        "prices": [
-          1.63,
-          4.85,
-          5.56,
-          1.65,
-          1.55,
-          1.18
-        ],
-        "probabilities": [
-          61,
-          21,
-          18,
-          61,
-          65,
-          85
-        ],
-        "source": "https://fairxg.com/sport/football/match/club-brugge-vs-charleroi",
-        "rezultati": {
-          "event": "byV0ADwf",
-          "home": "rgTHIK74",
-          "away": "WIPDJ0hb"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/belgium/pro-league/club-brugge-charleroi-20103073",
-          "prices": [
-            1.07,
-            2.9
-          ]
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T12:30:00+00:00:/sport/football/match/bolton-vs-burnley",
-        "league": 16,
-        "home": "Bolton",
-        "away": "Burnley",
-        "start": 1798288200000,
-        "prices": [
-          2.11,
-          4.07,
-          3.57,
-          1.66,
-          1.71,
-          1.23
-        ],
-        "probabilities": [
-          47,
-          25,
-          28,
-          60,
-          58,
-          81
-        ],
-        "source": "https://fairxg.com/sport/football/match/bolton-vs-burnley",
-        "rezultati": {
-          "event": "GCq3Pjvo",
-          "home": "Or1bBrWD",
-          "away": "z3dmTMMO"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/bolton-burnley-20103089",
-          "prices": [
-            1.38,
-            1.6
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401880075"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T12:30:00+00:00:/sport/football/match/sheffield-united-vs-middlesbrough",
-        "league": 16,
-        "home": "Sheffield United",
-        "away": "Middlesbrough",
-        "start": 1798288200000,
-        "prices": [
-          3.04,
-          3.77,
-          2.46,
-          1.77,
-          1.91,
-          1.3
-        ],
-        "probabilities": [
-          33,
-          27,
-          41,
-          57,
-          52,
-          77
-        ],
-        "source": "https://fairxg.com/sport/football/match/sheffield-united-vs-middlesbrough",
-        "rezultati": {
-          "event": "WMEUaXFc",
-          "home": "MeKPSerA",
-          "away": "6F0lvLNC"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/sheff-utd-middlesbrough-20103088",
-          "prices": [
-            1.64,
-            1.33
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401879681"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/everton-vs-sunderland",
-        "league": 0,
-        "home": "Everton",
-        "away": "Sunderland",
-        "start": 1798297200000,
-        "prices": [
-          1.91,
-          3.76,
-          4.76,
-          2.05,
-          2.25,
-          1.41
-        ],
-        "probabilities": [
-          52,
-          27,
-          21,
-          49,
-          44,
-          71
-        ],
-        "source": "https://fairxg.com/sport/football/match/everton-vs-sunderland",
-        "rezultati": {
-          "event": "CpC83nUr",
-          "home": "KluSTr9s",
-          "away": "WSzc94ws"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/premier-league/everton-sunderland-19893743",
-          "prices": [
-            1.18,
-            1.89
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261226",
-          "event": "401879197"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/fulham-vs-brighton",
-        "league": 0,
-        "home": "Fulham",
-        "away": "Brighton",
-        "start": 1798297200000,
-        "prices": [
-          3.86,
-          3.88,
-          2.07,
-          1.92,
-          2.07,
-          1.35
-        ],
-        "probabilities": [
-          26,
-          26,
-          48,
-          52,
-          48,
-          74
-        ],
-        "source": "https://fairxg.com/sport/football/match/fulham-vs-brighton",
-        "rezultati": {
-          "event": "pCPF1Qbe",
-          "home": "69ZiU2Om",
-          "away": "2XrRecc3"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/premier-league/fulham-brighton-19893741",
-          "prices": [
-            1.89,
-            1.21
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261226",
-          "event": "401878734"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/ipswich-vs-brentford",
-        "league": 0,
-        "home": "Ipswich",
-        "away": "Brentford",
-        "start": 1798297200000,
-        "prices": [
-          4.43,
-          4.35,
-          1.84,
-          1.74,
-          1.78,
-          1.26
-        ],
-        "probabilities": [
-          23,
-          23,
-          54,
-          58,
-          56,
-          80
-        ],
-        "source": "https://fairxg.com/sport/football/match/ipswich-vs-brentford",
-        "rezultati": {
-          "event": "pWF9N7LE",
-          "home": "thqhB2MB",
-          "away": "xYe7DwID"
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261226",
-          "event": "401879196"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/tottenham-vs-bournemouth",
-        "league": 0,
-        "home": "Tottenham",
-        "away": "Bournemouth",
-        "start": 1798297200000,
-        "prices": [
-          2.17,
-          3.87,
-          3.55,
-          1.81,
-          1.98,
-          1.32
-        ],
-        "probabilities": [
-          46,
-          26,
-          28,
-          55,
-          51,
-          76
-        ],
-        "source": "https://fairxg.com/sport/football/match/tottenham-vs-bournemouth",
-        "rezultati": {
-          "event": "fP7eE3r1",
-          "home": "UDg08Ohm",
-          "away": "OtpNdwrc"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/premier-league/tottenham-bournemouth-19893746",
-          "prices": [
-            1.35,
-            1.61
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261226",
-          "event": "401878731"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/celtic-vs-motherwell",
-        "league": 7,
-        "home": "Celtic",
-        "away": "Motherwell",
-        "start": 1798297200000,
-        "prices": [
-          1.42,
-          5.67,
-          8.5,
-          1.82,
-          1.53,
-          1.17
-        ],
-        "probabilities": [
-          71,
-          18,
-          12,
-          55,
-          65,
-          85
-        ],
-        "source": "https://fairxg.com/sport/football/match/celtic-vs-motherwell",
-        "rezultati": {
-          "event": "l0CFnqLr",
-          "home": "QFKRRD8M",
-          "away": "YuW7ZfMM"
-        },
-        "scoreboard": {
-          "league": "sco.1",
-          "date": "20261226",
-          "event": "401878302"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/dundee-vs-st-mirren",
-        "league": 7,
-        "home": "Dundee",
-        "away": "St Mirren",
-        "start": 1798297200000,
-        "prices": [
-          2.5,
-          3.77,
-          2.98,
-          1.78,
-          1.95,
-          1.31
-        ],
-        "probabilities": [
-          40,
-          27,
-          34,
-          56,
-          51,
-          76
-        ],
-        "source": "https://fairxg.com/sport/football/match/dundee-vs-st-mirren",
-        "rezultati": {
-          "event": "dQFNpNke",
-          "home": "hjIyrgaj",
-          "away": "tAVXZEyT"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/scotland/premiership/dundee-fc-st-mirren-20105597",
-          "prices": [
-            1.44,
-            1.48
-          ]
-        },
-        "scoreboard": {
-          "league": "sco.1",
-          "date": "20261226",
-          "event": "401878301"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/falkirk-vs-dundee-united",
-        "league": 7,
-        "home": "Falkirk",
-        "away": "Dundee United",
-        "start": 1798297200000,
-        "prices": [
-          2.92,
-          3.84,
-          2.52,
-          1.66,
-          1.76,
-          1.25
-        ],
-        "probabilities": [
-          34,
-          26,
-          40,
-          60,
-          57,
-          80
-        ],
-        "source": "https://fairxg.com/sport/football/match/falkirk-vs-dundee-united",
-        "rezultati": {
-          "event": "4jJVr1K7",
-          "home": "nHDF1ZUj",
-          "away": "8QEB2FFp"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/scotland/premiership/falkirk-dundee-utd-20105595",
-          "prices": [
-            1.49,
-            1.45
-          ]
-        },
-        "scoreboard": {
-          "league": "sco.1",
-          "date": "20261226",
-          "event": "401878300"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/st-johnstone-vs-aberdeen",
-        "league": 7,
-        "home": "St Johnstone",
-        "away": "Aberdeen",
-        "start": 1798297200000,
-        "prices": [
-          2.57,
-          3.93,
-          2.81,
-          1.77,
-          1.9,
-          1.3
-        ],
-        "probabilities": [
-          39,
-          25,
-          36,
-          56,
-          53,
-          77
-        ],
-        "source": "https://fairxg.com/sport/football/match/st-johnstone-vs-aberdeen",
-        "rezultati": {
-          "event": "0fAfaM4l",
-          "home": "ULK83EjM",
-          "away": "AmdbMiWq"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/scotland/premiership/st-johnstone-aberdeen-20105596",
-          "prices": [
-            1.39,
-            1.53
-          ]
-        },
-        "scoreboard": {
-          "league": "sco.1",
-          "date": "20261226",
-          "event": "401878297"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/blackburn-vs-birmingham",
-        "league": 16,
-        "home": "Blackburn",
-        "away": "Birmingham",
-        "start": 1798297200000,
-        "prices": [
-          3.07,
-          3.57,
-          2.53,
-          1.92,
-          2.16,
-          1.38
-        ],
-        "probabilities": [
-          33,
-          28,
-          39,
-          52,
-          46,
-          73
-        ],
-        "source": "https://fairxg.com/sport/football/match/blackburn-vs-birmingham",
-        "rezultati": {
-          "event": "ADHVsafC",
-          "home": "6Nl8nagD",
-          "away": "SWk4muv7"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/blackburn-birmingham-20105641",
-          "prices": [
-            1.73,
-            1.28
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401880076"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/cardiff-vs-millwall",
-        "league": 16,
-        "home": "Cardiff",
-        "away": "Millwall",
-        "start": 1798297200000,
-        "prices": [
-          2.06,
-          4.14,
-          3.66,
-          1.63,
-          1.67,
-          1.22
-        ],
-        "probabilities": [
-          48,
-          24,
-          27,
-          61,
-          60,
-          82
-        ],
-        "source": "https://fairxg.com/sport/football/match/cardiff-vs-millwall",
-        "rezultati": {
-          "event": "GEENOXSa",
-          "home": "hO8wh6aP",
-          "away": "6uz2cJBL"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/cardiff-millwall-20105640",
-          "prices": [
-            1.34,
-            1.71
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401880074"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/charlton-vs-southampton",
-        "league": 16,
-        "home": "Charlton",
-        "away": "Southampton",
-        "start": 1798297200000,
-        "prices": [
-          3.15,
-          3.83,
-          2.37,
-          1.74,
-          1.86,
-          1.28
-        ],
-        "probabilities": [
-          32,
-          26,
-          42,
-          58,
-          54,
-          78
-        ],
-        "source": "https://fairxg.com/sport/football/match/charlton-vs-southampton",
-        "rezultati": {
-          "event": "86WlmfWi",
-          "home": "fXf5mQ7t",
-          "away": "WdKOwxDM"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/charlton-southampton-20105632",
-          "prices": [
-            1.88,
-            1.24
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401880073"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/lincoln-vs-west-brom",
-        "league": 16,
-        "home": "Lincoln",
-        "away": "West Brom",
-        "start": 1798297200000,
-        "prices": [
-          5.12,
-          3.88,
-          1.83,
-          2.09,
-          2.17,
-          1.38
-        ],
-        "probabilities": [
-          20,
-          26,
-          55,
-          48,
-          46,
-          72
-        ],
-        "source": "https://fairxg.com/sport/football/match/lincoln-vs-west-brom",
-        "rezultati": {
-          "event": "fNUdoY04",
-          "home": "hrHTRs5B",
-          "away": "CCBWpzjj"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/lincoln-city-west-brom-20105639",
-          "prices": [
-            1.81,
-            1.21
-          ]
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/portsmouth-vs-watford",
-        "league": 16,
-        "home": "Portsmouth",
-        "away": "Watford",
-        "start": 1798297200000,
-        "prices": [
-          1.98,
-          3.75,
-          4.39,
-          2.02,
-          2.16,
-          1.38
-        ],
-        "probabilities": [
-          51,
-          27,
-          23,
-          49,
-          46,
-          72
-        ],
-        "source": "https://fairxg.com/sport/football/match/portsmouth-vs-watford",
-        "rezultati": {
-          "event": "2mY4qCVG",
-          "home": "zckREQFJ",
-          "away": "UmMRoGzp"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/portsmouth-watford-20105637",
-          "prices": [
-            1.21,
-            1.87
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401880071"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/preston-vs-derby",
-        "league": 16,
-        "home": "Preston",
-        "away": "Derby",
-        "start": 1798297200000,
-        "prices": [
-          2.49,
-          3.57,
-          3.14,
-          1.93,
-          2.16,
-          1.38
-        ],
-        "probabilities": [
-          40,
-          28,
-          32,
-          52,
-          46,
-          72
-        ],
-        "source": "https://fairxg.com/sport/football/match/preston-vs-derby",
-        "rezultati": {
-          "event": "z1WCsj0T",
-          "home": "x8IDVcbi",
-          "away": "Iug0YO0Q"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/preston-derby-20105633",
-          "prices": [
-            1.37,
-            1.53
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401880070"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/qpr-vs-bristol-city",
-        "league": 16,
-        "home": "QPR",
-        "away": "Bristol City",
-        "start": 1798297200000,
-        "prices": [
-          1.75,
-          4.19,
-          5.22,
-          1.91,
-          1.89,
-          1.29
-        ],
-        "probabilities": [
-          57,
-          24,
-          19,
-          52,
-          53,
-          77
-        ],
-        "source": "https://fairxg.com/sport/football/match/qpr-vs-bristol-city",
-        "rezultati": {
-          "event": "6qNrxUNj",
-          "home": "lrMHUHDc",
-          "away": "MahqU27I"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/qpr-bristol-city-20105638",
-          "prices": [
-            1.16,
-            2.13
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401880069"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/stoke-vs-wrexham",
-        "league": 16,
-        "home": "Stoke",
-        "away": "Wrexham",
-        "start": 1798297200000,
-        "prices": [
-          2.37,
-          3.54,
-          3.39,
-          2.0,
-          2.25,
-          1.41
-        ],
-        "probabilities": [
-          42,
-          28,
-          30,
-          50,
-          44,
-          71
-        ],
-        "source": "https://fairxg.com/sport/football/match/stoke-vs-wrexham",
-        "rezultati": {
-          "event": "lSCVMBcC",
-          "home": "hSUajdSS",
-          "away": "IgO7K1ZA"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/stoke-wrexham-20105634",
-          "prices": [
-            1.26,
-            1.62
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401879680"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/west-ham-vs-norwich",
-        "league": 16,
-        "home": "West Ham",
-        "away": "Norwich",
-        "start": 1798297200000,
-        "prices": [
-          1.86,
-          4.23,
-          4.43,
-          1.72,
-          1.73,
-          1.24
-        ],
-        "probabilities": [
-          54,
-          24,
-          23,
-          58,
-          58,
-          81
-        ],
-        "source": "https://fairxg.com/sport/football/match/west-ham-vs-norwich",
-        "rezultati": {
-          "event": "4zDxbBpA",
-          "home": "Cxq57r8g",
-          "away": "Qo6off6p"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/west-ham-norwich-20105635",
-          "prices": [
-            1.19,
-            2.05
-          ]
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T15:00:00+00:00:/sport/football/match/wolves-vs-swansea",
-        "league": 16,
-        "home": "Wolves",
-        "away": "Swansea",
-        "start": 1798297200000,
-        "prices": [
-          1.84,
-          4.04,
-          4.81,
-          1.91,
-          1.95,
-          1.31
-        ],
-        "probabilities": [
-          54,
-          25,
-          21,
-          52,
-          51,
-          76
-        ],
-        "source": "https://fairxg.com/sport/football/match/wolves-vs-swansea",
-        "rezultati": {
-          "event": "dhGwLkSO",
-          "home": "j3Azpf5d",
-          "away": "K6xezbY7"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/championship/wolverhampton-swansea-20105636",
-          "prices": [
-            1.1,
-            2.43
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.2",
-          "date": "20261226",
-          "event": "401879678"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T17:15:00+00:00:/sport/football/match/oud-heverlee-leuven-vs-westerlo",
-        "league": 6,
-        "home": "Oud-Heverlee Leuven",
-        "away": "Westerlo",
-        "start": 1798305300000,
-        "prices": [
-          2.06,
-          4.08,
-          3.71,
-          1.67,
-          1.72,
-          1.24
-        ],
-        "probabilities": [
-          49,
-          24,
-          27,
-          60,
-          58,
-          81
-        ],
-        "source": "https://fairxg.com/sport/football/match/oud-heverlee-leuven-vs-westerlo",
-        "scoreboard": {
-          "league": "bel.1",
-          "date": "20261226",
-          "event": "401878902"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T17:30:00+00:00:/sport/football/match/hull-vs-liverpool",
-        "league": 0,
-        "home": "Hull",
-        "away": "Liverpool",
-        "start": 1798306200000,
-        "prices": [
-          5.89,
-          4.87,
-          1.6,
-          1.78,
-          1.87,
-          1.29
-        ],
-        "probabilities": [
-          17,
-          21,
-          62,
-          56,
-          53,
-          78
-        ],
-        "source": "https://fairxg.com/sport/football/match/hull-vs-liverpool",
-        "rezultati": {
-          "event": "hxTNa4T7",
-          "home": "S66R0t75",
-          "away": "lId4TMwf"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/premier-league/hull-liverpool-19895869",
-          "prices": [
-            2.53,
-            1.09
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261226",
-          "event": "401878733"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T17:45:00+00:00:/sport/football/match/kilmarnock-vs-rangers",
-        "league": 7,
-        "home": "Kilmarnock",
-        "away": "Rangers",
-        "start": 1798307100000,
-        "prices": [
-          6.32,
-          5.13,
-          1.55,
-          1.67,
-          1.52,
-          1.17
-        ],
-        "probabilities": [
-          16,
-          20,
-          65,
-          60,
-          66,
-          86
-        ],
-        "source": "https://fairxg.com/sport/football/match/kilmarnock-vs-rangers",
-        "rezultati": {
-          "event": "UBJO4rsR",
-          "home": "jX8ezy7G",
-          "away": "8vAWQXNS"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/scotland/premiership/kilmarnock-rangers-20108277",
-          "prices": [
-            3.38,
-            1.02
-          ]
-        },
-        "scoreboard": {
-          "league": "sco.1",
-          "date": "20261226",
-          "event": "401878298"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T19:45:00+00:00:/sport/football/match/raal-la-louviere-vs-beveren",
-        "league": 6,
-        "home": "RAAL La Louviere",
-        "away": "Beveren",
-        "start": 1798314300000,
-        "prices": [
-          3.08,
-          3.75,
-          2.45,
-          1.78,
-          1.93,
-          1.31
-        ],
-        "probabilities": [
-          32,
-          27,
-          41,
-          56,
-          52,
-          77
-        ],
-        "source": "https://fairxg.com/sport/football/match/raal-la-louviere-vs-beveren",
-        "rezultati": {
-          "event": "WMY1UYUP",
-          "home": "K0H6jm7P",
-          "away": "QaqfE8WE"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T19:45:00+00:00:/sport/football/match/standard-vs-st-gilloise",
-        "league": 6,
-        "home": "Standard",
-        "away": "St. Gilloise",
-        "start": 1798314300000,
-        "prices": [
-          6.22,
-          4.32,
-          1.65,
-          2.04,
-          1.96,
-          1.32
-        ],
-        "probabilities": [
-          16,
-          23,
-          61,
-          49,
-          51,
-          76
-        ],
-        "source": "https://fairxg.com/sport/football/match/standard-vs-st-gilloise",
-        "rezultati": {
-          "event": "futNHeoK",
-          "home": "vsnvCI6G",
-          "away": "407h8Ird"
-        },
-        "scoreboard": {
-          "league": "bel.1",
-          "date": "20261226",
-          "event": "401878898"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-26T20:00:00+00:00:/sport/football/match/newcastle-vs-man-city",
-        "league": 0,
-        "home": "Newcastle",
-        "away": "Man City",
-        "start": 1798315200000,
-        "prices": [
-          4.23,
-          4.47,
-          1.85,
-          1.69,
-          1.8,
-          1.26
-        ],
-        "probabilities": [
-          24,
-          22,
-          54,
-          59,
-          56,
-          79
-        ],
-        "source": "https://fairxg.com/sport/football/match/newcastle-vs-man-city",
-        "rezultati": {
-          "event": "MB9mGPDl",
-          "home": "p6ahwuwJ",
-          "away": "Wtn9Stg0"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/premier-league/newcastle-man-city-19898313",
-          "prices": [
-            1.91,
-            1.24
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261226",
-          "event": "401878732"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-27T12:00:00+00:00:/sport/football/match/hearts-vs-hibernian",
-        "league": 7,
-        "home": "Hearts",
-        "away": "Hibernian",
-        "start": 1798372800000,
-        "prices": [
-          1.38,
-          5.75,
-          9.71,
-          1.98,
-          1.61,
-          1.2
-        ],
-        "probabilities": [
-          72,
-          17,
-          10,
-          51,
-          62,
-          83
-        ],
-        "source": "https://fairxg.com/sport/football/match/hearts-vs-hibernian",
-        "rezultati": {
-          "event": "dp6H64CE",
-          "home": "0rGrwwNc",
-          "away": "f5Fnxcx4"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/scotland/premiership/hearts-hibernian-20124149",
-          "prices": [
-            1.12,
-            2.31
-          ]
-        },
-        "scoreboard": {
-          "league": "sco.1",
-          "date": "20261227",
-          "event": "401878299"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-27T12:30:00+00:00:/sport/football/match/anderlecht-vs-st-truiden",
-        "league": 6,
-        "home": "Anderlecht",
-        "away": "St Truiden",
-        "start": 1798374600000,
-        "prices": [
-          2.18,
-          4.06,
-          3.38,
-          1.63,
-          1.69,
-          1.23
-        ],
-        "probabilities": [
-          46,
-          25,
-          30,
-          61,
-          59,
-          82
-        ],
-        "source": "https://fairxg.com/sport/football/match/anderlecht-vs-st-truiden",
-        "rezultati": {
-          "event": "zJNuNjNa",
-          "home": "vslqAKNo",
-          "away": "d2EjBxMM"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/belgium/pro-league/anderlecht-sint-truiden-20124663",
-          "prices": [
-            1.23,
-            1.93
-          ]
-        }
-      },
-      {
-        "id": "fairxg:2026-12-27T14:00:00+00:00:/sport/football/match/coventry-vs-chelsea",
-        "league": 0,
-        "home": "Coventry",
-        "away": "Chelsea",
-        "start": 1798380000000,
-        "prices": [
-          4.78,
-          4.67,
-          1.73,
-          1.65,
-          1.64,
-          1.21
-        ],
-        "probabilities": [
-          21,
-          21,
-          58,
-          60,
-          61,
-          83
-        ],
-        "source": "https://fairxg.com/sport/football/match/coventry-vs-chelsea",
-        "rezultati": {
-          "event": "8lNUAUy9",
-          "home": "GOvB22xg",
-          "away": "4fGZN2oK"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/premier-league/coventry-chelsea-19913437",
-          "prices": [
-            2.2,
-            1.17
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261227",
-          "event": "401878736"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-27T15:00:00+00:00:/sport/football/match/genk-vs-lommel-sk",
-        "league": 6,
-        "home": "Genk",
-        "away": "Lommel SK",
-        "start": 1798383600000,
-        "prices": [
-          1.81,
-          4.23,
-          4.7,
-          1.78,
-          1.77,
-          1.25
-        ],
-        "probabilities": [
-          55,
-          24,
-          21,
-          56,
-          56,
-          80
-        ],
-        "source": "https://fairxg.com/sport/football/match/genk-vs-lommel-sk",
-        "rezultati": {
-          "event": "rqRmLUiC",
-          "home": "r3jWUIiN",
-          "away": "8EyXqyoo"
-        },
-        "scoreboard": {
-          "league": "bel.1",
-          "date": "20261227",
-          "event": "401878905"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-27T15:30:00+00:00:/sport/football/match/santa-clara-vs-estrela",
-        "league": 20,
-        "home": "Santa Clara",
-        "away": "Estrela",
-        "start": 1798385400000,
-        "prices": [
-          2.05,
-          3.72,
-          4.11,
-          2.15,
-          2.32,
-          1.43
-        ],
-        "probabilities": [
-          49,
-          27,
-          24,
-          46,
-          43,
-          70
-        ],
-        "source": "https://fairxg.com/sport/football/match/santa-clara-vs-estrela",
-        "rezultati": {
-          "event": "QomInc6c",
-          "home": "YmQyLBJf",
-          "away": "hrYABE5k"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/portugal/primeira-liga/santa-clara-estrela-amadora-19915050",
-          "prices": [
-            1.25,
-            1.76
-          ]
-        },
-        "scoreboard": {
-          "league": "por.1",
-          "date": "20261227",
-          "event": "401885351"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-27T16:30:00+00:00:/sport/football/match/man-united-vs-nott-m-forest",
-        "league": 0,
-        "home": "Man United",
-        "away": "Nott'm Forest",
-        "start": 1798389000000,
-        "prices": [
-          2.16,
-          3.93,
-          3.53,
-          1.68,
-          1.78,
-          1.26
-        ],
-        "probabilities": [
-          46,
-          25,
-          28,
-          59,
-          56,
-          80
-        ],
-        "source": "https://fairxg.com/sport/football/match/man-united-vs-nott-m-forest",
-        "rezultati": {
-          "event": "hdJHLojR",
-          "home": "ppjDR086",
-          "away": "UsushcZr"
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261227",
-          "event": "401879195"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-27T17:30:00+00:00:/sport/football/match/gent-vs-antwerp",
-        "league": 6,
-        "home": "Gent",
-        "away": "Antwerp",
-        "start": 1798392600000,
-        "prices": [
-          1.89,
-          4.2,
-          4.32,
-          1.72,
-          1.73,
-          1.24
-        ],
-        "probabilities": [
-          53,
-          24,
-          23,
-          58,
-          58,
-          81
-        ],
-        "source": "https://fairxg.com/sport/football/match/gent-vs-antwerp",
-        "rezultati": {
-          "event": "jBRhCZ8s",
-          "home": "MgkzUx7T",
-          "away": "rVpPxw8H"
-        },
-        "scoreboard": {
-          "league": "bel.1",
-          "date": "20261227",
-          "event": "401878904"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-27T18:15:00+00:00:/sport/football/match/mechelen-vs-waregem",
-        "league": 6,
-        "home": "Mechelen",
-        "away": "Waregem",
-        "start": 1798395300000,
-        "prices": [
-          3.15,
-          4.06,
-          2.29,
-          1.6,
-          1.66,
-          1.22
-        ],
-        "probabilities": [
-          32,
-          25,
-          44,
-          62,
-          60,
-          82
-        ],
-        "source": "https://fairxg.com/sport/football/match/mechelen-vs-waregem"
-      },
-      {
-        "id": "fairxg:2026-12-27T19:00:00+00:00:/sport/football/match/crystal-palace-vs-arsenal",
-        "league": 0,
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "start": 1798398000000,
-        "prices": [
-          7.92,
-          5.39,
-          1.45,
-          2.04,
-          1.9,
-          1.3
-        ],
-        "probabilities": [
-          13,
-          19,
-          69,
-          49,
-          53,
-          77
-        ],
-        "source": "https://fairxg.com/sport/football/match/crystal-palace-vs-arsenal",
-        "rezultati": {
-          "event": "GEQx986L",
-          "home": "AovF1Mia",
-          "away": "hA1Zm19f"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/england/premier-league/crystal-palace-arsenal-fc-19917996",
-          "prices": [
-            2.88,
-            1.05
-          ]
-        },
-        "scoreboard": {
-          "league": "eng.1",
-          "date": "20261227",
-          "event": "401878735"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-28T18:00:00+00:00:/sport/football/match/maritimo-vs-sp-braga",
-        "league": 20,
-        "home": "Maritimo",
-        "away": "Sp Braga",
-        "start": 1798480800000,
-        "prices": [
-          6.91,
-          4.51,
-          1.58,
-          1.84,
-          1.91,
-          1.3
-        ],
-        "probabilities": [
-          14,
-          22,
-          63,
-          54,
-          52,
-          77
-        ],
-        "source": "https://fairxg.com/sport/football/match/maritimo-vs-sp-braga",
-        "rezultati": {
-          "event": "fq6hWyMG",
-          "home": "noguvetP",
-          "away": "dpUer7ht"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/portugal/primeira-liga/maritimo-sporting-braga-19938131",
-          "prices": [
-            2.18,
-            1.12
-          ]
-        },
-        "scoreboard": {
-          "league": "por.1",
-          "date": "20261228",
-          "event": "401885354"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-28T18:45:00+00:00:/sport/football/match/gil-vicente-vs-arouca",
-        "league": 20,
-        "home": "Gil Vicente",
-        "away": "Arouca",
-        "start": 1798483500000,
-        "prices": [
-          2.12,
-          3.66,
-          3.9,
-          2.06,
-          2.31,
-          1.43
-        ],
-        "probabilities": [
-          47,
-          27,
-          26,
-          49,
-          43,
-          70
-        ],
-        "source": "https://fairxg.com/sport/football/match/gil-vicente-vs-arouca",
-        "rezultati": {
-          "event": "8S7pYci4",
-          "home": "CS0fFFd8",
-          "away": "fJqfm7CG"
-        },
-        "double_chance": {
-          "source": "https://sportbet.one/sports/soccer/portugal/primeira-liga/gil-vicente-arouca-19938804",
-          "prices": [
-            1.25,
-            1.73
-          ]
-        },
-        "scoreboard": {
-          "league": "por.1",
-          "date": "20261228",
-          "event": "401885355"
-        }
-      },
-      {
-        "id": "fairxg:2026-12-28T20:45:00+00:00:/sport/football/match/porto-vs-nacional",
-        "league": 20,
-        "home": "Porto",
-        "away": "Nacional",
-        "start": 1798490700000,
-        "prices": [
-          1.14,
-          11.64,
-          28.01,
-          2.26,
-          1.61,
-          1.2
-        ],
-        "probabilities": [
-          88,
-          9,
-          4,
-          44,
-          62,
-          83
-        ],
-        "source": "https://fairxg.com/sport/football/match/porto-vs-nacional",
-        "rezultati": {
-          "event": "bueWOgEj",
-          "home": "S2NmScGp",
-          "away": "4ETLrR7n"
-        },
-        "scoreboard": {
-          "league": "por.1",
-          "date": "20261228",
-          "event": "401885352"
-        }
-      }
-    ],
-    "schedule": [],
-    "source": "FairXG",
-    "generated_at": "2026-12-24T14:51:36.445506+00:00"
-  },
-  {
     "start": 1798531200000,
     "end": 1798790400000,
     "matches": [
@@ -2781,5 +1242,2440 @@
     "schedule": [],
     "source": "FairXG",
     "generated_at": "2026-12-28T17:47:27.164873+00:00"
+  },
+  {
+    "start": 1798790400000,
+    "end": 1799136000000,
+    "matches": [
+      {
+        "id": "fairxg:2027-01-01T12:30:00+00:00:/sport/football/match/millwall-vs-wolves",
+        "league": 16,
+        "home": "Millwall",
+        "away": "Wolves",
+        "start": 1798806600000,
+        "prices": [
+          3.73,
+          3.89,
+          2.1,
+          1.91,
+          2.12,
+          1.37
+        ],
+        "probabilities": [
+          27,
+          26,
+          48,
+          52,
+          47,
+          73
+        ],
+        "source": "https://fairxg.com/sport/football/match/millwall-vs-wolves",
+        "rezultati": {
+          "event": "GWy1gqYj",
+          "home": "6uz2cJBL",
+          "away": "j3Azpf5d"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/millwall-wolverhampton-20233836",
+          "prices": [
+            1.74,
+            1.29
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401879660"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/birmingham-vs-portsmouth",
+        "league": 16,
+        "home": "Birmingham",
+        "away": "Portsmouth",
+        "start": 1798815600000,
+        "prices": [
+          1.79,
+          4.03,
+          5.14,
+          1.92,
+          2.06,
+          1.35
+        ],
+        "probabilities": [
+          56,
+          25,
+          19,
+          52,
+          49,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/birmingham-vs-portsmouth",
+        "rezultati": {
+          "event": "vkqMt6lo",
+          "home": "SWk4muv7",
+          "away": "zckREQFJ"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/birmingham-portsmouth-20236667",
+          "prices": [
+            1.17,
+            1.99
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401879665"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/bristol-city-vs-west-ham",
+        "league": 16,
+        "home": "Bristol City",
+        "away": "West Ham",
+        "start": 1798815600000,
+        "prices": [
+          5.88,
+          4.55,
+          1.64,
+          1.93,
+          1.75,
+          1.25
+        ],
+        "probabilities": [
+          17,
+          22,
+          61,
+          52,
+          57,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/bristol-city-vs-west-ham",
+        "rezultati": {
+          "event": "WrW749th",
+          "home": "MahqU27I",
+          "away": "Cxq57r8g"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/bristol-city-west-ham-20236669",
+          "prices": [
+            2.18,
+            1.15
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401879664"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/derby-vs-blackburn",
+        "league": 16,
+        "home": "Derby",
+        "away": "Blackburn",
+        "start": 1798815600000,
+        "prices": [
+          2.38,
+          3.74,
+          3.19,
+          1.96,
+          2.21,
+          1.4
+        ],
+        "probabilities": [
+          42,
+          27,
+          31,
+          51,
+          45,
+          72
+        ],
+        "source": "https://fairxg.com/sport/football/match/derby-vs-blackburn",
+        "rezultati": {
+          "event": "nZxO0RuH",
+          "home": "Iug0YO0Q",
+          "away": "6Nl8nagD"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/derby-blackburn-20236657",
+          "prices": [
+            1.36,
+            1.59
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401879662"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/middlesbrough-vs-preston",
+        "league": 16,
+        "home": "Middlesbrough",
+        "away": "Preston",
+        "start": 1798815600000,
+        "prices": [
+          1.29,
+          7.08,
+          12.05,
+          1.93,
+          1.82,
+          1.27
+        ],
+        "probabilities": [
+          78,
+          14,
+          8,
+          52,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/middlesbrough-vs-preston",
+        "rezultati": {
+          "event": "KnyWb5AT",
+          "home": "6F0lvLNC",
+          "away": "x8IDVcbi"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/middlesbrough-preston-20236668",
+          "prices": [
+            1.01,
+            3.43
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401879661"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/norwich-vs-lincoln",
+        "league": 16,
+        "home": "Norwich",
+        "away": "Lincoln",
+        "start": 1798815600000,
+        "prices": [
+          1.67,
+          4.55,
+          5.48,
+          1.91,
+          1.82,
+          1.27
+        ],
+        "probabilities": [
+          60,
+          22,
+          18,
+          52,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/norwich-vs-lincoln",
+        "rezultati": {
+          "event": "rwUnHnQc",
+          "home": "Qo6off6p",
+          "away": "hrHTRs5B"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/norwich-lincoln-city-20236661",
+          "prices": [
+            1.15,
+            2.24
+          ]
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/southampton-vs-cardiff",
+        "league": 16,
+        "home": "Southampton",
+        "away": "Cardiff",
+        "start": 1798815600000,
+        "prices": [
+          2.03,
+          4.55,
+          3.49,
+          1.45,
+          1.47,
+          1.15
+        ],
+        "probabilities": [
+          49,
+          22,
+          29,
+          69,
+          68,
+          87
+        ],
+        "source": "https://fairxg.com/sport/football/match/southampton-vs-cardiff",
+        "rezultati": {
+          "event": "hbrWnNLt",
+          "home": "WdKOwxDM",
+          "away": "hO8wh6aP"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/southampton-cardiff-20236660",
+          "prices": [
+            1.29,
+            1.86
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401879658"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/swansea-vs-charlton",
+        "league": 16,
+        "home": "Swansea",
+        "away": "Charlton",
+        "start": 1798815600000,
+        "prices": [
+          1.56,
+          4.83,
+          6.6,
+          1.93,
+          1.93,
+          1.31
+        ],
+        "probabilities": [
+          64,
+          21,
+          15,
+          52,
+          52,
+          77
+        ],
+        "source": "https://fairxg.com/sport/football/match/swansea-vs-charlton",
+        "rezultati": {
+          "event": "p60wo1jg",
+          "home": "K6xezbY7",
+          "away": "fXf5mQ7t"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/swansea-charlton-20236665",
+          "prices": [
+            1.1,
+            2.44
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401879657"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/watford-vs-qpr",
+        "league": 16,
+        "home": "Watford",
+        "away": "QPR",
+        "start": 1798815600000,
+        "prices": [
+          3.07,
+          3.79,
+          2.43,
+          1.77,
+          1.92,
+          1.3
+        ],
+        "probabilities": [
+          33,
+          26,
+          41,
+          56,
+          52,
+          77
+        ],
+        "source": "https://fairxg.com/sport/football/match/watford-vs-qpr",
+        "rezultati": {
+          "event": "GjSfFQfA",
+          "home": "UmMRoGzp",
+          "away": "lrMHUHDc"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/watford-qpr-20236664",
+          "prices": [
+            1.57,
+            1.39
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401880562"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/west-brom-vs-stoke",
+        "league": 16,
+        "home": "West Brom",
+        "away": "Stoke",
+        "start": 1798815600000,
+        "prices": [
+          2.34,
+          3.5,
+          3.48,
+          2.05,
+          2.32,
+          1.43
+        ],
+        "probabilities": [
+          43,
+          29,
+          29,
+          49,
+          43,
+          70
+        ],
+        "source": "https://fairxg.com/sport/football/match/west-brom-vs-stoke",
+        "rezultati": {
+          "event": "MkfSdIvq",
+          "home": "CCBWpzjj",
+          "away": "hSUajdSS"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/west-brom-stoke-20236658",
+          "prices": [
+            1.32,
+            1.63
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401880563"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T15:00:00+00:00:/sport/football/match/wrexham-vs-bolton",
+        "league": 16,
+        "home": "Wrexham",
+        "away": "Bolton",
+        "start": 1798815600000,
+        "prices": [
+          1.96,
+          3.9,
+          4.29,
+          1.79,
+          1.94,
+          1.31
+        ],
+        "probabilities": [
+          51,
+          26,
+          23,
+          56,
+          51,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/wrexham-vs-bolton",
+        "rezultati": {
+          "event": "IJboquL5",
+          "home": "IgO7K1ZA",
+          "away": "Or1bBrWD"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/wrexham-bolton-20236663",
+          "prices": [
+            1.22,
+            1.83
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401880564"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T17:30:00+00:00:/sport/football/match/burnley-vs-sheffield-united",
+        "league": 16,
+        "home": "Burnley",
+        "away": "Sheffield United",
+        "start": 1798824600000,
+        "prices": [
+          3.33,
+          3.7,
+          2.33,
+          1.75,
+          1.87,
+          1.29
+        ],
+        "probabilities": [
+          30,
+          27,
+          43,
+          57,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/burnley-vs-sheffield-united",
+        "rezultati": {
+          "event": "v9ZF2mB4",
+          "home": "z3dmTMMO",
+          "away": "MeKPSerA"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/championship/burnley-sheff-utd-20239413",
+          "prices": [
+            1.61,
+            1.33
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.2",
+          "date": "20270101",
+          "event": "401879663"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-01T20:00:00+00:00:/sport/football/match/leeds-vs-everton",
+        "league": 0,
+        "home": "Leeds",
+        "away": "Everton",
+        "start": 1798833600000,
+        "prices": [
+          1.81,
+          3.92,
+          5.18,
+          2.04,
+          2.13,
+          1.37
+        ],
+        "probabilities": [
+          55,
+          26,
+          19,
+          49,
+          47,
+          73
+        ],
+        "source": "https://fairxg.com/sport/football/match/leeds-vs-everton",
+        "rezultati": {
+          "event": "EVuRHc6j",
+          "home": "tUxUbLR2",
+          "away": "KluSTr9s"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/leeds-everton-20024803",
+          "prices": [
+            1.17,
+            1.95
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270101",
+          "event": "401879182"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T11:30:00+00:00:/sport/football/match/cagliari-vs-genoa",
+        "league": 3,
+        "home": "Cagliari",
+        "away": "Genoa",
+        "start": 1798889400000,
+        "prices": [
+          2.88,
+          3.23,
+          2.91,
+          1.98,
+          2.21,
+          1.4
+        ],
+        "probabilities": [
+          35,
+          31,
+          34,
+          51,
+          45,
+          72
+        ],
+        "source": "https://fairxg.com/sport/football/match/cagliari-vs-genoa",
+        "rezultati": {
+          "event": "beL9jok1",
+          "home": "SCGVmKHb",
+          "away": "d0PJxeie"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/cagliari-genoa-20037576",
+          "prices": [
+            1.38,
+            1.43
+          ]
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270102",
+          "event": "401875057"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T12:30:00+00:00:/sport/football/match/brighton-vs-man-united",
+        "league": 0,
+        "home": "Brighton",
+        "away": "Man United",
+        "start": 1798893000000,
+        "prices": [
+          1.82,
+          4.54,
+          4.35,
+          1.72,
+          1.62,
+          1.2
+        ],
+        "probabilities": [
+          55,
+          22,
+          23,
+          58,
+          62,
+          83
+        ],
+        "source": "https://fairxg.com/sport/football/match/brighton-vs-man-united",
+        "rezultati": {
+          "event": "AZjmPuEG",
+          "home": "2XrRecc3",
+          "away": "ppjDR086"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/brighton-man-utd-20038431",
+          "prices": [
+            1.22,
+            2.0
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270102",
+          "event": "401878728"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T12:30:00+00:00:/sport/football/match/dundee-vs-dundee-united",
+        "league": 7,
+        "home": "Dundee",
+        "away": "Dundee United",
+        "start": 1798893000000,
+        "prices": [
+          2.98,
+          3.88,
+          2.46,
+          1.66,
+          1.72,
+          1.24
+        ],
+        "probabilities": [
+          34,
+          26,
+          41,
+          60,
+          58,
+          81
+        ],
+        "source": "https://fairxg.com/sport/football/match/dundee-vs-dundee-united",
+        "rezultati": {
+          "event": "jofj8HmJ",
+          "home": "hjIyrgaj",
+          "away": "8QEB2FFp"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/scotland/premiership/dundee-fc-dundee-utd-20256904",
+          "prices": [
+            1.6,
+            1.37
+          ]
+        },
+        "scoreboard": {
+          "league": "sco.1",
+          "date": "20270102",
+          "event": "401878290"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T13:00:00+00:00:/sport/football/match/vallecano-vs-ath-madrid",
+        "league": 1,
+        "home": "Vallecano",
+        "away": "Ath Madrid",
+        "start": 1798894800000,
+        "prices": [
+          4.95,
+          4.3,
+          1.77,
+          1.68,
+          1.73,
+          1.24
+        ],
+        "probabilities": [
+          20,
+          23,
+          57,
+          60,
+          58,
+          81
+        ],
+        "source": "https://fairxg.com/sport/football/match/vallecano-vs-ath-madrid",
+        "rezultati": {
+          "event": "UTpWgGfT",
+          "home": "8bcjFy6O",
+          "away": "jaarqpLQ"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/rayo-vallecano-atletico-madrid-20049009",
+          "prices": [
+            2.15,
+            1.15
+          ]
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20270102",
+          "event": "401882750"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T14:00:00+00:00:/sport/football/match/fiorentina-vs-lazio",
+        "league": 3,
+        "home": "Fiorentina",
+        "away": "Lazio",
+        "start": 1798898400000,
+        "prices": [
+          2.85,
+          3.79,
+          2.59,
+          1.68,
+          1.75,
+          1.25
+        ],
+        "probabilities": [
+          35,
+          26,
+          39,
+          59,
+          57,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/fiorentina-vs-lazio",
+        "rezultati": {
+          "event": "YR21dywK",
+          "home": "Q3A3IbXH",
+          "away": "URcSl02h"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/fiorentina-lazio-20040053",
+          "prices": [
+            1.8,
+            1.28
+          ]
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270102",
+          "event": "401875014"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T14:00:00+00:00:/sport/football/match/torino-vs-venezia",
+        "league": 3,
+        "home": "Torino",
+        "away": "Venezia",
+        "start": 1798898400000,
+        "prices": [
+          2.38,
+          3.62,
+          3.3,
+          1.83,
+          1.89,
+          1.29
+        ],
+        "probabilities": [
+          42,
+          28,
+          30,
+          55,
+          53,
+          77
+        ],
+        "source": "https://fairxg.com/sport/football/match/torino-vs-venezia",
+        "rezultati": {
+          "event": "8rK5hSyn",
+          "home": "MZFZnvX4",
+          "away": "MkPmVv50"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/torino-venezia-20040055",
+          "prices": [
+            1.3,
+            1.6
+          ]
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270102",
+          "event": "401875042"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:00:00+00:00:/sport/football/match/arsenal-vs-ipswich",
+        "league": 0,
+        "home": "Arsenal",
+        "away": "Ipswich",
+        "start": 1798902000000,
+        "prices": [
+          1.18,
+          9.86,
+          20.88,
+          2.43,
+          1.59,
+          1.19
+        ],
+        "probabilities": [
+          85,
+          10,
+          5,
+          41,
+          63,
+          84
+        ],
+        "source": "https://fairxg.com/sport/football/match/arsenal-vs-ipswich",
+        "rezultati": {
+          "event": "GhkXSNEi",
+          "home": "hA1Zm19f",
+          "away": "thqhB2MB"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270102",
+          "event": "401879185"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:00:00+00:00:/sport/football/match/brentford-vs-crystal-palace",
+        "league": 0,
+        "home": "Brentford",
+        "away": "Crystal Palace",
+        "start": 1798902000000,
+        "prices": [
+          1.62,
+          4.77,
+          5.76,
+          1.8,
+          1.7,
+          1.23
+        ],
+        "probabilities": [
+          62,
+          21,
+          17,
+          56,
+          59,
+          81
+        ],
+        "source": "https://fairxg.com/sport/football/match/brentford-vs-crystal-palace",
+        "rezultati": {
+          "event": "29muR1q4",
+          "home": "xYe7DwID",
+          "away": "AovF1Mia"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/brentford-crystal-palace-20041012",
+          "prices": [
+            1.13,
+            2.3
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270102",
+          "event": "401879184"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:00:00+00:00:/sport/football/match/liverpool-vs-coventry",
+        "league": 0,
+        "home": "Liverpool",
+        "away": "Coventry",
+        "start": 1798902000000,
+        "prices": [
+          1.25,
+          8.16,
+          13.28,
+          1.89,
+          1.46,
+          1.15
+        ],
+        "probabilities": [
+          80,
+          12,
+          8,
+          53,
+          68,
+          87
+        ],
+        "source": "https://fairxg.com/sport/football/match/liverpool-vs-coventry",
+        "rezultati": {
+          "event": "v9XCu1bc",
+          "home": "lId4TMwf",
+          "away": "GOvB22xg"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270102",
+          "event": "401879181"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:00:00+00:00:/sport/football/match/nott-m-forest-vs-fulham",
+        "league": 0,
+        "home": "Nott'm Forest",
+        "away": "Fulham",
+        "start": 1798902000000,
+        "prices": [
+          1.91,
+          3.84,
+          4.6,
+          1.97,
+          2.07,
+          1.35
+        ],
+        "probabilities": [
+          52,
+          26,
+          22,
+          51,
+          48,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/nott-m-forest-vs-fulham",
+        "rezultati": {
+          "event": "KnZSyJcM",
+          "home": "UsushcZr",
+          "away": "69ZiU2Om"
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270102",
+          "event": "401879179"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:00:00+00:00:/sport/football/match/sunderland-vs-hull",
+        "league": 0,
+        "home": "Sunderland",
+        "away": "Hull",
+        "start": 1798902000000,
+        "prices": [
+          2.02,
+          3.6,
+          4.38,
+          2.0,
+          2.2,
+          1.39
+        ],
+        "probabilities": [
+          49,
+          28,
+          23,
+          50,
+          45,
+          72
+        ],
+        "source": "https://fairxg.com/sport/football/match/sunderland-vs-hull",
+        "rezultati": {
+          "event": "jVPbWdLq",
+          "home": "WSzc94ws",
+          "away": "S66R0t75"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/sunderland-hull-20041017",
+          "prices": [
+            1.22,
+            1.78
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270102",
+          "event": "401879178"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:00:00+00:00:/sport/football/match/falkirk-vs-hibernian",
+        "league": 7,
+        "home": "Falkirk",
+        "away": "Hibernian",
+        "start": 1798902000000,
+        "prices": [
+          3.04,
+          3.71,
+          2.49,
+          1.87,
+          2.05,
+          1.34
+        ],
+        "probabilities": [
+          33,
+          27,
+          40,
+          54,
+          49,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/falkirk-vs-hibernian",
+        "rezultati": {
+          "event": "drsxWKuQ",
+          "home": "nHDF1ZUj",
+          "away": "f5Fnxcx4"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/scotland/premiership/falkirk-hibernian-20259601",
+          "prices": [
+            1.63,
+            1.34
+          ]
+        },
+        "scoreboard": {
+          "league": "sco.1",
+          "date": "20270102",
+          "event": "401878289"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:00:00+00:00:/sport/football/match/hearts-vs-kilmarnock",
+        "league": 7,
+        "home": "Hearts",
+        "away": "Kilmarnock",
+        "start": 1798902000000,
+        "prices": [
+          1.46,
+          5.59,
+          7.39,
+          1.83,
+          1.53,
+          1.17
+        ],
+        "probabilities": [
+          69,
+          18,
+          14,
+          55,
+          65,
+          85
+        ],
+        "source": "https://fairxg.com/sport/football/match/hearts-vs-kilmarnock",
+        "rezultati": {
+          "event": "SQX7Qb3m",
+          "home": "0rGrwwNc",
+          "away": "jX8ezy7G"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/scotland/premiership/hearts-kilmarnock-20259600",
+          "prices": [
+            1.05,
+            3.15
+          ]
+        },
+        "scoreboard": {
+          "league": "sco.1",
+          "date": "20270102",
+          "event": "401878288"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:00:00+00:00:/sport/football/match/motherwell-vs-st-johnstone",
+        "league": 7,
+        "home": "Motherwell",
+        "away": "St Johnstone",
+        "start": 1798902000000,
+        "prices": [
+          1.96,
+          4.04,
+          4.14,
+          1.81,
+          1.91,
+          1.3
+        ],
+        "probabilities": [
+          51,
+          25,
+          24,
+          55,
+          52,
+          77
+        ],
+        "source": "https://fairxg.com/sport/football/match/motherwell-vs-st-johnstone",
+        "rezultati": {
+          "event": "0vWFOxYa",
+          "home": "YuW7ZfMM",
+          "away": "ULK83EjM"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/scotland/premiership/motherwell-st-johnstone-20259602",
+          "prices": [
+            1.26,
+            1.78
+          ]
+        },
+        "scoreboard": {
+          "league": "sco.1",
+          "date": "20270102",
+          "event": "401878287"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T15:15:00+00:00:/sport/football/match/levante-vs-valencia",
+        "league": 1,
+        "home": "Levante",
+        "away": "Valencia",
+        "start": 1798902900000,
+        "prices": [
+          2.7,
+          3.64,
+          2.81,
+          1.88,
+          2.08,
+          1.35
+        ],
+        "probabilities": [
+          37,
+          27,
+          36,
+          53,
+          48,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/levante-vs-valencia",
+        "rezultati": {
+          "event": "GOV8aKQi",
+          "home": "G8FL0ShI",
+          "away": "CQeaytrD"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/levante-valencia-20049010",
+          "prices": [
+            1.42,
+            1.45
+          ]
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20270102",
+          "event": "401882753"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T16:00:00+00:00:/sport/football/match/brest-vs-marseille",
+        "league": 4,
+        "home": "Brest",
+        "away": "Marseille",
+        "start": 1798905600000,
+        "prices": [
+          2.79,
+          3.83,
+          2.63,
+          1.63,
+          1.71,
+          1.23
+        ],
+        "probabilities": [
+          36,
+          26,
+          38,
+          61,
+          59,
+          81
+        ],
+        "source": "https://fairxg.com/sport/football/match/brest-vs-marseille",
+        "rezultati": {
+          "event": "S6i8QRcT",
+          "home": "Cr4VGaUl",
+          "away": "SblU3Hee"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/brest-marseille-20042219",
+          "prices": [
+            1.5,
+            1.44
+          ]
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20270102",
+          "event": "401876367"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T17:00:00+00:00:/sport/football/match/roma-vs-frosinone",
+        "league": 3,
+        "home": "Roma",
+        "away": "Frosinone",
+        "start": 1798909200000,
+        "prices": [
+          1.42,
+          6.36,
+          7.31,
+          1.54,
+          1.41,
+          1.13
+        ],
+        "probabilities": [
+          71,
+          16,
+          14,
+          65,
+          71,
+          88
+        ],
+        "source": "https://fairxg.com/sport/football/match/roma-vs-frosinone",
+        "rezultati": {
+          "event": "I1geoBUI",
+          "home": "zVqqL0ma",
+          "away": "pfo9H1Wp"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/roma-frosinone-20043117",
+          "prices": [
+            1.1,
+            2.75
+          ]
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270102",
+          "event": "401875076"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T17:30:00+00:00:/sport/football/match/bournemouth-vs-aston-villa",
+        "league": 0,
+        "home": "Bournemouth",
+        "away": "Aston Villa",
+        "start": 1798911000000,
+        "prices": [
+          2.36,
+          3.98,
+          3.07,
+          1.71,
+          1.79,
+          1.26
+        ],
+        "probabilities": [
+          42,
+          25,
+          33,
+          59,
+          56,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/bournemouth-vs-aston-villa",
+        "rezultati": {
+          "event": "MVFmLBeo",
+          "home": "OtpNdwrc",
+          "away": "W00wmLO0"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/bournemouth-aston-villa-20043529",
+          "prices": [
+            1.39,
+            1.6
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270102",
+          "event": "401878729"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T17:30:00+00:00:/sport/football/match/sociedad-vs-osasuna",
+        "league": 1,
+        "home": "Sociedad",
+        "away": "Osasuna",
+        "start": 1798911000000,
+        "prices": [
+          1.79,
+          4.33,
+          4.74,
+          1.71,
+          1.76,
+          1.25
+        ],
+        "probabilities": [
+          56,
+          23,
+          21,
+          58,
+          57,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/sociedad-vs-osasuna",
+        "rezultati": {
+          "event": "QkTmCcAc",
+          "home": "jNvak2f3",
+          "away": "ETdxjU8a"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/real-sociedad-osasuna-20049011",
+          "prices": [
+            1.15,
+            2.24
+          ]
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20270102",
+          "event": "401882748"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T19:45:00+00:00:/sport/football/match/monza-vs-milan",
+        "league": 3,
+        "home": "Monza",
+        "away": "Milan",
+        "start": 1798919100000,
+        "prices": [
+          5.48,
+          4.3,
+          1.71,
+          1.72,
+          1.83,
+          1.27
+        ],
+        "probabilities": [
+          18,
+          23,
+          58,
+          58,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/monza-vs-milan",
+        "rezultati": {
+          "event": "xOiukgVg",
+          "home": "4YSMlwj7",
+          "away": "8Sa8HInO"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/monza-ac-milan-20045577",
+          "prices": [
+            2.03,
+            1.17
+          ]
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270102",
+          "event": "401874986"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T20:00:00+00:00:/sport/football/match/espanol-vs-barcelona",
+        "league": 1,
+        "home": "Espanol",
+        "away": "Barcelona",
+        "start": 1798920000000,
+        "prices": [
+          10.4,
+          7.42,
+          1.3,
+          1.72,
+          1.48,
+          1.15
+        ],
+        "probabilities": [
+          10,
+          13,
+          77,
+          58,
+          68,
+          87
+        ],
+        "source": "https://fairxg.com/sport/football/match/espanol-vs-barcelona",
+        "rezultati": {
+          "event": "OUrNyHYp",
+          "home": "QFfPdh1J",
+          "away": "SKbpVP5K"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20270102",
+          "event": "401882754"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T20:00:00+00:00:/sport/football/match/lorient-vs-auxerre",
+        "league": 4,
+        "home": "Lorient",
+        "away": "Auxerre",
+        "start": 1798920000000,
+        "prices": [
+          1.79,
+          4.04,
+          5.13,
+          1.97,
+          2.08,
+          1.35
+        ],
+        "probabilities": [
+          56,
+          25,
+          19,
+          51,
+          48,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/lorient-vs-auxerre",
+        "rezultati": {
+          "event": "rae5OvSr",
+          "home": "jgNAYRGi",
+          "away": "MTLr36WA"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/lorient-auxerre-20156857",
+          "prices": [
+            1.13,
+            2.11
+          ]
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20270102",
+          "event": "401876364"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T20:00:00+00:00:/sport/football/match/monaco-vs-nice",
+        "league": 4,
+        "home": "Monaco",
+        "away": "Nice",
+        "start": 1798920000000,
+        "prices": [
+          1.98,
+          4.07,
+          4.02,
+          1.7,
+          1.78,
+          1.26
+        ],
+        "probabilities": [
+          51,
+          25,
+          25,
+          59,
+          56,
+          80
+        ],
+        "source": "https://fairxg.com/sport/football/match/monaco-vs-nice",
+        "rezultati": {
+          "event": "z7DCMIde",
+          "home": "2PIvr8o4",
+          "away": "YagoQJpq"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/as-monaco-nice-20156820",
+          "prices": [
+            1.25,
+            1.83
+          ]
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20270102",
+          "event": "401876363"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T20:00:00+00:00:/sport/football/match/toulouse-vs-angers",
+        "league": 4,
+        "home": "Toulouse",
+        "away": "Angers",
+        "start": 1798920000000,
+        "prices": [
+          1.54,
+          5.08,
+          6.57,
+          2.06,
+          1.87,
+          1.29
+        ],
+        "probabilities": [
+          65,
+          20,
+          15,
+          49,
+          53,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/toulouse-vs-angers",
+        "rezultati": {
+          "event": "zR36r0JE",
+          "home": "MLmY2yB1",
+          "away": "SAlF91iL"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/toulouse-angers-20157461",
+          "prices": [
+            1.08,
+            2.58
+          ]
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20270102",
+          "event": "401876361"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T20:00:00+00:00:/sport/football/match/troyes-vs-rennes",
+        "league": 4,
+        "home": "Troyes",
+        "away": "Rennes",
+        "start": 1798920000000,
+        "prices": [
+          3.6,
+          3.94,
+          2.13,
+          1.62,
+          1.65,
+          1.21
+        ],
+        "probabilities": [
+          28,
+          25,
+          47,
+          62,
+          60,
+          82
+        ],
+        "source": "https://fairxg.com/sport/football/match/troyes-vs-rennes",
+        "rezultati": {
+          "event": "ri7EtvlR",
+          "home": "fsfAHubD",
+          "away": "d2nnj1IE"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/troyes-rennes-20156888",
+          "prices": [
+            1.79,
+            1.28
+          ]
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20270102",
+          "event": "401876360"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-02T20:30:00+00:00:/sport/football/match/sp-lisbon-vs-santa-clara",
+        "league": 20,
+        "home": "Sp Lisbon",
+        "away": "Santa Clara",
+        "start": 1798921800000,
+        "prices": [
+          1.35,
+          6.16,
+          10.35,
+          2.02,
+          2.09,
+          1.36
+        ],
+        "probabilities": [
+          74,
+          16,
+          10,
+          50,
+          48,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/sp-lisbon-vs-santa-clara",
+        "rezultati": {
+          "event": "IwRpAi4L",
+          "home": "tljXuHBC",
+          "away": "YmQyLBJf"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/portugal/primeira-liga/sporting-cp-santa-clara-20046416",
+          "prices": [
+            1.02,
+            3.21
+          ]
+        },
+        "scoreboard": {
+          "league": "por.1",
+          "date": "20270102",
+          "event": "401885340"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T11:30:00+00:00:/sport/football/match/inter-vs-sassuolo",
+        "league": 3,
+        "home": "Inter",
+        "away": "Sassuolo",
+        "start": 1798975800000,
+        "prices": [
+          1.23,
+          8.61,
+          13.95,
+          1.72,
+          1.33,
+          1.1
+        ],
+        "probabilities": [
+          81,
+          12,
+          7,
+          58,
+          75,
+          91
+        ],
+        "source": "https://fairxg.com/sport/football/match/inter-vs-sassuolo",
+        "rezultati": {
+          "event": "UclXjF0s",
+          "home": "Iw7eKK25",
+          "away": "QDdvI0zl"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T12:00:00+00:00:/sport/football/match/rangers-vs-celtic",
+        "league": 7,
+        "home": "Rangers",
+        "away": "Celtic",
+        "start": 1798977600000,
+        "prices": [
+          1.94,
+          4.32,
+          3.95,
+          1.56,
+          1.59,
+          1.19
+        ],
+        "probabilities": [
+          52,
+          23,
+          25,
+          64,
+          63,
+          84
+        ],
+        "source": "https://fairxg.com/sport/football/match/rangers-vs-celtic",
+        "rezultati": {
+          "event": "84ZNMG2C",
+          "home": "8vAWQXNS",
+          "away": "QFKRRD8M"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/scotland/premiership/rangers-celtic-20278947",
+          "prices": [
+            1.21,
+            1.98
+          ]
+        },
+        "scoreboard": {
+          "league": "sco.1",
+          "date": "20270103",
+          "event": "401878286"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T13:00:00+00:00:/sport/football/match/villarreal-vs-sevilla",
+        "league": 1,
+        "home": "Villarreal",
+        "away": "Sevilla",
+        "start": 1798981200000,
+        "prices": [
+          1.96,
+          4.16,
+          4.0,
+          1.72,
+          1.8,
+          1.26
+        ],
+        "probabilities": [
+          51,
+          24,
+          25,
+          58,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/villarreal-vs-sevilla",
+        "rezultati": {
+          "event": "b3ReAyuA",
+          "home": "lUatW5jE",
+          "away": "h8oAv4Ts"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/villarreal-sevilla-20049006",
+          "prices": [
+            1.24,
+            1.89
+          ]
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20270103",
+          "event": "401882747"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T14:00:00+00:00:/sport/football/match/chelsea-vs-newcastle",
+        "league": 0,
+        "home": "Chelsea",
+        "away": "Newcastle",
+        "start": 1798984800000,
+        "prices": [
+          1.79,
+          4.5,
+          4.58,
+          1.61,
+          1.6,
+          1.2
+        ],
+        "probabilities": [
+          56,
+          22,
+          22,
+          62,
+          62,
+          84
+        ],
+        "source": "https://fairxg.com/sport/football/match/chelsea-vs-newcastle",
+        "rezultati": {
+          "event": "rmkeNJrT",
+          "home": "4fGZN2oK",
+          "away": "p6ahwuwJ"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/chelsea-newcastle-20061109",
+          "prices": [
+            1.2,
+            2.03
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270103",
+          "event": "401879183"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T14:00:00+00:00:/sport/football/match/como-vs-lecce",
+        "league": 3,
+        "home": "Como",
+        "away": "Lecce",
+        "start": 1798984800000,
+        "prices": [
+          1.3,
+          6.87,
+          11.88,
+          2.16,
+          1.84,
+          1.28
+        ],
+        "probabilities": [
+          77,
+          15,
+          8,
+          46,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/como-vs-lecce",
+        "rezultati": {
+          "event": "6LOHlPJD",
+          "home": "ttyLthOA",
+          "away": "G8lYsMgU"
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270103",
+          "event": "401874830"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T14:00:00+00:00:/sport/football/match/udinese-vs-atalanta",
+        "league": 3,
+        "home": "Udinese",
+        "away": "Atalanta",
+        "start": 1798984800000,
+        "prices": [
+          3.49,
+          4.02,
+          2.15,
+          1.63,
+          1.7,
+          1.23
+        ],
+        "probabilities": [
+          29,
+          25,
+          46,
+          61,
+          59,
+          81
+        ],
+        "source": "https://fairxg.com/sport/football/match/udinese-vs-atalanta",
+        "rezultati": {
+          "event": "G8NDj66b",
+          "home": "rXw8YKDE",
+          "away": "8C9JjMXu"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/udinese-atalanta-20061124",
+          "prices": [
+            1.74,
+            1.29
+          ]
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270103",
+          "event": "401874770"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T14:00:00+00:00:/sport/football/match/le-mans-vs-lyon",
+        "league": 4,
+        "home": "Le Mans",
+        "away": "Lyon",
+        "start": 1798984800000,
+        "prices": [
+          4.43,
+          3.9,
+          1.93,
+          1.79,
+          1.92,
+          1.3
+        ],
+        "probabilities": [
+          23,
+          26,
+          52,
+          56,
+          52,
+          77
+        ],
+        "source": "https://fairxg.com/sport/football/match/le-mans-vs-lyon",
+        "rezultati": {
+          "event": "xtwvL5Lj",
+          "home": "ER0NeOOp",
+          "away": "2akflumR"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/le-mans-lyon-20061110",
+          "prices": [
+            1.8,
+            1.24
+          ]
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20270103",
+          "event": "401876366"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T14:30:00+00:00:/sport/football/match/st-mirren-vs-aberdeen",
+        "league": 7,
+        "home": "St Mirren",
+        "away": "Aberdeen",
+        "start": 1798986600000,
+        "prices": [
+          2.52,
+          3.8,
+          2.93,
+          1.86,
+          2.05,
+          1.34
+        ],
+        "probabilities": [
+          40,
+          26,
+          34,
+          54,
+          49,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/st-mirren-vs-aberdeen",
+        "rezultati": {
+          "event": "0CiVKfXO",
+          "home": "tAVXZEyT",
+          "away": "AmdbMiWq"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/scotland/premiership/st-mirren-aberdeen-20281704",
+          "prices": [
+            1.4,
+            1.51
+          ]
+        },
+        "scoreboard": {
+          "league": "sco.1",
+          "date": "20270103",
+          "event": "401878285"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T15:15:00+00:00:/sport/football/match/real-madrid-vs-getafe",
+        "league": 1,
+        "home": "Real Madrid",
+        "away": "Getafe",
+        "start": 1798989300000,
+        "prices": [
+          1.12,
+          13.0,
+          31.45,
+          2.42,
+          1.6,
+          1.2
+        ],
+        "probabilities": [
+          89,
+          8,
+          3,
+          41,
+          62,
+          83
+        ],
+        "source": "https://fairxg.com/sport/football/match/real-madrid-vs-getafe",
+        "rezultati": {
+          "event": "0Cy2lfIj",
+          "home": "W8mj7MDD",
+          "away": "dboeiWOt"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20270103",
+          "event": "401882749"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T15:30:00+00:00:/sport/football/match/moreirense-vs-academico-viseu",
+        "league": 20,
+        "home": "Moreirense",
+        "away": "Academico Viseu",
+        "start": 1798990200000,
+        "prices": [
+          2.75,
+          3.47,
+          2.87,
+          1.88,
+          2.09,
+          1.36
+        ],
+        "probabilities": [
+          36,
+          29,
+          35,
+          53,
+          48,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/moreirense-vs-academico-viseu",
+        "rezultati": {
+          "event": "2990UFjT",
+          "home": "8d9NGt9H",
+          "away": "GrRgeTHo"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/portugal/primeira-liga/moreirense-academico-viseu-20062864",
+          "prices": [
+            1.4,
+            1.46
+          ]
+        },
+        "scoreboard": {
+          "league": "por.1",
+          "date": "20270103",
+          "event": "401885353"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T16:15:00+00:00:/sport/football/match/lille-vs-strasbourg",
+        "league": 4,
+        "home": "Lille",
+        "away": "Strasbourg",
+        "start": 1798992900000,
+        "prices": [
+          1.83,
+          4.1,
+          4.75,
+          1.81,
+          1.95,
+          1.31
+        ],
+        "probabilities": [
+          55,
+          24,
+          21,
+          55,
+          51,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/lille-vs-strasbourg",
+        "rezultati": {
+          "event": "x0TXtmrA",
+          "home": "pfDZL71o",
+          "away": "nP6UzIU1"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/lille-strasbourg-20063544",
+          "prices": [
+            1.22,
+            1.84
+          ]
+        },
+        "scoreboard": {
+          "league": "fra.1",
+          "date": "20270103",
+          "event": "401876365"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T16:15:00+00:00:/sport/football/match/paris-fc-vs-le-havre",
+        "league": 4,
+        "home": "Paris FC",
+        "away": "Le Havre",
+        "start": 1798992900000,
+        "prices": [
+          1.38,
+          5.87,
+          9.66,
+          2.07,
+          1.85,
+          1.28
+        ],
+        "probabilities": [
+          73,
+          17,
+          10,
+          48,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/paris-fc-vs-le-havre",
+        "rezultati": {
+          "event": "8KBKKdR7",
+          "home": "0OEHEprs",
+          "away": "CIEe04GT"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/paris-fc-le-havre-20063543",
+          "prices": [
+            1.02,
+            3.15
+          ]
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T16:30:00+00:00:/sport/football/match/man-city-vs-tottenham",
+        "league": 0,
+        "home": "Man City",
+        "away": "Tottenham",
+        "start": 1798993800000,
+        "prices": [
+          1.68,
+          4.69,
+          5.22,
+          1.85,
+          1.94,
+          1.31
+        ],
+        "probabilities": [
+          60,
+          21,
+          19,
+          54,
+          51,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/man-city-vs-tottenham",
+        "rezultati": {
+          "event": "CMVKwuT9",
+          "home": "Wtn9Stg0",
+          "away": "UDg08Ohm"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/england/premier-league/man-city-tottenham-20063723",
+          "prices": [
+            1.17,
+            2.17
+          ]
+        },
+        "scoreboard": {
+          "league": "eng.1",
+          "date": "20270103",
+          "event": "401879180"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T17:00:00+00:00:/sport/football/match/parma-vs-napoli",
+        "league": 3,
+        "home": "Parma",
+        "away": "Napoli",
+        "start": 1798995600000,
+        "prices": [
+          9.32,
+          5.65,
+          1.4,
+          2.07,
+          2.03,
+          1.34
+        ],
+        "probabilities": [
+          11,
+          18,
+          72,
+          48,
+          49,
+          75
+        ],
+        "source": "https://fairxg.com/sport/football/match/parma-vs-napoli",
+        "rezultati": {
+          "event": "plemmXa6",
+          "home": "6DxlaxHN",
+          "away": "69Dxbc61"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/parma-napoli-20064194",
+          "prices": [
+            2.82,
+            1.05
+          ]
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270103",
+          "event": "401875020"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T17:30:00+00:00:/sport/football/match/malaga-vs-elche",
+        "league": 1,
+        "home": "Malaga",
+        "away": "Elche",
+        "start": 1798997400000,
+        "prices": [
+          2.63,
+          3.81,
+          2.8,
+          1.76,
+          1.86,
+          1.28
+        ],
+        "probabilities": [
+          38,
+          26,
+          36,
+          57,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/malaga-vs-elche",
+        "rezultati": {
+          "event": "ljqGcbe4",
+          "home": "25tIqYiJ",
+          "away": "4jl02tPF"
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20270103",
+          "event": "401882752"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T17:30:00+00:00:/sport/football/match/santander-vs-ath-bilbao",
+        "league": 1,
+        "home": "Santander",
+        "away": "Ath Bilbao",
+        "start": 1798997400000,
+        "prices": [
+          3.78,
+          4.09,
+          2.04,
+          1.68,
+          1.73,
+          1.24
+        ],
+        "probabilities": [
+          26,
+          24,
+          49,
+          60,
+          58,
+          81
+        ],
+        "source": "https://fairxg.com/sport/football/match/santander-vs-ath-bilbao",
+        "rezultati": {
+          "event": "dGnOexQG",
+          "home": "nVpEwOrl",
+          "away": "IP5zl0cJ"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T19:45:00+00:00:/sport/football/match/bologna-vs-juventus",
+        "league": 3,
+        "home": "Bologna",
+        "away": "Juventus",
+        "start": 1799005500000,
+        "prices": [
+          3.82,
+          3.53,
+          2.2,
+          1.93,
+          2.17,
+          1.38
+        ],
+        "probabilities": [
+          26,
+          28,
+          45,
+          52,
+          46,
+          72
+        ],
+        "source": "https://fairxg.com/sport/football/match/bologna-vs-juventus",
+        "rezultati": {
+          "event": "QsN1h7Kl",
+          "home": "0M9xNN8N",
+          "away": "C06aJvIB"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/italy/serie-a/bologna-juventus-20066870",
+          "prices": [
+            1.82,
+            1.2
+          ]
+        },
+        "scoreboard": {
+          "league": "ita.1",
+          "date": "20270103",
+          "event": "401875000"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T19:45:00+00:00:/sport/football/match/lens-vs-paris-sg",
+        "league": 4,
+        "home": "Lens",
+        "away": "Paris SG",
+        "start": 1799005500000,
+        "prices": [
+          5.12,
+          5.06,
+          1.65,
+          1.62,
+          1.66,
+          1.21
+        ],
+        "probabilities": [
+          20,
+          20,
+          61,
+          62,
+          60,
+          82
+        ],
+        "source": "https://fairxg.com/sport/football/match/lens-vs-paris-sg",
+        "rezultati": {
+          "event": "4nVPr9Dc",
+          "home": "IBmris38",
+          "away": "CjhkPw0k"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/france/ligue-1/lens-psg-20157481",
+          "prices": [
+            2.28,
+            1.16
+          ]
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T20:00:00+00:00:/sport/football/match/celta-vs-la-coruna",
+        "league": 1,
+        "home": "Celta",
+        "away": "La Coruna",
+        "start": 1799006400000,
+        "prices": [
+          1.87,
+          3.87,
+          4.84,
+          1.91,
+          2.06,
+          1.35
+        ],
+        "probabilities": [
+          54,
+          26,
+          21,
+          52,
+          49,
+          74
+        ],
+        "source": "https://fairxg.com/sport/football/match/celta-vs-la-coruna",
+        "rezultati": {
+          "event": "hnhiswBN",
+          "home": "8pvUZFhf",
+          "away": "Q51ZzMS6"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-03T20:30:00+00:00:/sport/football/match/guimaraes-vs-rio-ave",
+        "league": 20,
+        "home": "Guimaraes",
+        "away": "Rio Ave",
+        "start": 1799008200000,
+        "prices": [
+          1.7,
+          4.21,
+          5.75,
+          2.01,
+          1.97,
+          1.32
+        ],
+        "probabilities": [
+          59,
+          24,
+          17,
+          50,
+          51,
+          76
+        ],
+        "source": "https://fairxg.com/sport/football/match/guimaraes-vs-rio-ave"
+      },
+      {
+        "id": "fairxg:2027-01-03T20:30:00+00:00:/sport/football/match/vitoria-vs-rio-ave",
+        "league": 20,
+        "home": "Vitoria",
+        "away": "Rio Ave",
+        "start": 1799008200000,
+        "prices": [
+          1.58,
+          4.7,
+          6.49,
+          1.81,
+          1.9,
+          1.29
+        ],
+        "probabilities": [
+          63,
+          21,
+          15,
+          55,
+          53,
+          77
+        ],
+        "source": "https://fairxg.com/sport/football/match/vitoria-vs-rio-ave",
+        "scoreboard": {
+          "league": "por.1",
+          "date": "20270103",
+          "event": "401885349"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-04T20:00:00+00:00:/sport/football/match/betis-vs-alaves",
+        "league": 1,
+        "home": "Betis",
+        "away": "Alaves",
+        "start": 1799092800000,
+        "prices": [
+          1.68,
+          4.57,
+          5.34,
+          1.72,
+          1.81,
+          1.26
+        ],
+        "probabilities": [
+          59,
+          22,
+          19,
+          58,
+          55,
+          79
+        ],
+        "source": "https://fairxg.com/sport/football/match/betis-vs-alaves",
+        "rezultati": {
+          "event": "pMlqqatB",
+          "home": "vJbTeCGP",
+          "away": "hxt57t2q"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/spain/laliga/betis-alaves-20049005",
+          "prices": [
+            1.17,
+            2.14
+          ]
+        },
+        "scoreboard": {
+          "league": "esp.1",
+          "date": "20270104",
+          "event": "401882756"
+        }
+      },
+      {
+        "id": "fairxg:2027-01-04T20:15:00+00:00:/sport/football/match/estoril-vs-maritimo",
+        "league": 20,
+        "home": "Estoril",
+        "away": "Maritimo",
+        "start": 1799093700000,
+        "prices": [
+          2.12,
+          3.71,
+          3.86,
+          1.76,
+          1.84,
+          1.28
+        ],
+        "probabilities": [
+          47,
+          27,
+          26,
+          57,
+          54,
+          78
+        ],
+        "source": "https://fairxg.com/sport/football/match/estoril-vs-maritimo",
+        "rezultati": {
+          "event": "t0KKRtCs",
+          "home": "htoKuYZl",
+          "away": "noguvetP"
+        },
+        "double_chance": {
+          "source": "https://sportbet.one/sports/soccer/portugal/primeira-liga/estoril-praia-maritimo-20497017",
+          "prices": [
+            1.31,
+            1.68
+          ]
+        },
+        "scoreboard": {
+          "league": "por.1",
+          "date": "20270104",
+          "event": "401885400"
+        }
+      }
+    ],
+    "schedule": [
+      {
+        "id": "rezultati:j73XrF5M",
+        "start": 1799008200000,
+        "home": "V. Guimaraes",
+        "away": "Rio Ave",
+        "rezultati": {
+          "event": "j73XrF5M",
+          "home": "pQYVZyD2",
+          "away": "jPzXLi4l"
+        },
+        "league": 20
+      }
+    ],
+    "source": "FairXG",
+    "generated_at": "2026-12-31T15:18:56.927295+00:00"
   }
 ]
