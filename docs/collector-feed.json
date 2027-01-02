@@ -1,16 +1,216 @@
 {
-  "date": "2027-01-01",
-  "generated_at_utc": "2027-01-01T15:44:22.363505+00:00",
-  "window_start_utc": "2027-01-01T09:00:00+00:00",
-  "window_end_utc": "2027-01-02T08:00:00+00:00",
-  "expires_at_utc": "2027-01-02T08:00:00+00:00",
+  "date": "2027-01-02",
+  "generated_at_utc": "2027-01-02T09:30:20.345161+00:00",
+  "window_start_utc": "2027-01-02T09:00:00+00:00",
+  "window_end_utc": "2027-01-03T08:00:00+00:00",
+  "expires_at_utc": "2027-01-03T08:00:00+00:00",
   "football_candidates": [
     {
-      "fixture_id": "espn:football:eng.1:401879182",
-      "home": "Leeds United",
-      "away": "Everton",
+      "fixture_id": "espn:football:ita.1:401875057",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T11:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878728",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
       "league": "eng.1",
-      "start_utc": "2027-01-01T20:00:00Z",
+      "start_utc": "2027-01-02T12:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878290",
+      "home": "Dundee",
+      "away": "Dundee United",
+      "league": "sco.1",
+      "start_utc": "2027-01-02T12:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882750",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "league": "esp.1",
+      "start_utc": "2027-01-02T13:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875014",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T14:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875042",
+      "home": "Torino",
+      "away": "Venezia",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T14:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879185",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879184",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879181",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879179",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879178",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878289",
+      "home": "Falkirk",
+      "away": "Hibernian",
+      "league": "sco.1",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878288",
+      "home": "Heart of Midlothian",
+      "away": "Kilmarnock",
+      "league": "sco.1",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878287",
+      "home": "Motherwell",
+      "away": "St Johnstone",
+      "league": "sco.1",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882753",
+      "home": "Levante",
+      "away": "Valencia",
+      "league": "esp.1",
+      "start_utc": "2027-01-02T15:15:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876367",
+      "home": "Brest",
+      "away": "Marseille",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T16:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875076",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T17:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878729",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "league": "eng.1",
+      "start_utc": "2027-01-02T17:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882748",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "league": "esp.1",
+      "start_utc": "2027-01-02T17:30:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874986",
+      "home": "Monza",
+      "away": "AC Milan",
+      "league": "ita.1",
+      "start_utc": "2027-01-02T19:45:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882754",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "league": "esp.1",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876363",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876364",
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876361",
+      "home": "Toulouse",
+      "away": "Angers",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876360",
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "league": "fra.1",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "sport": "football"
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885340",
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "league": "por.1",
+      "start_utc": "2027-01-02T20:30:00Z",
       "sport": "football"
     }
   ],
