@@ -1,8 +1,33 @@
 {
-  "date": "2026-12-30",
-  "feedback": "ALIASES_COMPLETE",
-  "source_fingerprint": "387751cb9f3baa1767f1b52b7df8093572b7087575afc2da1a3e4e8c6c948304",
-  "count": 0,
-  "unmatched": [],
+  "date": "2027-01-02",
+  "feedback": "ALIASES_RESEARCH_REQUIRED",
+  "source_fingerprint": "eee5ac560a3fd635c9b54af55936ae9cc546d959ea02f9c507900eb1132cc891",
+  "count": 3,
+  "unmatched": [
+    {
+      "fixture_id": "espn:football:esp.1:401882750",
+      "match": "Rayo Vallecano - Atlético Madrid",
+      "league": "esp.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876364",
+      "match": "Lorient - AJ Auxerre",
+      "league": "fra.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885340",
+      "match": "Sporting CP - Santa Clara",
+      "league": "por.1",
+      "status": "unavailable",
+      "reason": "not_in_verified_registry",
+      "matching_pass": "third_checked"
+    }
+  ],
   "instructions": "Research provider presence and team aliases independently; require source URLs and ordered home/away, same league and date. Never invent probabilities."
 }
