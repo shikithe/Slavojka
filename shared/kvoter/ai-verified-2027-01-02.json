@@ -1,0 +1,1432 @@
+{
+  "date": "2027-01-02",
+  "feed_generated_at_utc": "2027-01-02T09:30:20.345161+00:00",
+  "source": "AI or TipsterArea verified public prices",
+  "fixtures": [
+    {
+      "fixture_id": "espn:football:ita.1:401875057",
+      "league": "ita.1",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "start_utc": "2027-01-02T11:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.85,
+          "draw": 3.13,
+          "away": 2.9
+        },
+        "3+": {
+          "over": 2.56
+        },
+        "BTTS": {
+          "yes": 2.0,
+          "no": 1.74
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/cagliari-genoa-serie-a-italy-961489"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/cagliari-genoa-serie-a-italy-961489",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/cagliari-genoa-serie-a-italy-961489",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/cagliari-genoa-serie-a-italy-961489",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/cagliari-genoa-serie-a-italy-961489",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/cagliari-genoa-serie-a-italy-961489",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/cagliari-genoa-serie-a-italy-961489",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878728",
+      "league": "eng.1",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "start_utc": "2027-01-02T12:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.81,
+          "draw": 4.31,
+          "away": 4.36
+        },
+        "3+": {
+          "over": 1.5
+        },
+        "BTTS": {
+          "yes": 1.48,
+          "no": 2.5
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/brighton-manchester-united-premier-league-england-961478"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/brighton-manchester-united-premier-league-england-961478",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/brighton-manchester-united-premier-league-england-961478",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/brighton-manchester-united-premier-league-england-961478",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/brighton-manchester-united-premier-league-england-961478",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/brighton-manchester-united-premier-league-england-961478",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/brighton-manchester-united-premier-league-england-961478",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878290",
+      "league": "sco.1",
+      "home": "Dundee",
+      "away": "Dundee United",
+      "start_utc": "2027-01-02T12:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.81,
+          "draw": 3.6,
+          "away": 2.29
+        },
+        "3+": {
+          "over": 1.64
+        },
+        "BTTS": {
+          "yes": 1.53,
+          "no": 2.35
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/dundee-fc-dundee-united-premiership-scotland-961520"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/dundee-fc-dundee-united-premiership-scotland-961520",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/dundee-fc-dundee-united-premiership-scotland-961520",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/dundee-fc-dundee-united-premiership-scotland-961520",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/dundee-fc-dundee-united-premiership-scotland-961520",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/dundee-fc-dundee-united-premiership-scotland-961520",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/dundee-fc-dundee-united-premiership-scotland-961520",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882750",
+      "league": "esp.1",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "start_utc": "2027-01-02T13:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 4.88,
+          "draw": 4.16,
+          "away": 1.76
+        },
+        "3+": {
+          "over": 1.78
+        },
+        "BTTS": {
+          "yes": 1.68,
+          "no": 2.08
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/rayo-vallecano-atletico-madrid-primera-division-spain-961485"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-atletico-madrid-primera-division-spain-961485",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-atletico-madrid-primera-division-spain-961485",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-atletico-madrid-primera-division-spain-961485",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-atletico-madrid-primera-division-spain-961485",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-atletico-madrid-primera-division-spain-961485",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/rayo-vallecano-atletico-madrid-primera-division-spain-961485",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875014",
+      "league": "ita.1",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "start_utc": "2027-01-02T14:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 3.58,
+          "draw": 3.95,
+          "away": 2.07
+        },
+        "3+": {
+          "over": 1.66
+        },
+        "BTTS": {
+          "yes": 1.51,
+          "no": 2.42
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875042",
+      "league": "ita.1",
+      "home": "Torino",
+      "away": "Venezia",
+      "start_utc": "2027-01-02T14:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.37,
+          "draw": 3.38,
+          "away": 3.36
+        },
+        "3+": {
+          "over": 2.08
+        },
+        "BTTS": {
+          "yes": 1.75,
+          "no": 1.98
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/torino-venezia-serie-a-italy-961491"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/torino-venezia-serie-a-italy-961491",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/torino-venezia-serie-a-italy-961491",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/torino-venezia-serie-a-italy-961491",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/torino-venezia-serie-a-italy-961491",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/torino-venezia-serie-a-italy-961491",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/torino-venezia-serie-a-italy-961491",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879184",
+      "league": "eng.1",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.6,
+          "draw": 4.52,
+          "away": 5.86
+        },
+        "3+": {
+          "over": 1.65
+        },
+        "BTTS": {
+          "yes": 1.64,
+          "no": 2.15
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/brentford-crystal-palace-premier-league-england-961480"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/brentford-crystal-palace-premier-league-england-961480",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/brentford-crystal-palace-premier-league-england-961480",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/brentford-crystal-palace-premier-league-england-961480",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/brentford-crystal-palace-premier-league-england-961480",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/brentford-crystal-palace-premier-league-england-961480",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/brentford-crystal-palace-premier-league-england-961480",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879181",
+      "league": "eng.1",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.24,
+          "draw": 7.5,
+          "away": 12.9
+        },
+        "3+": {
+          "over": 1.34
+        },
+        "BTTS": {
+          "yes": 1.72,
+          "no": 2.03
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/liverpool-coventry-premier-league-england-961481"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/liverpool-coventry-premier-league-england-961481",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/liverpool-coventry-premier-league-england-961481",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/liverpool-coventry-premier-league-england-961481",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/liverpool-coventry-premier-league-england-961481",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/liverpool-coventry-premier-league-england-961481",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/liverpool-coventry-premier-league-england-961481",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879179",
+      "league": "eng.1",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.94,
+          "draw": 3.74,
+          "away": 4.31
+        },
+        "3+": {
+          "over": 2.07
+        },
+        "BTTS": {
+          "yes": 1.83,
+          "no": 1.89
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-961482"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-961482",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-961482",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-961482",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-961482",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-961482",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-961482",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879178",
+      "league": "eng.1",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.08,
+          "draw": 3.37,
+          "away": 4.22
+        },
+        "3+": {
+          "over": 2.42
+        },
+        "BTTS": {
+          "yes": 2.02,
+          "no": 1.72
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/sunderland-hull-city-premier-league-england-961483"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/sunderland-hull-city-premier-league-england-961483",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/sunderland-hull-city-premier-league-england-961483",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/sunderland-hull-city-premier-league-england-961483",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/sunderland-hull-city-premier-league-england-961483",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/sunderland-hull-city-premier-league-england-961483",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/sunderland-hull-city-premier-league-england-961483",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878289",
+      "league": "sco.1",
+      "home": "Falkirk",
+      "away": "Hibernian",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 3.03,
+          "draw": 3.48,
+          "away": 2.21
+        },
+        "3+": {
+          "over": 1.76
+        },
+        "BTTS": {
+          "yes": 1.61,
+          "no": 2.18
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/falkirk-hibernian-premiership-scotland-961521"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/falkirk-hibernian-premiership-scotland-961521",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/falkirk-hibernian-premiership-scotland-961521",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/falkirk-hibernian-premiership-scotland-961521",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/falkirk-hibernian-premiership-scotland-961521",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/falkirk-hibernian-premiership-scotland-961521",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/falkirk-hibernian-premiership-scotland-961521",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878288",
+      "league": "sco.1",
+      "home": "Heart of Midlothian",
+      "away": "Kilmarnock",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.29,
+          "draw": 5.75,
+          "away": 8.25
+        },
+        "3+": {
+          "over": 1.31
+        },
+        "BTTS": {
+          "yes": 1.61,
+          "no": 2.18
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/hearts-kilmarnock-premiership-scotland-961522"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/hearts-kilmarnock-premiership-scotland-961522",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/hearts-kilmarnock-premiership-scotland-961522",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/hearts-kilmarnock-premiership-scotland-961522",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/hearts-kilmarnock-premiership-scotland-961522",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/hearts-kilmarnock-premiership-scotland-961522",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/hearts-kilmarnock-premiership-scotland-961522",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878287",
+      "league": "sco.1",
+      "home": "Motherwell",
+      "away": "St Johnstone",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.94,
+          "draw": 3.58,
+          "away": 3.64
+        },
+        "3+": {
+          "over": 1.79
+        },
+        "BTTS": {
+          "yes": 1.67,
+          "no": 2.08
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/motherwell-saint-johnstone-premiership-scotland-961523"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/motherwell-saint-johnstone-premiership-scotland-961523",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/motherwell-saint-johnstone-premiership-scotland-961523",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/motherwell-saint-johnstone-premiership-scotland-961523",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/motherwell-saint-johnstone-premiership-scotland-961523",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/motherwell-saint-johnstone-premiership-scotland-961523",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/motherwell-saint-johnstone-premiership-scotland-961523",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882753",
+      "league": "esp.1",
+      "home": "Levante",
+      "away": "Valencia",
+      "start_utc": "2027-01-02T15:15:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.75,
+          "draw": 3.39,
+          "away": 2.8
+        },
+        "3+": {
+          "over": 2.1
+        },
+        "BTTS": {
+          "yes": 1.75,
+          "no": 1.98
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/levante-valencia-primera-division-spain-961486"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/levante-valencia-primera-division-spain-961486",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/levante-valencia-primera-division-spain-961486",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/levante-valencia-primera-division-spain-961486",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/levante-valencia-primera-division-spain-961486",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/levante-valencia-primera-division-spain-961486",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/levante-valencia-primera-division-spain-961486",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876367",
+      "league": "fra.1",
+      "home": "Brest",
+      "away": "Marseille",
+      "start_utc": "2027-01-02T16:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.83,
+          "draw": 3.52,
+          "away": 2.65
+        },
+        "3+": {
+          "over": 1.81
+        },
+        "BTTS": {
+          "yes": 1.56,
+          "no": 2.3
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/brest-marseille-ligue-1-france-961494"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/brest-marseille-ligue-1-france-961494",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/brest-marseille-ligue-1-france-961494",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/brest-marseille-ligue-1-france-961494",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/brest-marseille-ligue-1-france-961494",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/brest-marseille-ligue-1-france-961494",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/brest-marseille-ligue-1-france-961494",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875076",
+      "league": "ita.1",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "start_utc": "2027-01-02T17:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.48,
+          "draw": 5.61,
+          "away": 6.13
+        },
+        "3+": {
+          "over": 1.16
+        },
+        "BTTS": {
+          "yes": 1.27,
+          "no": 3.47
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878729",
+      "league": "eng.1",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "start_utc": "2027-01-02T17:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.29,
+          "draw": 3.78,
+          "away": 3.18
+        },
+        "3+": {
+          "over": 1.64
+        },
+        "BTTS": {
+          "yes": 1.48,
+          "no": 2.5
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/bournemouth-aston-villa-premier-league-england-961484"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/bournemouth-aston-villa-premier-league-england-961484",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/bournemouth-aston-villa-premier-league-england-961484",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/bournemouth-aston-villa-premier-league-england-961484",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/bournemouth-aston-villa-premier-league-england-961484",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/bournemouth-aston-villa-premier-league-england-961484",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/bournemouth-aston-villa-premier-league-england-961484",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882748",
+      "league": "esp.1",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "start_utc": "2027-01-02T17:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.69,
+          "draw": 4.31,
+          "away": 5.18
+        },
+        "3+": {
+          "over": 1.7
+        },
+        "BTTS": {
+          "yes": 1.64,
+          "no": 2.15
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/real-sociedad-osasuna-primera-division-spain-961487"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/real-sociedad-osasuna-primera-division-spain-961487",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/real-sociedad-osasuna-primera-division-spain-961487",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/real-sociedad-osasuna-primera-division-spain-961487",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/real-sociedad-osasuna-primera-division-spain-961487",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/real-sociedad-osasuna-primera-division-spain-961487",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/real-sociedad-osasuna-primera-division-spain-961487",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874986",
+      "league": "ita.1",
+      "home": "Monza",
+      "away": "AC Milan",
+      "start_utc": "2027-01-02T19:45:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 4.38,
+          "draw": 3.9,
+          "away": 1.89
+        },
+        "3+": {
+          "over": 1.85
+        },
+        "BTTS": {
+          "yes": 1.68,
+          "no": 2.08
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/monza-milan-serie-a-italy-961493"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/monza-milan-serie-a-italy-961493",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/monza-milan-serie-a-italy-961493",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/monza-milan-serie-a-italy-961493",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/monza-milan-serie-a-italy-961493",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/monza-milan-serie-a-italy-961493",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/monza-milan-serie-a-italy-961493",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882754",
+      "league": "esp.1",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 15.5,
+          "draw": 9.05,
+          "away": 1.19
+        },
+        "3+": {
+          "over": 1.27
+        },
+        "BTTS": {
+          "yes": 1.72,
+          "no": 2.03
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876363",
+      "league": "fra.1",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 2.02,
+          "draw": 3.8,
+          "away": 3.91
+        },
+        "3+": {
+          "over": 1.75
+        },
+        "BTTS": {
+          "yes": 1.57,
+          "no": 2.28
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/monaco-nice-ligue-1-france-961495"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/monaco-nice-ligue-1-france-961495",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/monaco-nice-ligue-1-france-961495",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/monaco-nice-ligue-1-france-961495",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/monaco-nice-ligue-1-france-961495",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/monaco-nice-ligue-1-france-961495",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/monaco-nice-ligue-1-france-961495",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876364",
+      "league": "fra.1",
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.63,
+          "draw": 4.09,
+          "away": 6.31
+        },
+        "3+": {
+          "over": 2.08
+        },
+        "BTTS": {
+          "yes": 2.02,
+          "no": 1.72
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/lorient-auxerre-ligue-1-france-961496"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/lorient-auxerre-ligue-1-france-961496",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/lorient-auxerre-ligue-1-france-961496",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/lorient-auxerre-ligue-1-france-961496",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/lorient-auxerre-ligue-1-france-961496",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/lorient-auxerre-ligue-1-france-961496",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/lorient-auxerre-ligue-1-france-961496",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876361",
+      "league": "fra.1",
+      "home": "Toulouse",
+      "away": "Angers",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.54,
+          "draw": 4.57,
+          "away": 6.78
+        },
+        "3+": {
+          "over": 1.72
+        },
+        "BTTS": {
+          "yes": 1.76,
+          "no": 1.97
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/toulouse-angers-ligue-1-france-961497"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/toulouse-angers-ligue-1-france-961497",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/toulouse-angers-ligue-1-france-961497",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/toulouse-angers-ligue-1-france-961497",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/toulouse-angers-ligue-1-france-961497",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/toulouse-angers-ligue-1-france-961497",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/toulouse-angers-ligue-1-france-961497",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876360",
+      "league": "fra.1",
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 3.7,
+          "draw": 3.87,
+          "away": 2.06
+        },
+        "3+": {
+          "over": 1.65
+        },
+        "BTTS": {
+          "yes": 1.5,
+          "no": 2.45
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885340",
+      "league": "por.1",
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "start_utc": "2027-01-02T20:30:00Z",
+      "bookmaker": "TipsterArea public bookmaker",
+      "markets": {
+        "1X2": {
+          "home": 1.35,
+          "draw": 5.34,
+          "away": 9.55
+        },
+        "3+": {
+          "over": 1.7
+        },
+        "BTTS": {
+          "yes": 1.94,
+          "no": 1.77
+        }
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/sporting-cp-santa-clara-primeira-liga-portugal-961516"
+      ],
+      "market_sources": {
+        "1X2": {
+          "home": {
+            "url": "https://tipsterarea.com/match/sporting-cp-santa-clara-primeira-liga-portugal-961516",
+            "bookmaker": "1xbet"
+          },
+          "draw": {
+            "url": "https://tipsterarea.com/match/sporting-cp-santa-clara-primeira-liga-portugal-961516",
+            "bookmaker": "1xbet"
+          },
+          "away": {
+            "url": "https://tipsterarea.com/match/sporting-cp-santa-clara-primeira-liga-portugal-961516",
+            "bookmaker": "1xbet"
+          }
+        },
+        "3+": {
+          "over": {
+            "url": "https://tipsterarea.com/match/sporting-cp-santa-clara-primeira-liga-portugal-961516",
+            "bookmaker": "1xbet"
+          }
+        },
+        "BTTS": {
+          "yes": {
+            "url": "https://tipsterarea.com/match/sporting-cp-santa-clara-primeira-liga-portugal-961516",
+            "bookmaker": "1xbet"
+          },
+          "no": {
+            "url": "https://tipsterarea.com/match/sporting-cp-santa-clara-primeira-liga-portugal-961516",
+            "bookmaker": "1xbet"
+          }
+        }
+      }
+    }
+  ]
+}

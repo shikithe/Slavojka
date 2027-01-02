@@ -1,24 +1,17 @@
 {
-  "date": "2026-12-30",
+  "date": "2027-01-02",
   "status": "ready_for_scout",
   "feedback": "ODDS_READY",
-  "espn_total": 14,
-  "with_at_least_one_quote": 12,
-  "without_quote": 2,
+  "espn_total": 26,
+  "with_at_least_one_quote": 25,
+  "without_quote": 1,
   "missing_fixtures": [
     {
-      "fixture_id": "espn:football:eng.1:401879189",
+      "fixture_id": "espn:football:eng.1:401879185",
       "league": "eng.1",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "start_utc": "2026-12-30T20:15:00Z"
-    },
-    {
-      "fixture_id": "espn:football:por.1:401885356",
-      "league": "por.1",
-      "home": "Estoril",
-      "away": "Alverca",
-      "start_utc": "2026-12-30T20:15:00Z"
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "start_utc": "2027-01-02T15:00:00Z"
     }
   ],
   "ai_prompt": "prompts/tipster-unmatched-ai-review.md",
@@ -28,24 +21,17 @@
   "sensor_action_required": true,
   "sensor_missing_fixtures": [
     {
-      "fixture_id": "espn:football:eng.1:401879189",
+      "fixture_id": "espn:football:eng.1:401879185",
       "league": "eng.1",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "start_utc": "2026-12-30T20:15:00Z"
-    },
-    {
-      "fixture_id": "espn:football:por.1:401885356",
-      "league": "por.1",
-      "home": "Estoril",
-      "away": "Alverca",
-      "start_utc": "2026-12-30T20:15:00Z"
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "start_utc": "2027-01-02T15:00:00Z"
     }
   ],
   "final": true,
   "retry_attempted": true,
-  "matched_with_quotes": 12,
-  "skipped_unmatched": 2,
+  "matched_with_quotes": 25,
+  "skipped_unmatched": 1,
   "incomplete_markets_allowed": true,
-  "finished_at_utc": "2026-12-30T09:47:11.473585+00:00"
+  "finished_at_utc": "2027-01-02T09:31:05.407199+00:00"
 }

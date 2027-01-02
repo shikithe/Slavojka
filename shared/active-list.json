@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-30",
-  "expires_at": "2026-12-31T08:59:00+01:00",
+  "date": "2027-01-02",
+  "expires_at": "2027-01-03T08:59:00+01:00",
   "publication_allowed": true,
   "fixtures": [
     {
-      "fixture_id": "espn:football:eng.1:401878730",
-      "datetime": "2026-12-30T19:30:00Z",
-      "match": "Coventry City - Brentford",
+      "fixture_id": "espn:football:ita.1:401875057",
+      "datetime": "2027-01-02T11:30:00Z",
+      "match": "Cagliari - Genoa",
       "bookmakers_by_field": {
         "home_odds": "TipsterArea public bookmaker",
         "draw_odds": "TipsterArea public bookmaker",
@@ -16,19 +16,19 @@
         "btts_no_odds": "TipsterArea public bookmaker"
       },
       "source_urls": [
-        "https://tipsterarea.com/match/coventry-brentford-premier-league-england-961364"
+        "https://tipsterarea.com/match/cagliari-genoa-serie-a-italy-961489"
       ],
-      "home_odds": 4.62,
-      "draw_odds": 4.26,
-      "away_odds": 1.77,
-      "over25_odds": 1.66,
-      "btts_yes_odds": 1.58,
-      "btts_no_odds": 2.26
+      "home_odds": 2.85,
+      "draw_odds": 3.13,
+      "away_odds": 2.9,
+      "over25_odds": 2.56,
+      "btts_yes_odds": 2.0,
+      "btts_no_odds": 1.74
     },
     {
-      "fixture_id": "espn:football:eng.1:401879193",
-      "datetime": "2026-12-30T19:30:00Z",
-      "match": "Crystal Palace - AFC Bournemouth",
+      "fixture_id": "espn:football:eng.1:401878728",
+      "datetime": "2027-01-02T12:30:00Z",
+      "match": "Brighton & Hove Albion - Manchester United",
       "bookmakers_by_field": {
         "home_odds": "TipsterArea public bookmaker",
         "draw_odds": "TipsterArea public bookmaker",
@@ -38,19 +38,19 @@
         "btts_no_odds": "TipsterArea public bookmaker"
       },
       "source_urls": [
-        "https://tipsterarea.com/match/crystal-palace-bournemouth-premier-league-england-961365"
+        "https://tipsterarea.com/match/brighton-manchester-united-premier-league-england-961478"
       ],
-      "home_odds": 3.84,
-      "draw_odds": 3.9,
-      "away_odds": 2.01,
-      "over25_odds": 1.74,
-      "btts_yes_odds": 1.58,
-      "btts_no_odds": 2.26
+      "home_odds": 1.81,
+      "draw_odds": 4.31,
+      "away_odds": 4.36,
+      "over25_odds": 1.5,
+      "btts_yes_odds": 1.48,
+      "btts_no_odds": 2.5
     },
     {
-      "fixture_id": "espn:football:eng.1:401879191",
-      "datetime": "2026-12-30T19:30:00Z",
-      "match": "Fulham - Arsenal",
+      "fixture_id": "espn:football:sco.1:401878290",
+      "datetime": "2027-01-02T12:30:00Z",
+      "match": "Dundee - Dundee United",
       "bookmakers_by_field": {
         "home_odds": "TipsterArea public bookmaker",
         "draw_odds": "TipsterArea public bookmaker",
@@ -60,151 +60,19 @@
         "btts_no_odds": "TipsterArea public bookmaker"
       },
       "source_urls": [
-        "https://tipsterarea.com/match/fulham-arsenal-premier-league-england-961366"
+        "https://tipsterarea.com/match/dundee-fc-dundee-united-premiership-scotland-961520"
       ],
-      "home_odds": 7.01,
-      "draw_odds": 4.52,
-      "away_odds": 1.54,
-      "over25_odds": 1.86,
-      "btts_yes_odds": 1.89,
-      "btts_no_odds": 1.83
-    },
-    {
-      "fixture_id": "espn:football:eng.1:401879188",
-      "datetime": "2026-12-30T19:30:00Z",
-      "match": "Manchester United - Sunderland",
-      "bookmakers_by_field": {
-        "home_odds": "TipsterArea public bookmaker",
-        "draw_odds": "TipsterArea public bookmaker",
-        "away_odds": "TipsterArea public bookmaker",
-        "over25_odds": "TipsterArea public bookmaker",
-        "btts_yes_odds": "TipsterArea public bookmaker",
-        "btts_no_odds": "TipsterArea public bookmaker"
-      },
-      "source_urls": [
-        "https://tipsterarea.com/match/manchester-united-sunderland-premier-league-england-961367"
-      ],
-      "home_odds": 1.6,
-      "draw_odds": 4.57,
-      "away_odds": 5.89,
-      "over25_odds": 1.69,
-      "btts_yes_odds": 1.69,
-      "btts_no_odds": 2.07
-    },
-    {
-      "fixture_id": "espn:football:eng.1:401879187",
-      "datetime": "2026-12-30T19:30:00Z",
-      "match": "Newcastle United - Nottingham Forest",
-      "bookmakers_by_field": {
-        "home_odds": "TipsterArea public bookmaker",
-        "draw_odds": "TipsterArea public bookmaker",
-        "away_odds": "TipsterArea public bookmaker",
-        "over25_odds": "TipsterArea public bookmaker",
-        "btts_yes_odds": "TipsterArea public bookmaker",
-        "btts_no_odds": "TipsterArea public bookmaker"
-      },
-      "source_urls": [
-        "https://tipsterarea.com/match/newcastle-nottingham-premier-league-england-961368"
-      ],
-      "home_odds": 2.17,
-      "draw_odds": 3.64,
-      "away_odds": 3.58,
-      "over25_odds": 1.89,
-      "btts_yes_odds": 1.66,
-      "btts_no_odds": 2.12
-    },
-    {
-      "fixture_id": "espn:football:sco.1:401878296",
-      "datetime": "2026-12-30T19:45:00Z",
-      "match": "Aberdeen - Motherwell",
-      "bookmakers_by_field": {
-        "home_odds": "TipsterArea public bookmaker",
-        "draw_odds": "TipsterArea public bookmaker",
-        "away_odds": "TipsterArea public bookmaker",
-        "over25_odds": "TipsterArea public bookmaker",
-        "btts_yes_odds": "TipsterArea public bookmaker",
-        "btts_no_odds": "TipsterArea public bookmaker"
-      },
-      "source_urls": [
-        "https://tipsterarea.com/match/aberdeen-motherwell-premiership-scotland-961372"
-      ],
-      "home_odds": 2.18,
-      "draw_odds": 3.55,
-      "away_odds": 3.03,
-      "over25_odds": 1.71,
-      "btts_yes_odds": 1.58,
-      "btts_no_odds": 2.23
-    },
-    {
-      "fixture_id": "espn:football:sco.1:401878295",
-      "datetime": "2026-12-30T19:45:00Z",
-      "match": "Dundee United - Celtic",
-      "bookmakers_by_field": {
-        "home_odds": "TipsterArea public bookmaker",
-        "draw_odds": "TipsterArea public bookmaker",
-        "away_odds": "TipsterArea public bookmaker",
-        "over25_odds": "TipsterArea public bookmaker",
-        "btts_yes_odds": "TipsterArea public bookmaker",
-        "btts_no_odds": "TipsterArea public bookmaker"
-      },
-      "source_urls": [
-        "https://tipsterarea.com/match/dundee-united-celtic-premiership-scotland-961373"
-      ],
-      "home_odds": 5.37,
-      "draw_odds": 4.7,
-      "away_odds": 1.49,
-      "over25_odds": 1.32,
-      "btts_yes_odds": 1.45,
-      "btts_no_odds": 2.56
-    },
-    {
-      "fixture_id": "espn:football:sco.1:401878294",
-      "datetime": "2026-12-30T19:45:00Z",
-      "match": "Hibernian - St Mirren",
-      "bookmakers_by_field": {
-        "home_odds": "TipsterArea public bookmaker",
-        "draw_odds": "TipsterArea public bookmaker",
-        "away_odds": "TipsterArea public bookmaker",
-        "over25_odds": "TipsterArea public bookmaker",
-        "btts_yes_odds": "TipsterArea public bookmaker",
-        "btts_no_odds": "TipsterArea public bookmaker"
-      },
-      "source_urls": [
-        "https://tipsterarea.com/match/hibernian-saint-mirren-premiership-scotland-961374"
-      ],
-      "home_odds": 1.71,
-      "draw_odds": 3.86,
-      "away_odds": 4.42,
-      "over25_odds": 1.68,
-      "btts_yes_odds": 1.66,
-      "btts_no_odds": 2.09
-    },
-    {
-      "fixture_id": "espn:football:sco.1:401878293",
-      "datetime": "2026-12-30T19:45:00Z",
-      "match": "Kilmarnock - Falkirk",
-      "bookmakers_by_field": {
-        "home_odds": "TipsterArea public bookmaker",
-        "draw_odds": "TipsterArea public bookmaker",
-        "away_odds": "TipsterArea public bookmaker",
-        "over25_odds": "TipsterArea public bookmaker",
-        "btts_yes_odds": "TipsterArea public bookmaker",
-        "btts_no_odds": "TipsterArea public bookmaker"
-      },
-      "source_urls": [
-        "https://tipsterarea.com/match/kilmarnock-falkirk-premiership-scotland-961375"
-      ],
-      "home_odds": 2.13,
+      "home_odds": 2.81,
       "draw_odds": 3.6,
-      "away_odds": 3.11,
+      "away_odds": 2.29,
       "over25_odds": 1.64,
       "btts_yes_odds": 1.53,
-      "btts_no_odds": 2.34
+      "btts_no_odds": 2.35
     },
     {
-      "fixture_id": "espn:football:sco.1:401878292",
-      "datetime": "2026-12-30T19:45:00Z",
-      "match": "Rangers - Dundee",
+      "fixture_id": "espn:football:esp.1:401882750",
+      "datetime": "2027-01-02T13:00:00Z",
+      "match": "Rayo Vallecano - Atlético Madrid",
       "bookmakers_by_field": {
         "home_odds": "TipsterArea public bookmaker",
         "draw_odds": "TipsterArea public bookmaker",
@@ -214,41 +82,384 @@
         "btts_no_odds": "TipsterArea public bookmaker"
       },
       "source_urls": [
-        "https://tipsterarea.com/match/rangers-dundee-fc-premiership-scotland-961376"
-      ],
-      "home_odds": 1.11,
-      "draw_odds": 8.6,
-      "away_odds": 19.0,
-      "over25_odds": 1.27,
-      "btts_yes_odds": 1.99,
-      "btts_no_odds": 1.73
-    },
-    {
-      "fixture_id": "espn:football:sco.1:401878291",
-      "datetime": "2026-12-30T19:45:00Z",
-      "match": "St Johnstone - Heart of Midlothian",
-      "bookmakers_by_field": {
-        "home_odds": "TipsterArea public bookmaker",
-        "draw_odds": "TipsterArea public bookmaker",
-        "away_odds": "TipsterArea public bookmaker",
-        "over25_odds": "TipsterArea public bookmaker",
-        "btts_yes_odds": "TipsterArea public bookmaker",
-        "btts_no_odds": "TipsterArea public bookmaker"
-      },
-      "source_urls": [
-        "https://tipsterarea.com/match/saint-johnstone-hearts-premiership-scotland-961377"
+        "https://tipsterarea.com/match/rayo-vallecano-atletico-madrid-primera-division-spain-961485"
       ],
       "home_odds": 4.88,
-      "draw_odds": 4.3,
-      "away_odds": 1.58,
-      "over25_odds": 1.46,
+      "draw_odds": 4.16,
+      "away_odds": 1.76,
+      "over25_odds": 1.78,
+      "btts_yes_odds": 1.68,
+      "btts_no_odds": 2.08
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875014",
+      "datetime": "2027-01-02T14:00:00Z",
+      "match": "Fiorentina - Lazio",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/fiorentina-lazio-serie-a-italy-961490"
+      ],
+      "home_odds": 3.58,
+      "draw_odds": 3.95,
+      "away_odds": 2.07,
+      "over25_odds": 1.66,
+      "btts_yes_odds": 1.51,
+      "btts_no_odds": 2.42
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875042",
+      "datetime": "2027-01-02T14:00:00Z",
+      "match": "Torino - Venezia",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/torino-venezia-serie-a-italy-961491"
+      ],
+      "home_odds": 2.37,
+      "draw_odds": 3.38,
+      "away_odds": 3.36,
+      "over25_odds": 2.08,
+      "btts_yes_odds": 1.75,
+      "btts_no_odds": 1.98
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879185",
+      "datetime": "2027-01-02T15:00:00Z",
+      "match": "Arsenal - Ipswich Town",
+      "bookmakers_by_field": {},
+      "source_urls": [],
+      "home_odds": null,
+      "draw_odds": null,
+      "away_odds": null,
+      "over25_odds": null,
+      "btts_yes_odds": null,
+      "btts_no_odds": null
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879184",
+      "datetime": "2027-01-02T15:00:00Z",
+      "match": "Brentford - Crystal Palace",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/brentford-crystal-palace-premier-league-england-961480"
+      ],
+      "home_odds": 1.6,
+      "draw_odds": 4.52,
+      "away_odds": 5.86,
+      "over25_odds": 1.65,
+      "btts_yes_odds": 1.64,
+      "btts_no_odds": 2.15
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878289",
+      "datetime": "2027-01-02T15:00:00Z",
+      "match": "Falkirk - Hibernian",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/falkirk-hibernian-premiership-scotland-961521"
+      ],
+      "home_odds": 3.03,
+      "draw_odds": 3.48,
+      "away_odds": 2.21,
+      "over25_odds": 1.76,
+      "btts_yes_odds": 1.61,
+      "btts_no_odds": 2.18
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878288",
+      "datetime": "2027-01-02T15:00:00Z",
+      "match": "Heart of Midlothian - Kilmarnock",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/hearts-kilmarnock-premiership-scotland-961522"
+      ],
+      "home_odds": 1.29,
+      "draw_odds": 5.75,
+      "away_odds": 8.25,
+      "over25_odds": 1.31,
+      "btts_yes_odds": 1.61,
+      "btts_no_odds": 2.18
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879181",
+      "datetime": "2027-01-02T15:00:00Z",
+      "match": "Liverpool - Coventry City",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/liverpool-coventry-premier-league-england-961481"
+      ],
+      "home_odds": 1.24,
+      "draw_odds": 7.5,
+      "away_odds": 12.9,
+      "over25_odds": 1.34,
+      "btts_yes_odds": 1.72,
+      "btts_no_odds": 2.03
+    },
+    {
+      "fixture_id": "espn:football:sco.1:401878287",
+      "datetime": "2027-01-02T15:00:00Z",
+      "match": "Motherwell - St Johnstone",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/motherwell-saint-johnstone-premiership-scotland-961523"
+      ],
+      "home_odds": 1.94,
+      "draw_odds": 3.58,
+      "away_odds": 3.64,
+      "over25_odds": 1.79,
+      "btts_yes_odds": 1.67,
+      "btts_no_odds": 2.08
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879179",
+      "datetime": "2027-01-02T15:00:00Z",
+      "match": "Nottingham Forest - Fulham",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-961482"
+      ],
+      "home_odds": 1.94,
+      "draw_odds": 3.74,
+      "away_odds": 4.31,
+      "over25_odds": 2.07,
+      "btts_yes_odds": 1.83,
+      "btts_no_odds": 1.89
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401879178",
+      "datetime": "2027-01-02T15:00:00Z",
+      "match": "Sunderland - Hull City",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/sunderland-hull-city-premier-league-england-961483"
+      ],
+      "home_odds": 2.08,
+      "draw_odds": 3.37,
+      "away_odds": 4.22,
+      "over25_odds": 2.42,
+      "btts_yes_odds": 2.02,
+      "btts_no_odds": 1.72
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882753",
+      "datetime": "2027-01-02T15:15:00Z",
+      "match": "Levante - Valencia",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/levante-valencia-primera-division-spain-961486"
+      ],
+      "home_odds": 2.75,
+      "draw_odds": 3.39,
+      "away_odds": 2.8,
+      "over25_odds": 2.1,
+      "btts_yes_odds": 1.75,
+      "btts_no_odds": 1.98
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876367",
+      "datetime": "2027-01-02T16:00:00Z",
+      "match": "Brest - Marseille",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/brest-marseille-ligue-1-france-961494"
+      ],
+      "home_odds": 2.83,
+      "draw_odds": 3.52,
+      "away_odds": 2.65,
+      "over25_odds": 1.81,
       "btts_yes_odds": 1.56,
+      "btts_no_odds": 2.3
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401875076",
+      "datetime": "2027-01-02T17:00:00Z",
+      "match": "AS Roma - Frosinone",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/roma-frosinone-serie-a-italy-961492"
+      ],
+      "home_odds": 1.48,
+      "draw_odds": 5.61,
+      "away_odds": 6.13,
+      "over25_odds": 1.16,
+      "btts_yes_odds": 1.27,
+      "btts_no_odds": 3.47
+    },
+    {
+      "fixture_id": "espn:football:eng.1:401878729",
+      "datetime": "2027-01-02T17:30:00Z",
+      "match": "AFC Bournemouth - Aston Villa",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/bournemouth-aston-villa-premier-league-england-961484"
+      ],
+      "home_odds": 2.29,
+      "draw_odds": 3.78,
+      "away_odds": 3.18,
+      "over25_odds": 1.64,
+      "btts_yes_odds": 1.48,
+      "btts_no_odds": 2.5
+    },
+    {
+      "fixture_id": "espn:football:esp.1:401882748",
+      "datetime": "2027-01-02T17:30:00Z",
+      "match": "Real Sociedad - Osasuna",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/real-sociedad-osasuna-primera-division-spain-961487"
+      ],
+      "home_odds": 1.69,
+      "draw_odds": 4.31,
+      "away_odds": 5.18,
+      "over25_odds": 1.7,
+      "btts_yes_odds": 1.64,
+      "btts_no_odds": 2.15
+    },
+    {
+      "fixture_id": "espn:football:ita.1:401874986",
+      "datetime": "2027-01-02T19:45:00Z",
+      "match": "Monza - AC Milan",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/monza-milan-serie-a-italy-961493"
+      ],
+      "home_odds": 4.38,
+      "draw_odds": 3.9,
+      "away_odds": 1.89,
+      "over25_odds": 1.85,
+      "btts_yes_odds": 1.68,
+      "btts_no_odds": 2.08
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876363",
+      "datetime": "2027-01-02T20:00:00Z",
+      "match": "AS Monaco - Nice",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/monaco-nice-ligue-1-france-961495"
+      ],
+      "home_odds": 2.02,
+      "draw_odds": 3.8,
+      "away_odds": 3.91,
+      "over25_odds": 1.75,
+      "btts_yes_odds": 1.57,
       "btts_no_odds": 2.28
     },
     {
-      "fixture_id": "espn:football:eng.1:401879194",
-      "datetime": "2026-12-30T20:15:00Z",
-      "match": "Aston Villa - Liverpool",
+      "fixture_id": "espn:football:esp.1:401882754",
+      "datetime": "2027-01-02T20:00:00Z",
+      "match": "Espanyol - Barcelona",
       "bookmakers_by_field": {
         "home_odds": "TipsterArea public bookmaker",
         "draw_odds": "TipsterArea public bookmaker",
@@ -258,40 +469,102 @@
         "btts_no_odds": "TipsterArea public bookmaker"
       },
       "source_urls": [
-        "https://tipsterarea.com/match/aston-villa-liverpool-premier-league-england-961369"
+        "https://tipsterarea.com/match/espanyol-barcelona-primera-division-spain-961488"
       ],
-      "home_odds": 2.64,
-      "draw_odds": 4.06,
-      "away_odds": 2.56,
-      "over25_odds": 1.43,
-      "btts_yes_odds": 1.36,
-      "btts_no_odds": 2.93
+      "home_odds": 15.5,
+      "draw_odds": 9.05,
+      "away_odds": 1.19,
+      "over25_odds": 1.27,
+      "btts_yes_odds": 1.72,
+      "btts_no_odds": 2.03
     },
     {
-      "fixture_id": "espn:football:por.1:401885356",
-      "datetime": "2026-12-30T20:15:00Z",
-      "match": "Estoril - Alverca",
-      "bookmakers_by_field": {},
-      "source_urls": [],
-      "home_odds": null,
-      "draw_odds": null,
-      "away_odds": null,
-      "over25_odds": null,
-      "btts_yes_odds": null,
-      "btts_no_odds": null
+      "fixture_id": "espn:football:fra.1:401876364",
+      "datetime": "2027-01-02T20:00:00Z",
+      "match": "Lorient - AJ Auxerre",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/lorient-auxerre-ligue-1-france-961496"
+      ],
+      "home_odds": 1.63,
+      "draw_odds": 4.09,
+      "away_odds": 6.31,
+      "over25_odds": 2.08,
+      "btts_yes_odds": 2.02,
+      "btts_no_odds": 1.72
     },
     {
-      "fixture_id": "espn:football:eng.1:401879189",
-      "datetime": "2026-12-30T20:15:00Z",
-      "match": "Ipswich Town - Chelsea",
-      "bookmakers_by_field": {},
-      "source_urls": [],
-      "home_odds": null,
-      "draw_odds": null,
-      "away_odds": null,
-      "over25_odds": null,
-      "btts_yes_odds": null,
-      "btts_no_odds": null
+      "fixture_id": "espn:football:fra.1:401876361",
+      "datetime": "2027-01-02T20:00:00Z",
+      "match": "Toulouse - Angers",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/toulouse-angers-ligue-1-france-961497"
+      ],
+      "home_odds": 1.54,
+      "draw_odds": 4.57,
+      "away_odds": 6.78,
+      "over25_odds": 1.72,
+      "btts_yes_odds": 1.76,
+      "btts_no_odds": 1.97
+    },
+    {
+      "fixture_id": "espn:football:fra.1:401876360",
+      "datetime": "2027-01-02T20:00:00Z",
+      "match": "Troyes - Stade Rennais",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/troyes-rennais-ligue-1-france-961498"
+      ],
+      "home_odds": 3.7,
+      "draw_odds": 3.87,
+      "away_odds": 2.06,
+      "over25_odds": 1.65,
+      "btts_yes_odds": 1.5,
+      "btts_no_odds": 2.45
+    },
+    {
+      "fixture_id": "espn:football:por.1:401885340",
+      "datetime": "2027-01-02T20:30:00Z",
+      "match": "Sporting CP - Santa Clara",
+      "bookmakers_by_field": {
+        "home_odds": "TipsterArea public bookmaker",
+        "draw_odds": "TipsterArea public bookmaker",
+        "away_odds": "TipsterArea public bookmaker",
+        "over25_odds": "TipsterArea public bookmaker",
+        "btts_yes_odds": "TipsterArea public bookmaker",
+        "btts_no_odds": "TipsterArea public bookmaker"
+      },
+      "source_urls": [
+        "https://tipsterarea.com/match/sporting-cp-santa-clara-primeira-liga-portugal-961516"
+      ],
+      "home_odds": 1.35,
+      "draw_odds": 5.34,
+      "away_odds": 9.55,
+      "over25_odds": 1.7,
+      "btts_yes_odds": 1.94,
+      "btts_no_odds": 1.77
     }
   ]
 }
